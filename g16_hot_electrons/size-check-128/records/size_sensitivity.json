@@ -1,0 +1,152 @@
+{
+  "schema": "g16-pdd-size-sensitivity-v1",
+  "primitive_mesh_n": 16,
+  "smaller": "conventional2",
+  "larger": "primitive4",
+  "temperature_K": 3000,
+  "sources": [
+    {
+      "cell": "conventional2",
+      "temperature_K": 300,
+      "files": [
+        {
+          "file": "dispersion.json",
+          "bytes": 8238,
+          "sha256": "098ef8401264bd3ec285130990b6c000b0a191742096ee4f2e42e9b1dd56dccc"
+        },
+        {
+          "file": "force_constants.hdf5",
+          "bytes": 296960,
+          "sha256": "9e32faa13ccdcd09489ed1d6020695a56f2398dcf5402ba62aa38f3142814a73"
+        },
+        {
+          "file": "mesh.npz",
+          "bytes": 6796657,
+          "sha256": "d7f2dbec5b8d1bf70ce7d70ee7635fd7d85fa92c8d21cb4efcc2d5b6957051ee"
+        },
+        {
+          "file": "phonopy.yaml",
+          "bytes": 26117,
+          "sha256": "0cd19684c0fe67fe377431c32bb533580fd758bc35bd56e18fbc9595de14ee19"
+        }
+      ]
+    },
+    {
+      "cell": "conventional2",
+      "temperature_K": 3000,
+      "files": [
+        {
+          "file": "dispersion.json",
+          "bytes": 8141,
+          "sha256": "d70ba12a48075571f7426a934a38c7b730a0638cc1f204f477488c196ea187af"
+        },
+        {
+          "file": "force_constants.hdf5",
+          "bytes": 296960,
+          "sha256": "6a198d14693baace7a97a8304eb62b0332524c0223debea2caeda314bae947a7"
+        },
+        {
+          "file": "mesh.npz",
+          "bytes": 6798320,
+          "sha256": "bf913190a5e824776cef7007440f59ffb801a683cb461935474545aaee6ab8f8"
+        },
+        {
+          "file": "phonopy.yaml",
+          "bytes": 25985,
+          "sha256": "953be4a42d5fd42bdc20f6def56352ef1b16597fbe06f057df85b68c3a042f84"
+        }
+      ]
+    },
+    {
+      "cell": "primitive4",
+      "temperature_K": 300,
+      "files": [
+        {
+          "file": "dispersion.json",
+          "bytes": 8070,
+          "sha256": "37b90faca2b0c409ff3e02a2b88af223354e777395ef85c2a91fcae4c3d5c211"
+        },
+        {
+          "file": "force_constants.hdf5",
+          "bytes": 1181696,
+          "sha256": "4b5cc0c96675ceb15b595470f61c522b0eef65a7679c3cab2c5b36a8756ba850"
+        },
+        {
+          "file": "mesh.npz",
+          "bytes": 6795376,
+          "sha256": "023e659ddf1996d2c24f9ceda8fff64253f973e613ae87a5b2102c1b0b0d47cc"
+        },
+        {
+          "file": "phonopy.yaml",
+          "bytes": 51078,
+          "sha256": "eb7e8dcfc1eeb4aa3e50c6384d085adf6e388dd784ad626675922f8595657018"
+        }
+      ]
+    },
+    {
+      "cell": "primitive4",
+      "temperature_K": 3000,
+      "files": [
+        {
+          "file": "dispersion.json",
+          "bytes": 8138,
+          "sha256": "8002bd3dda1b7402781b748f4d696c5735e20e9275d9724c435040508fe889a3"
+        },
+        {
+          "file": "force_constants.hdf5",
+          "bytes": 1181696,
+          "sha256": "d1a125a91bcebc8b923fcfaa7713f0bf98ddc681ae83dd5075f46e49ec4eefeb"
+        },
+        {
+          "file": "mesh.npz",
+          "bytes": 6809233,
+          "sha256": "49f351b16f42e9b588bc220d6a80ebfcf25a082d0ddc98bc26deed84bd8147f8"
+        },
+        {
+          "file": "phonopy.yaml",
+          "bytes": 50830,
+          "sha256": "958261e8ab1810db77d741557ba0ef9ec1413e96fabcbbc452e5f763442c6a75"
+        }
+      ]
+    }
+  ],
+  "q_sensitivity_file": {
+    "file": "q_sensitivity.npz",
+    "bytes": 167283,
+    "sha256": "4f0f90124c8999b2075b367662e1baab282d74d57f0cd840651dfa6672cd9015"
+  },
+  "delta_K_operator_norm_error_eV_A2": {
+    "max_abs": 0.28589697392407054,
+    "rms": 0.15522637913966045
+  },
+  "larger_delta_K_operator_norm_eV_A2": {
+    "max_abs": 0.3914562994678404,
+    "rms": 0.271557202440232
+  },
+  "cold_absolute_sorted_shift_THz": {
+    "max_abs": 1.2732856125963572,
+    "rms": 0.38180307858542045
+  },
+  "hot_absolute_sorted_shift_THz": {
+    "max_abs": 0.7879086213825879,
+    "rms": 0.19596191319192527
+  },
+  "thermal_sorted_shift_difference_THz": {
+    "max_abs": 1.0609727525162809,
+    "rms": 0.2896288796359843
+  },
+  "q_count": 13824,
+  "worst_absolute_error_q": [
+    0.5,
+    0.5,
+    0.25
+  ],
+  "worst_relative_error_q": [
+    0.0,
+    0.0,
+    0.29166666666666663
+  ],
+  "worst_relative_error_to_tolerance": 16.606043785427023,
+  "outside_tolerance_q_count": 13692,
+  "size_screen_passed": false
+}

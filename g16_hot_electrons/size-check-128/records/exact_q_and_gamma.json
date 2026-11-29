@@ -1,0 +1,56 @@
+{
+  "schema": "g16-128-exact-and-interpolated-diagnostic-v1",
+  "size_comparison_sha256": "791d7a6f51ccbf6384103ca827963686d5fe5547edae41a68491154664ece819",
+  "full_zone_partition": {
+    "common": {
+      "q_count": 32,
+      "max_delta_error_eV_A2": 0.0016095783765064891,
+      "rms_delta_error_eV_A2": 0.0012203428643968895,
+      "outside_size_tolerance": 0
+    },
+    "128_only": {
+      "q_count": 32,
+      "max_delta_error_eV_A2": 0.28589697392407054,
+      "rms_delta_error_eV_A2": 0.2638609886587528,
+      "outside_size_tolerance": 32
+    },
+    "interpolated_in_both": {
+      "q_count": 13760,
+      "max_delta_error_eV_A2": 0.2843163461077933,
+      "rms_delta_error_eV_A2": 0.1550657379182543,
+      "outside_size_tolerance": 13660
+    }
+  },
+  "gamma_raw_collective": {
+    "conventional2": {
+      "K_300_eV_A2": 0.1762517815584062,
+      "K_3000_eV_A2": 0.25259082264320176,
+      "delta_K_eV_A2": 0.07633904108479556,
+      "fraction_percent": 43.312493303506486
+    },
+    "primitive4": {
+      "K_300_eV_A2": 0.17651352585283886,
+      "K_3000_eV_A2": 0.2527823509304589,
+      "delta_K_eV_A2": 0.07626882507762006,
+      "fraction_percent": 43.208487683377975
+    }
+  },
+  "inputs": {
+    "conventional2/300": {
+      "dispersion_json": "098ef8401264bd3ec285130990b6c000b0a191742096ee4f2e42e9b1dd56dccc",
+      "raw_ifc": "d280aa381411335e9e44ffc3a0cbae10ec1af2f0371f19189968bd8368866d05"
+    },
+    "conventional2/3000": {
+      "dispersion_json": "d70ba12a48075571f7426a934a38c7b730a0638cc1f204f477488c196ea187af",
+      "raw_ifc": "9e698c95c6c84ada651915a902125ff0c45f8f8f80b7b38a77f38459c2803851"
+    },
+    "primitive4/300": {
+      "dispersion_json": "37b90faca2b0c409ff3e02a2b88af223354e777395ef85c2a91fcae4c3d5c211",
+      "raw_ifc": "cf284bcadd5c7bb4e58299a0da18e5fa7bcd99b23b944b41ecab96eba42b68fd"
+    },
+    "primitive4/3000": {
+      "dispersion_json": "8002bd3dda1b7402781b748f4d696c5735e20e9275d9724c435040508fe889a3",
+      "raw_ifc": "1b3007b3fd793232213fb5b5dbd614938b5418ea4aa47b7e7b0e72d6b6af43d2"
+    }
+  }
+}

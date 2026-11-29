@@ -1,3 +1,5 @@
+> Forward, 2026-11-29: `../size-check-128/` carries the screen to 128 atoms. Γ holds (+43.2 percent), and the off-Γ change still moves with cell size. The ladder stops there.
+
 > Lead note, 2026-11-28: the archive `g16-pdd-size-diagnostic-20261128.tar.gz` (SHA-256 `fda86f571a50aa10bbc6bcbb8da6144b4a0368adaca5b9ab77905beca65cd398`) was verified against its own list (`ARCHIVE-SHA256SUMS`), and `src/replay_size_anchors.py` was replayed on the full archive with GPAW 26.7.0, ASE 3.29.0 and Phonopy 4.11.0. The replay printed "Seven native IFC replays; collective Γ, failed size screen and both band/force controls verified." This directory leaves out the seven `mesh.npz` spectra (47.5 MB), which the replay reads, and the native `scf.log` files, which carry machine paths. Both stay in the release asset. `SHA256SUMS` lists the files kept here.
 
 # PdD full-zone size diagnostic — not an MD input
