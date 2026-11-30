@@ -1,0 +1,120 @@
+{
+  "source": "evidence/gpu-returns/x063-ace-d3/classical-position-force.bin",
+  "source_sha256": "3bdf567c11c6ca12553066e9a8f1b818217edad6bb50a64ac32c04359f1c5378",
+  "source_bytes": 34230162,
+  "asset_id": 812399715,
+  "frames": 82,
+  "first_step": 0,
+  "last_step": 8100,
+  "first_time_ps": 0.0,
+  "last_time_ps": 4.05,
+  "saved_stride_ps": 0.05,
+  "native_production_ps": 4.096,
+  "N_Pd": 4000,
+  "N_D": 2520,
+  "cell_lengths_A": [
+    40.511038808301194,
+    40.511038808301194,
+    40.511038808301194
+  ],
+  "maximum_saved_interval_component_displacement_A": 1.3632157701473595,
+  "host_COM_displacement_A": [
+    0.00017004856985991523,
+    0.00013248824551936877,
+    -0.0002676084260677669
+  ],
+  "definition": "All-ID consecutive minimum-image unwrap in fixed NVE cell; subtract instantaneous unwrapped Pd COM; mean squared D displacement over every valid origin.",
+  "origin_dependence": "Early/late origin halves overlap in physical time and are descriptive variation, not independent confidence intervals.",
+  "fits": [
+    {
+      "lag_min_ps": 0.25,
+      "lag_max_ps": 1.0,
+      "scope": "all origins",
+      "slope_A2_ps": 0.03749118738345133,
+      "intercept_A2": 0.20984464504227593,
+      "apparent_D_m2_s": 6.248531230575221e-11,
+      "R2": 0.9725042845725609,
+      "interpretation": "finite-record descriptive fit; correlated origins, no independent-error estimate"
+    },
+    {
+      "lag_min_ps": 0.25,
+      "lag_max_ps": 1.0,
+      "scope": "early origin half",
+      "slope_A2_ps": 0.03509525944226124,
+      "intercept_A2": 0.20834517359421537,
+      "apparent_D_m2_s": 5.84920990704354e-11,
+      "R2": 0.9690028966657823,
+      "interpretation": "finite-record descriptive fit; correlated origins, no independent-error estimate"
+    },
+    {
+      "lag_min_ps": 0.25,
+      "lag_max_ps": 1.0,
+      "scope": "late origin half",
+      "slope_A2_ps": 0.03984818996917952,
+      "intercept_A2": 0.21132289601442636,
+      "apparent_D_m2_s": 6.641364994863254e-11,
+      "R2": 0.9707655379107839,
+      "interpretation": "finite-record descriptive fit; correlated origins, no independent-error estimate"
+    },
+    {
+      "lag_min_ps": 0.5,
+      "lag_max_ps": 1.5,
+      "scope": "all origins",
+      "slope_A2_ps": 0.03483123740437282,
+      "intercept_A2": 0.21179944941311846,
+      "apparent_D_m2_s": 5.8052062340621374e-11,
+      "R2": 0.9900788477164639,
+      "interpretation": "finite-record descriptive fit; correlated origins, no independent-error estimate"
+    },
+    {
+      "lag_min_ps": 0.5,
+      "lag_max_ps": 1.5,
+      "scope": "early origin half",
+      "slope_A2_ps": 0.03039856468488292,
+      "intercept_A2": 0.21175554489431642,
+      "apparent_D_m2_s": 5.066427447480487e-11,
+      "R2": 0.9834403782252015,
+      "interpretation": "finite-record descriptive fit; correlated origins, no independent-error estimate"
+    },
+    {
+      "lag_min_ps": 0.5,
+      "lag_max_ps": 1.5,
+      "scope": "late origin half",
+      "slope_A2_ps": 0.03918799321313373,
+      "intercept_A2": 0.21184581324038537,
+      "apparent_D_m2_s": 6.531332202188955e-11,
+      "R2": 0.9904821902203481,
+      "interpretation": "finite-record descriptive fit; correlated origins, no independent-error estimate"
+    },
+    {
+      "lag_min_ps": 1.0,
+      "lag_max_ps": 2.0,
+      "scope": "all origins",
+      "slope_A2_ps": 0.027384386871199234,
+      "intercept_A2": 0.22113723392156276,
+      "apparent_D_m2_s": 4.564064478533206e-11,
+      "R2": 0.9872468442982768,
+      "interpretation": "finite-record descriptive fit; correlated origins, no independent-error estimate"
+    },
+    {
+      "lag_min_ps": 1.0,
+      "lag_max_ps": 2.0,
+      "scope": "early origin half",
+      "slope_A2_ps": 0.022401297849269832,
+      "intercept_A2": 0.2216848810842641,
+      "apparent_D_m2_s": 3.733549641544972e-11,
+      "R2": 0.9811148694413523,
+      "interpretation": "finite-record descriptive fit; correlated origins, no independent-error estimate"
+    },
+    {
+      "lag_min_ps": 1.0,
+      "lag_max_ps": 2.0,
+      "scope": "late origin half",
+      "slope_A2_ps": 0.032256666762608806,
+      "intercept_A2": 0.220627656478966,
+      "apparent_D_m2_s": 5.3761111271014676e-11,
+      "R2": 0.9854722991908402,
+      "interpretation": "finite-record descriptive fit; correlated origins, no independent-error estimate"
+    }
+  ]
+}

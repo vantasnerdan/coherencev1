@@ -1,0 +1,101 @@
+{
+  "beads": 8,
+  "steps": 20000,
+  "dt_fs": 0.5,
+  "target_temperature_K": 300.0,
+  "atoms": 6520,
+  "original_native_data": "thermal.data",
+  "source_data_sha256": "c11917afab4f26e7511a49c478671e611da17c9f38ac10717cf22cb6fd288b7e",
+  "isotope_mass_u": {
+    "Pd": 106.42,
+    "D": 2.01410177812
+  },
+  "ipi_chemical_label_D": "H",
+  "native_source_isotopes": {
+    "source": "thermal.data",
+    "masses_amu": {
+      "1": 106.42,
+      "2": 2.01410177812
+    },
+    "populated_types": [
+      1,
+      2
+    ],
+    "D_present": true
+  },
+  "native_client_mass_witness": "actual-client-masses.bin",
+  "original_to_ipi_translation_A": [
+    -20.26500000000005,
+    -20.26500000000005,
+    -20.26500000000005
+  ],
+  "ipi_to_original_translation_A": [
+    20.26500000000005,
+    20.26500000000005,
+    20.26500000000005
+  ],
+  "cell_A": [
+    [
+      40.511038808301194,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      40.511038808301194,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      40.511038808301194
+    ]
+  ],
+  "pbc": [
+    true,
+    true,
+    true
+  ],
+  "all_atoms_mobile": true,
+  "force_law": "ace-d3",
+  "model_sha256": "ab6a56f93d2e89570825930299f20174b2251bd177e7d76840066bc396037705",
+  "velocity_interpretation": "No fictitious bead velocity is a physical phonon trajectory",
+  "ensemble": "canonical PIMD at the supplied classical-relaxed lateral cell; no applied pressure or zero-quantum-stress assumption",
+  "quantum_stress": {
+    "property": "stress_cv{bar}",
+    "components": [
+      "xx",
+      "yy",
+      "zz",
+      "xy",
+      "xz",
+      "yz"
+    ],
+    "volume": "entire native cell including vacuum; not a solid-volume correction"
+  },
+  "software": {
+    "i-PI": "3.3.1",
+    "LAMMPS": "22Jul2025 Update6",
+    "ACE": "2025.12.4p1"
+  },
+  "coordinate_stride_steps": 500,
+  "coordinate_frame_dt_ps": 0.25,
+  "native_trajectory_format": "i-PI xyz, coordinates Angstrom; each bead file is a complete identical-ID atom order",
+  "gpu": true,
+  "force_trace": false,
+  "force_trace_meaning": "ASE eV/Angstrom interatomic forces, not spring forces or fictitious bead velocities",
+  "native_gpu_arguments": [
+    "-k",
+    "on",
+    "g",
+    "1",
+    "-sf",
+    "kk",
+    "-pk",
+    "kokkos",
+    "neigh",
+    "half",
+    "newton",
+    "on"
+  ]
+}

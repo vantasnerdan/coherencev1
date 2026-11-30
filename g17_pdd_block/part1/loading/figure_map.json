@@ -1,0 +1,80 @@
+{
+  "format": "g17-loading-figures-v1",
+  "case_order": ["x0", "deep", "near", "x063", "x063_vac001", "x1"],
+  "force_law_order": ["ace-d3", "eam"],
+  "figures": [
+    {
+      "id": 1,
+      "title": "Loading expands the host",
+      "files": ["figures/01-lattice-expansion.json"],
+      "source_tables": ["data/case_summary.csv", "data/measured_lattice_context.csv"],
+      "x": "actual D_per_Pd, dimensionless; use separate dilute inset",
+      "y": "a_last_half_NPT_A in Angstrom; keep a_NVE_cell_A separate",
+      "domain": {"loading": [0, 1.01], "lattice_A": [3.87, 4.36]},
+      "facets": "two force laws; mark uniform-vacancy points separately",
+      "caption": "Each point retains actual measured NPT temperature and exact atom counts. Risø beta x=0.67–0.70 has a=4.053 Angstrom with exact diffraction T unstated and electrolysis cell <=303.15 K. Schirber–Morosin x=1 at 77 K is an extrapolation, not a measurement. No error bar is invented from either source."
+    },
+    {
+      "id": 2,
+      "title": "Six-case species-resolved SED dispersion atlas",
+      "files": ["figures/02-sed-atlas.json"],
+      "source_tables": ["data/sed/{case}-{force_law}.csv", "data/measured_neutron_x063.csv"],
+      "x": "path_fraction within each named path; actual q in conventional 2pi/a r.l.u. is in every row",
+      "y": "energy_meV",
+      "domain": {"path_fraction": [0, 1], "energy_meV": [0, 110]},
+      "facets": "all six cases x two force laws x Pd/D; x0 D is an empty labelled panel, never fabricated zeros",
+      "color": "sum_mass_v2_per_meV; optionally log10 with explicitly stated plotting floor. Use a shared species-specific scale across cases and laws. Original linear powers remain in CSV.",
+      "polarization": "Three channels retained: xyz at Gamma, L/T1/T2 elsewhere; render summed power for overview, channels as selectable facets.",
+      "paths": ["Gamma-X [100]", "X-U (K image)", "Gamma-K [110]", "Gamma-L [111]", "Gamma-X [001]"],
+      "caption": "One 4.096 ps periodic-Hann window, 1.0096845 meV bins, 1.5145267 meV ENBW. These initial-label velocity correlations include disorder and site motion. Interpolate only for display, not to add q samples. Overlay measured Rowe PdD0.63 points only on the x063 symmetry paths, separating 150 K and 295 K. Never overlay them on the other loadings or the additional [001] panel. Data use the X-to-U short edge, symmetry-equivalent to X-to-K. Powers are not neutron scattering intensities."
+    },
+    {
+      "id": 3,
+      "title": "Full velocity DOS and low-energy detail",
+      "files": ["figures/03-velocity-dos.json"],
+      "source_tables": ["data/dos/{case}-{force_law}.csv"],
+      "x": "energy_meV",
+      "y": "unit_area_per_meV (each populated species normalized with a bin sum); absolute mass_v2_per_meV also retained",
+      "domain": {"main_energy_meV": [0, 110], "full_energy_meV": [0, 516.958462]},
+      "facets": "all six cases, Pd and D curves for each force law; x0 D absent",
+      "caption": "Full-q, all-channel classical velocity DOS proxy. There is no measured DOS in the neutron marker source. The full-band view retains power outside the 0–110 meV display. Do not normalize each spectral q slice independently."
+    },
+    {
+      "id": 4,
+      "title": "Nearest D distances and finite counts",
+      "files": ["figures/04-nearest-distances.json"],
+      "source_tables": ["data/nearest/{case}-{force_law}.csv", "data/case_summary.csv"],
+      "x": "D-nearest distance in Angstrom, [lo_A,hi_A)",
+      "y": "probability_density_per_A or cumulative probability_mass, with raw directed_count shown in hover/table",
+      "domain": {"dense_main_A": [0, 6], "deep_A": [20, 28]},
+      "facets": "near, deep, x063, uniform vacancy, x1; explicit x0 text 'D absent'",
+      "caption": "Every law has 82 saved coordinate frames; denominators are N_D times frames, not independent encounter counts. Deep contains one unordered pair; its two directed observations per frame coincide. Keep the full finite bins and explicit infinity overflow in CSV; do not draw an infinite-width finite-density bar. Mark 2 Angstrom with strict less-than counts from case_summary, not histogram-edge rounding. Zero sampled counts are not zero physical probability."
+    },
+    {
+      "id": 5,
+      "title": "Focused x063 force-law contrast",
+      "files": ["figures/05-x063-force-laws.json"],
+      "source_tables": ["data/sed/x063-ace-d3.csv", "data/sed/x063-eam.csv", "data/dos/x063-ace-d3.csv", "data/dos/x063-eam.csv", "data/nearest/x063-ace-d3.csv", "data/nearest/x063-eam.csv", "data/measured_neutron_x063.csv", "data/case_summary.csv"],
+      "panels": ["D Gamma-X power, 20–75 meV, matched scales", "Pd/D unit-area DOS, 0–110 meV", "D-nearest distribution, 1.5–4 Angstrom", "lattice means, measured temperatures, maxima and strict finite counts"],
+      "caption": "Same initial cohort, different force-law trajectories and different realized volumes/temperatures. Summed D Gamma 25–110 meV maxima are 39.3777/27.2615 meV; ACE D DOS maximum 43.4164 meV is not a Gamma branch. Measured 295 K x=.63 nearest-Gamma marker is 38.04 meV, with actual nonzero q retained. No fitted branch, rate or causal volume correction is implied."
+    },
+    {
+      "id": 6,
+      "title": "Balanced frozen deletion and local radial force response",
+      "files": ["figures/06-balanced-vacancy.json"],
+      "source_tables": ["data/vacancy_balanced.csv", "data/vacancy_local_force_response.csv", "data/vacancy_absolute_energies.csv"],
+      "panels": ["balanced D-induced deletion contrast (eV)", "signed outward force change by stable atom ID (eV/Angstrom), loaded Pd/D and bare-host Pd separately"],
+      "domain": {"balanced_energy_eV": [-2.25, 0.1]},
+      "caption": "Same deleted Pd ID 128 in frozen Pd32D20/Pd31D20/Pd32/Pd31 quartet. Negative balance means lower deletion cost with D in this configuration. PBE k3/k4 mesh movement is an observed difference, not an error bar enclosure. Radial forces are positive outward, not displacements. Absolute-energy zeros differ among methods; only the balanced same-method subtraction cancels species offsets. Not a cold cage, relaxed vacancy free energy, or periodic vacancy-ensemble difference."
+    }
+  ],
+  "movie_guidance": {
+    "optional": true,
+    "source_asset_id": 812399715,
+    "source_member": "g17-x063-ace-d3-classical-position-force.bin",
+    "native_steps": "0,100,...,8100",
+    "time_ps": "0,0.05,...,4.05",
+    "guidance": "If a movie is useful, render the actual fixed-cell x063 ACE coordinates using stable native IDs, periodic boundaries and the same cohort. Label classical NVE and physical time. Unwrap through adjacent frames; no interpolated frames may count as observations. No movie or image is packed."
+  },
+  "optional_diffusion": "diffusion/decision.md is separate from the paper and has no role in deciding whether figures 1–6 are delivered."
+}

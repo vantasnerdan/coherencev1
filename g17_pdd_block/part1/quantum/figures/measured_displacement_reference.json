@@ -1,0 +1,32 @@
+{
+  "citation": "H. Akiba, M. Kofu and O. Yamamuro, Hamon 27,95\u201399(2017), section4",
+  "doi": "10.5611/hamon.27.3_95",
+  "source_url": "https://www.jstage.jst.go.jp/article/hamon/27/3/27_95/_pdf/-char/en",
+  "source_pdf_sha256": "81aed134fe8bf999d9a08a0ecc55fe215c23f1b062980001e4aeef3cd3a9516b",
+  "source_pdf_bytes": 1071331,
+  "original_experiment_doi": "10.1021/jacs.6b04970",
+  "observed_state": {
+    "temperature_K": 300,
+    "composition_D_per_Pd": 0.363,
+    "nanoparticle_diameter_nm": 8.0,
+    "diameter_reported_uncertainty_nm": 0.9,
+    "geometry": "PVP-protected PdD nanoparticles, neutron powder diffraction",
+    "axis": "Powder-averaged isotropic crystallographic displacement, not a selected Cartesian direction"
+  },
+  "octahedral_D": {
+    "B_iso_A2": 1.99,
+    "B_reported_uncertainty_A2": 0.06,
+    "U_single_axis_A2": 0.025203644431031524,
+    "U_reported_uncertainty_A2": 0.0007599088773175333,
+    "radial_trace_A2": 0.07561093329309457,
+    "radial_trace_reported_uncertainty_A2": 0.0022797266319525998,
+    "radial_rms_A": 0.2749744229798375
+  },
+  "tetrahedral_D": {
+    "B_iso_A2": 14.1,
+    "B_reported_uncertainty_A2": 0.5,
+    "meaning": "The authors associate the large parameter with disorder among off-tetrahedral sites."
+  },
+  "conversion": "B_iso=8*pi^2*U_iso; the isotropic three-axis trace is 3*U_iso. Source parentheses are preserved as reported, not assigned a new confidence level.",
+  "comparison": "Unmatched composition, finite-particle surface population, site-resolved refinement and centering definition. No bulk x=.63 300K matched MSD data were recovered; no experimental correlation coefficient or agreement is inferred."
+}

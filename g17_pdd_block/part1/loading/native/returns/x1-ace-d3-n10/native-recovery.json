@@ -1,0 +1,31 @@
+{
+  "cause": "Initial tool wrapper imposed3600s timeout on the authorized sub2h case",
+  "checkpoint_source": "preparation-b.restart",
+  "checkpoint_sha256": "dbfb34c8d1c83f5dd4e9a348b9f3f7e63da96b906992119544aa1f726ecaf39e",
+  "restored_step": 4000,
+  "model_sha256": "ab6a56f93d2e89570825930299f20174b2251bd177e7d76840066bc396037705",
+  "identities_positions_velocities_masses_verified": true,
+  "bindings": {
+    "velocity": {
+      "original_sha256": "a4b616dba1eaf9ed48ce5bf1ce11f0a284430c48606bd66cad7540043bea17af",
+      "resumed_sha256": "96e54684631b95d5105863c1f66d03812355214cd8a9b25921f69a5ad82d96e0",
+      "combined_sha256": "03d4b0d291aa14368ad6f3dc4117b63b89b4657032df9e3396d851e24e55073e",
+      "checkpoint_step": 4000,
+      "actual_matching_duplicate_dropped": true,
+      "original_prefix_end_byte": 128341170
+    },
+    "positions": {
+      "original_sha256": "2b9d2dfe9e4e968accb03d8fdd2d442b748d966a6c63811b9e19208c0ff1d668",
+      "resumed_sha256": "12b790e6286b1c190383b88a1f67584842b49b4459f3420e7f038074279e2b39",
+      "combined_sha256": "fce95c3385527f0dd5b4752d6e49131f54708403d0a606bdff6fd144e8f1e508",
+      "checkpoint_step": 4000,
+      "actual_matching_duplicate_dropped": true,
+      "original_prefix_end_byte": 20999421
+    }
+  },
+  "native_final_exit": 0,
+  "integrator_state": "Stateless NVE at a completed step; source NPT fix removed; positions/velocities/box/IDs/masses verified before integration",
+  "original_native_input_sha256": "ec22e3034814f07522ccedaee23375687d7db73d351e45e681fc72962a1da3b8",
+  "internal_additional_wall_s": 1135.392022012733,
+  "original_supervisor_timeout_s": 3600
+}

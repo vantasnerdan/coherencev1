@@ -1,0 +1,112 @@
+{
+  "native_exit": 0,
+  "completed": true,
+  "recovery": {
+    "cause": "Initial tool wrapper imposed3600s timeout on the authorized sub2h case",
+    "checkpoint_source": "preparation-b.restart",
+    "checkpoint_sha256": "dbfb34c8d1c83f5dd4e9a348b9f3f7e63da96b906992119544aa1f726ecaf39e",
+    "restored_step": 4000,
+    "model_sha256": "ab6a56f93d2e89570825930299f20174b2251bd177e7d76840066bc396037705",
+    "identities_positions_velocities_masses_verified": true,
+    "bindings": {
+      "velocity": {
+        "original_sha256": "a4b616dba1eaf9ed48ce5bf1ce11f0a284430c48606bd66cad7540043bea17af",
+        "resumed_sha256": "96e54684631b95d5105863c1f66d03812355214cd8a9b25921f69a5ad82d96e0",
+        "combined_sha256": "03d4b0d291aa14368ad6f3dc4117b63b89b4657032df9e3396d851e24e55073e",
+        "checkpoint_step": 4000,
+        "actual_matching_duplicate_dropped": true,
+        "original_prefix_end_byte": 128341170
+      },
+      "positions": {
+        "original_sha256": "2b9d2dfe9e4e968accb03d8fdd2d442b748d966a6c63811b9e19208c0ff1d668",
+        "resumed_sha256": "12b790e6286b1c190383b88a1f67584842b49b4459f3420e7f038074279e2b39",
+        "combined_sha256": "fce95c3385527f0dd5b4752d6e49131f54708403d0a606bdff6fd144e8f1e508",
+        "checkpoint_step": 4000,
+        "actual_matching_duplicate_dropped": true,
+        "original_prefix_end_byte": 20999421
+      }
+    },
+    "native_final_exit": 0,
+    "integrator_state": "Stateless NVE at a completed step; source NPT fix removed; positions/velocities/box/IDs/masses verified before integration",
+    "original_native_input_sha256": "ec22e3034814f07522ccedaee23375687d7db73d351e45e681fc72962a1da3b8",
+    "internal_additional_wall_s": 1135.392022012733,
+    "original_supervisor_timeout_s": 3600
+  },
+  "ranks": 6,
+  "threads_per_rank": 1,
+  "a_last_half_A": 4.1231311958695835,
+  "T_last_half_K": 299.99537499999997,
+  "p_last_half_GPa": -0.000869627375,
+  "a_block_means_A": [
+    4.106124101991432,
+    4.121499203038573,
+    4.1230037478945,
+    4.123576245711755,
+    4.122958647133203,
+    4.12301551314822,
+    4.123191983897107,
+    4.123268449864002,
+    4.122903740526768,
+    4.123203748076619,
+    4.123252764768674,
+    4.123041004300932,
+    4.123105711196087,
+    4.123254725412118,
+    4.12294295968059,
+    4.12334491299488
+  ],
+  "scope": "Original full physical clock, continued from matching native state; not an equilibrium inference",
+  "stream": {
+    "native_normal_exit": false,
+    "source": "closed native file audit",
+    "retained_frames": 1024,
+    "segments": 1,
+    "first_step": 8,
+    "last_step": 8192,
+    "excluded_shared_native_steps": [
+      0
+    ],
+    "frame_dt_ps": 0.004,
+    "velocity_float32_component_absolute_roundoff_bound_A_ps": 3.340089056047068e-06,
+    "max_native_component_speed_A_ps": 56.03739555253777,
+    "segment_history": [
+      {
+        "first_step": 8,
+        "frames": 1024,
+        "path": "evidence/bulk/x1/n10-seed261128/ace-d3/segments/velocity-0000.npy",
+        "retained": true
+      }
+    ],
+    "model_sha256": "ab6a56f93d2e89570825930299f20174b2251bd177e7d76840066bc396037705",
+    "physical_record_ps": 4.096,
+    "equilibrium_claim": "Requires the actual native thermal/production diagnostics; stream success alone is not equilibration"
+  },
+  "spatial": {
+    "D_atoms": 4000,
+    "coordinate_frames": 82,
+    "site_referenced_MSD_A2": 0.1154841955855527,
+    "site_referenced_rms_A": 0.33982965671870474,
+    "centered_coordinate_rms_A": 0.3392510264837618,
+    "negative_variance_roundoff_A2": 0.0,
+    "nearest_denominator": "one nearest distance per D atom per coordinate frame; directed by distinct tracked atom ID",
+    "nearest_histogram_exposure": 328000,
+    "finite_nearest_observations": 328000,
+    "pbc": [
+      true,
+      true,
+      true
+    ],
+    "pair_denominator": "unordered D-D pairs within 0\u20136 Angstrom; first bin includes zero, other bins (lo,hi]; no density-derived g(r)",
+    "coordinate_interpretation": "native classical coordinate samples",
+    "zero_count_interpretation": "An observed zero is not a zero-probability or unobserved-tail bound"
+  },
+  "readout_recovery": {
+    "path": "readout-recovery.json",
+    "sha256": "707f6bf82946daac9243fd96ca73c76964edbc9f7e5e3c10058e65a3acabd590",
+    "original_native_result": {
+      "path": "readout-failure-original/native-run.json",
+      "sha256": "36529631eae3d434ea26cae87712bf13ca02d5782fe0f289a91b29c891852e3f",
+      "native_exit": 0
+    }
+  }
+}

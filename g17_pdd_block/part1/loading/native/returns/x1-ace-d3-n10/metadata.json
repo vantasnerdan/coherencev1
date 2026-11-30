@@ -1,0 +1,67 @@
+{
+  "case": "bulk-x1-ace-d3-n10",
+  "repeats": [
+    10,
+    10,
+    10
+  ],
+  "seed": 261128,
+  "requested_loading": 1.0,
+  "vacancy_fraction": 0.0,
+  "Pd_atoms": 4000,
+  "D_atoms": 4000,
+  "atoms": 8000,
+  "loading": 1.0,
+  "a_initial_A": 4.084,
+  "cell_A": [
+    [
+      40.839999999999996,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      40.839999999999996,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      40.839999999999996
+    ]
+  ],
+  "cell_origin_A": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "pbc": [
+    true,
+    true,
+    true
+  ],
+  "temperature_K": 300.0,
+  "temperature_kind": "requested target, not an inferred kinetic measurement",
+  "composition_ensemble": "Exact fixed Pd/D counts with uniformly sampled static initial sites; all atoms subsequently free",
+  "physical_system": "Fully periodic infinite-crystal supercell; not the graded/surface shot column",
+  "original_site_registry_sha256": "320017797ffe7a3d4bb01a376d916d4b7060c01a88a3b782ee04c7f9fe0eece2",
+  "block_sha256": "be756f69fda2faeee9dd62d5f4a7822844e36010c05f9a02f5ec9b4c2de304ac",
+  "q_spacing_rlu": 0.1,
+  "deep_pair_scope": null,
+  "force_law": "ace-d3",
+  "model_sha256": "ab6a56f93d2e89570825930299f20174b2251bd177e7d76840066bc396037705",
+  "dt_ps": 0.0005,
+  "frame_stride": 8,
+  "frame_dt_ps": 0.004,
+  "native_first_step": 8,
+  "native_last_step": 8192,
+  "thermal_preparation_ps": 4.0,
+  "production_ps": 4.096,
+  "frames": 1024,
+  "expected_segments": 1,
+  "segment_frames": 1024,
+  "require_relaxed_reference": false,
+  "spectral_bin_meV": 1.0096844960937499,
+  "spectral_windows": "Nonoverlapping; one window has no between-window uncertainty",
+  "velocity_unit": "A/ps"
+}

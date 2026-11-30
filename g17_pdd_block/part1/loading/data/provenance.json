@@ -1,0 +1,999 @@
+{
+  "format": "g17-loading-figure-provenance-v1",
+  "sources": {
+    "evidence/bulk/x1/n10-seed261128/ace-d3/metadata.json": {
+      "sha256": "0ecfd1b8f0da5eb9e159328119f1108ca7711a38a144f708034aeaf25f64c4f8",
+      "bytes": 1668
+    },
+    "evidence/bulk/x1/n10-seed261128/ace-d3/material-result.json": {
+      "sha256": "f2bbb046ce1a3a91b8cb2c9b4e385cd9d13fffefee797974d36393d46c92f178",
+      "bytes": 20809
+    },
+    "evidence/bulk/x1/n10-seed261128/ace-d3/spectrum.npz": {
+      "sha256": "f5d773a1675a8fe1a978eebc34b74cbe09fe812976a20d6e874f3de281a9537f",
+      "bytes": 645648
+    },
+    "evidence/bulk/x1/n10-seed261128/ace-d3/material.summary.json": {
+      "sha256": "c85a8df054af6ec02c3638de55b3def1f4d12683983e2745713662e7d942e23e",
+      "bytes": 3626
+    },
+    "evidence/bulk/x1/n10-seed261128/ace-d3/native-run.json": {
+      "sha256": "eb4878040d41e2478112e5af7a1e1bf32e1bb339ed7969f10f7035f957f7dcd6",
+      "bytes": 4473
+    },
+    "evidence/bulk/x1/n10-seed261128/ace-d3/return-manifest.json": {
+      "sha256": "32e0404474a8bee7bf7b09f5b43b878d16b994a4609d7759fcd044eb337bbfad",
+      "bytes": 13635
+    },
+    "evidence/bulk/x1/n10-seed261128/ace-d3/spatial/spatial-summary.json": {
+      "sha256": "d250d04b0c8868cab7c28dee56a8510fa5a2014c134b2fb6650404ec0f075297",
+      "bytes": 793
+    },
+    "evidence/bulk/x1/n10-seed261128/ace-d3/spatial/nearest-tail.csv": {
+      "sha256": "b42648845a36661cfacf23a6d25244c9dd42e2085702402cab9727a59a42c7d4",
+      "bytes": 13380
+    },
+    "evidence/bulk/x1/n10-seed261128/ace-d3/spatial/spatial-reduced.npz": {
+      "sha256": "9bde2219f985a98ea9cc00ba2f279c0d832caaabf612c925e4f336ca82258fe8",
+      "bytes": 203836
+    },
+    "evidence/bulk/x1/n10-seed261128/ace-d3/thermal.data": {
+      "sha256": "8d4fad9f41c1897dcbaaac2f05091fafde615846dc88fecee3b2f650ec033c05",
+      "bytes": 1048216
+    },
+    "evidence/bulk/x1/n10-seed261128/ace-d3/final.data": {
+      "sha256": "c482cb5a193de24d1cb8e1839e5cab9c1758d09ae466ba4a02b2155b0c6d9912",
+      "bytes": 1048131
+    },
+    "evidence/bulk/x1/n10-seed261128/ace-d3/sites.npz": {
+      "sha256": "320017797ffe7a3d4bb01a376d916d4b7060c01a88a3b782ee04c7f9fe0eece2",
+      "bytes": 61552
+    },
+    "evidence/bulk/x1/n10-seed261128/ace-d3/thermal-means.dat": {
+      "sha256": "cc50b639a50a46155b00ca29f16d38d057214577d01dfca1c3df8a00cb55ee1c",
+      "bytes": 522
+    },
+    "evidence/bulk/x1/n10-seed261128/ace-d3/in.bulk": {
+      "sha256": "ec22e3034814f07522ccedaee23375687d7db73d351e45e681fc72962a1da3b8",
+      "bytes": 2019
+    },
+    "evidence/bulk/x1/n10-seed261128/ace-d3/lammps.log": {
+      "sha256": "5aedcfc5350936f6ca1c0f7b7d11021837cd96638a2ea30725b4bca0596d0909",
+      "bytes": 27326
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/metadata.json": {
+      "sha256": "e87c120a62ebd52c1d9f517cbf12f89f8ed9f4be634bb2b383ed07ef278cbba0",
+      "bytes": 2616
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/material-result.json": {
+      "sha256": "420caec9eebffe883ab32fa134f365738878d9db690bcd8af7e264835a67754d",
+      "bytes": 20810
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/spectrum.npz": {
+      "sha256": "e37ae34e0070bbc152fed7d423d4cd1185829cb4e8e6d465442ad58bd55fcb8c",
+      "bytes": 646414
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/material.summary.json": {
+      "sha256": "5a84a20a97c1666fe218c73d613ad613d756068e7f6f31b8bfd958cc22973d39",
+      "bytes": 3628
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/native-run.json": {
+      "sha256": "d980298b0a376cba1db14acc1be8f64e7ce8c7f5c7d6aef15b021641b1a4dffa",
+      "bytes": 2799
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/return-manifest.json": {
+      "sha256": "6e24836fc9e3874319ac1a396275db2a4e4deff84704ecd748d725ff13d8006d",
+      "bytes": 9823
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/spatial/spatial-summary.json": {
+      "sha256": "03910afa785ad1ab88326c2db16b790de28a871eaec594c686464ddcf3afe411",
+      "bytes": 786
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/spatial/nearest-tail.csv": {
+      "sha256": "7e031acb014c661037f616bc39c94e456cfba929dee67f5f5c5b021ea011b3e4",
+      "bytes": 15136
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/spatial/spatial-reduced.npz": {
+      "sha256": "e917ef902689877d9b68891cd59a771092f9c8e09b5099405be9de10446ca797",
+      "bytes": 13058
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/thermal.data": {
+      "sha256": "a815d8339467c8621346672ba0b68934bf85cf095d00cd22519fe1b7be9f5401",
+      "bytes": 532911
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/final.data": {
+      "sha256": "b06165916cd112f839ba9baf29f95aac906796029a7b82c28dac98cc4f4269f9",
+      "bytes": 532980
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/sites.npz": {
+      "sha256": "840f066f06857c2898cc8e25f234257041938b61ece6eea8200be60d926cc6f5",
+      "bytes": 33257
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/thermal-means.dat": {
+      "sha256": "54cb2cdb6470dcd69288b84928f79fdde9ef153dd98b3967f871b84c7f70cda3",
+      "bytes": 522
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/in.bulk": {
+      "sha256": "fccf22fabe257ec37fefbc848f3cfa83f4d5ae0e18bc16ae3f04ccb580c332ed",
+      "bytes": 2782
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/lammps.log": {
+      "sha256": "e38cbe6fd4863896f22f544dc890e23a05ce81913fb62fc22ae839a40b11ed5e",
+      "bytes": 35501
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/metadata.json": {
+      "sha256": "92960fa80d6444267085fb45ad0c8c1e0161b40524e9aa3647b6019b876f8819",
+      "bytes": 2546
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/material-result.json": {
+      "sha256": "878b61eabe959cbad41879954859449a116ebab04868d8103c48b1acd5072364",
+      "bytes": 14844
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/spectrum.npz": {
+      "sha256": "7bdb7dd726e511f063b247c30c2457ae99f3d0a3904517092eef96dc8b10f805",
+      "bytes": 322820
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/material.summary.json": {
+      "sha256": "e4907c532120d03927eb39e890b5267727c33dea13d9b416ed42c7a0f4598085",
+      "bytes": 3561
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/native-run.json": {
+      "sha256": "b0a3ffeef39af06720a88756612a9f902c54f618848bf9557ac45bead3b308cd",
+      "bytes": 2748
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/return-manifest.json": {
+      "sha256": "38a1ee00b3062cd11d791472810791b86821eec37ab36838620c6e44844dd6dd",
+      "bytes": 9818
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/spatial/spatial-summary.json": {
+      "sha256": "9d8fba7e213d2a8024b9973f7d44cf428e434bbb4981c6da1c53c1af2a45446f",
+      "bytes": 737
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/spatial/nearest-tail.csv": {
+      "sha256": "0e7e8638528bd845c307646e2c76f70ba913e7441cb677570ef10f771881707e",
+      "bytes": 751
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/spatial/spatial-reduced.npz": {
+      "sha256": "b2ec2e229d56a2836c9290238f1483dfd635a2322db6cc93800e4f106351d31d",
+      "bytes": 5304
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/thermal.data": {
+      "sha256": "3e19bb96b85b9cd9c300901cc2b0be164e814742b2e4f062604e3082d3ead267",
+      "bytes": 526191
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/final.data": {
+      "sha256": "f711e73752ca51a713f6588424bd965aa5e4139b20ed02a4b01b7491b65f2d5a",
+      "bytes": 526158
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/sites.npz": {
+      "sha256": "a7a0ccb657011d02f1caa3a70d4ebb9f901529dba649a2fdc8ce21c37d17153d",
+      "bytes": 32677
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/thermal-means.dat": {
+      "sha256": "0aa8872796e04c06a1f2b318ed31f4d0b0d33373304b29a79dd68b35bc1b9afa",
+      "bytes": 525
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/in.bulk": {
+      "sha256": "17a845c8d6f9fda18ec91dc03aa10d37f561ddf6d3d9c986002cbc01395fbd96",
+      "bytes": 2756
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/lammps.log": {
+      "sha256": "e5471308b81912641fd23621f6602b70eb7d067b847b7a4369624ea31c39cf70",
+      "bytes": 35457
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/metadata.json": {
+      "sha256": "2dbce8d2269d6acfd162b77afaa39534eccc334aaed3c4f67f2dc8a007924a3c",
+      "bytes": 2540
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/material-result.json": {
+      "sha256": "440e099232ed4c7d597ee5793b9ee1b97a122cff0fc07bacb1922eda1b0033a1",
+      "bytes": 14857
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/spectrum.npz": {
+      "sha256": "4e5f6418961486086796826bc9bcb8b69c756215e6a45448bb77d3c79def9fca",
+      "bytes": 321083
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/material.summary.json": {
+      "sha256": "3ed542b83aae39e123ee11ab7d80e83e547d0071035b09e2e0d0f445bc600aed",
+      "bytes": 3549
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/native-run.json": {
+      "sha256": "d755b1dfc0a21fbf13cf61c5f22d01f5616dc929c23a4135b35d5fc08e0e6b68",
+      "bytes": 2379
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/return-manifest.json": {
+      "sha256": "24a28d25edc785d937e6595245ef37b7db9e253c61163ecd6691e5602a8a2ded",
+      "bytes": 8165
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/spatial/spatial-summary.json": {
+      "sha256": "9d8fba7e213d2a8024b9973f7d44cf428e434bbb4981c6da1c53c1af2a45446f",
+      "bytes": 737
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/spatial/nearest-tail.csv": {
+      "sha256": "0e7e8638528bd845c307646e2c76f70ba913e7441cb677570ef10f771881707e",
+      "bytes": 751
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/spatial/spatial-reduced.npz": {
+      "sha256": "b204668e6d6ed242a0e495a5988770763cb756baf0ed9e02a551fd9fce2b6ef4",
+      "bytes": 5305
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/thermal.data": {
+      "sha256": "35194803e535ec98824684fd1118476d4a20cb331f974593679bd64ebfc90afc",
+      "bytes": 526081
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/final.data": {
+      "sha256": "4efbaf57742f6ed8eb5219c105f6ae42f528829f5c43f0e17dfea5a1650846cb",
+      "bytes": 526128
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/sites.npz": {
+      "sha256": "a7a0ccb657011d02f1caa3a70d4ebb9f901529dba649a2fdc8ce21c37d17153d",
+      "bytes": 32677
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/thermal-means.dat": {
+      "sha256": "c4c52b5e26284e27aaa63f0351c6068b631472e5330a6c9d4588b48aa0561c44",
+      "bytes": 521
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/in.bulk": {
+      "sha256": "b09185bb73c9bf471160ccd877cf23e9dcaf8764af83c934bc4c3067aa56768d",
+      "bytes": 2717
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/lammps.log": {
+      "sha256": "92fdfb53125bfe38b8047753d21d6c03eb740bcdd4a47d2d15c70ec15a49b05f",
+      "bytes": 34890
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/metadata.json": {
+      "sha256": "453b281f35f0ce4686580ebcb2c4924aec3a7c2ad89837136eb949a129fe895d",
+      "bytes": 2575
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/material-result.json": {
+      "sha256": "d7a8014da9c7d28bc353e94d1275a287a0fa44df3bb1bb1e64f5003b7de1f425",
+      "bytes": 20858
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/spectrum.npz": {
+      "sha256": "66bed1bd197fe91da4e4e8fcedf2fcdadf72b245ef3221761d3e18422ec4484b",
+      "bytes": 645734
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/material.summary.json": {
+      "sha256": "6f5b5a9c8a19b47f1e456b3446188e7775752595d3321f1f5a4ba184be161de6",
+      "bytes": 3670
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/native-run.json": {
+      "sha256": "7f4375d0557074b2cfde53f99e624261cd9de62da16dd8744fc2532c4e2aced8",
+      "bytes": 2450
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/return-manifest.json": {
+      "sha256": "ab721e1261121ab155cda66b8fdc51cf54f722a3d4a7e71d43dc45cd87190cea",
+      "bytes": 8181
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/spatial/spatial-summary.json": {
+      "sha256": "5a52374945b5c64df10173ea22536c08fadba9f4da893a3eee99eb4d85d22395",
+      "bytes": 794
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/spatial/nearest-tail.csv": {
+      "sha256": "20b5a0f7f5f39dc2173f8bd77a32a397ed35a057e55219b77736718a48ebd287",
+      "bytes": 15396
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/spatial/spatial-reduced.npz": {
+      "sha256": "28850fafa518d0abc58905f639e7d6373dfa1c167845710ae41d869f8f4b5952",
+      "bytes": 134519
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/thermal.data": {
+      "sha256": "57b2ad15ae03b848d1020383ba5024afbf706ba61264d6244f7ac0b17ee1025e",
+      "bytes": 845707
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/final.data": {
+      "sha256": "cbad2a39f85bc5342b3eec443c02b8453bbd9b8a78aee6ebab5ff52cf38a138d",
+      "bytes": 845609
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/sites.npz": {
+      "sha256": "14c2627e2a20326945aad367006050da5286c3979da6d40f4cae5fc8620816e2",
+      "bytes": 51784
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/thermal-means.dat": {
+      "sha256": "19135a9d11c6f37778860cb9bba935c85fd71835bb608ef37134aecc57e7430b",
+      "bytes": 528
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/in.bulk": {
+      "sha256": "1c1a4f1faaa542da4fc59f0b867073bb2c4ef488bd20c6f754790d2189ef9c23",
+      "bytes": 2873
+    },
+    "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/lammps.log": {
+      "sha256": "636bdd07e61e80b0d7ae85a2f20a48518a0ec1ffb646284a8d1f82e1c2f63af1",
+      "bytes": 35585
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/metadata.json": {
+      "sha256": "827a12fc8a1a326f4f47a77cce0e218290f5e0f79a13122e240fd39aec5e82f8",
+      "bytes": 2718
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/material-result.json": {
+      "sha256": "0d38feb26e1a073c663d5d439165ab95956d12a2b711ca9a7e972bc763db3c01",
+      "bytes": 23755
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/spectrum.npz": {
+      "sha256": "cffc9617a8b1d3543b3a8a74c9390d48eeb1eeed8cf53c609a13199a180f33d3",
+      "bytes": 989058
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/material.summary.json": {
+      "sha256": "882207544eaf7a9ced664e2dff7c865304d31d9d6c98323da48dcfa2fc9bd05b",
+      "bytes": 3750
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/native-run.json": {
+      "sha256": "f97e454c66e3706d813a4698f79c77be05ff5d9e90670f38ea5ca7829869b796",
+      "bytes": 2794
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/return-manifest.json": {
+      "sha256": "fe7c87030506d010dd76baa702ccf010caa573f58a6d6cc134d1a3280701dfa7",
+      "bytes": 11659
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/spatial/spatial-summary.json": {
+      "sha256": "40705b1f0df397c6a525284ec89c52841b335b616cb390ee5a2e4fb2601275ce",
+      "bytes": 785
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/spatial/nearest-tail.csv": {
+      "sha256": "acce30204b29d159aefed260698688a82104a7681e3802db7a1d03dade40565a",
+      "bytes": 12654
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/spatial/spatial-reduced.npz": {
+      "sha256": "170a5c8f9f63e8a1ffcfb6a84e2dd9066c3df87c6fdb9eb076734d359a917167",
+      "bytes": 5674
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/thermal.data": {
+      "sha256": "547db252bb95fab86438adb999084919eaa66249af89a0931df0d17e777200be",
+      "bytes": 3092362
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/final.data": {
+      "sha256": "e5248abab05753ef11c04ca25b9679204edf730fa1d005bb726c6924da57a5d2",
+      "bytes": 3092255
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/sites.npz": {
+      "sha256": "3e5dcd8604808e5854225acc3a3248b2041245e52b7a430afc5e28237dc4c092",
+      "bytes": 181267
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/thermal-means.dat": {
+      "sha256": "2077864a1dd98ed15d511297f523b1e6e0026ce99284a957324f8bcf81caed8a",
+      "bytes": 512
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/in.bulk": {
+      "sha256": "8e83038eabf5940d2a5060ed178e0486076a11e945433614d2a3618234512fd0",
+      "bytes": 2787
+    },
+    "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/lammps.log": {
+      "sha256": "76c6328a414803b728ebf9c9bef581f84f15e954d617e770fb2c5e9f8ca9f170",
+      "bytes": 35517
+    },
+    "evidence/gpu-returns/x063-ace-d3/metadata.json": {
+      "sha256": "72d947dbe86a4b2bba2e6c48e12b5dc2eabae1f3b0c5b6f7f7059a11d6e91bc5",
+      "bytes": 2553
+    },
+    "evidence/gpu-returns/x063-ace-d3/material-result.json": {
+      "sha256": "1c2d940e1d93abd2ea5a912776ca7b67fdcf98adf3d2f00563fe0024e40e4437",
+      "bytes": 20796
+    },
+    "evidence/gpu-returns/x063-ace-d3/spectrum.npz": {
+      "sha256": "bf26d1d6753016adb798375e94b90232ec5892f925f6da22cf2a0510f24d3f5b",
+      "bytes": 645704
+    },
+    "evidence/gpu-returns/x063-ace-d3/material.summary.json": {
+      "sha256": "35c32e87ded47ba4c591292be877bba92688cdce34b49d0a1b11e2d032faf475",
+      "bytes": 3627
+    },
+    "evidence/gpu-returns/x063-ace-d3/native-run.json": {
+      "sha256": "f1e1abb1971979683d26a5250f8e21d003a12972baa4ba3fded253fa49458034",
+      "bytes": 2796
+    },
+    "evidence/gpu-returns/x063-ace-d3/return-manifest.json": {
+      "sha256": "9c9f3d50c13db2d5f0e1e1cb4b8e3eee4cd208874115c05b397fd54e993bec7b",
+      "bytes": 9824
+    },
+    "evidence/gpu-returns/x063-ace-d3/spatial/spatial-summary.json": {
+      "sha256": "84d136dc78bb8b855406062968f3a12853ba962ac717abbe3ff7bf1396361c68",
+      "bytes": 792
+    },
+    "evidence/gpu-returns/x063-ace-d3/spatial/nearest-tail.csv": {
+      "sha256": "0a3f8890772cde9b9a22cd49fd514b17c3453c80382626a638967d3a6d1e82e7",
+      "bytes": 15421
+    },
+    "evidence/gpu-returns/x063-ace-d3/spatial/spatial-reduced.npz": {
+      "sha256": "89a3cdc1d010e3467a7f6dd980e95dfc64481dd2eaac1e57e089ce9f9544c39c",
+      "bytes": 135339
+    },
+    "evidence/gpu-returns/x063-ace-d3/thermal.data": {
+      "sha256": "c11917afab4f26e7511a49c478671e611da17c9f38ac10717cf22cb6fd288b7e",
+      "bytes": 854172
+    },
+    "evidence/gpu-returns/x063-ace-d3/final.data": {
+      "sha256": "64cc2ccac1cbdd1faaa9083714e8f99e74621c8bb11c9f8447b19c003953e342",
+      "bytes": 854232
+    },
+    "evidence/gpu-returns/x063-ace-d3/sites.npz": {
+      "sha256": "36c05a04c1d0eb474828f68a911dea2075ec55f0d007481b64c2bb337dee520e",
+      "bytes": 52204
+    },
+    "evidence/gpu-returns/x063-ace-d3/thermal-means.dat": {
+      "sha256": "1f4c409852680374a2134383c0134b57920a72f6eb2fb230fa4f21d8d9842a7d",
+      "bytes": 526
+    },
+    "evidence/gpu-returns/x063-ace-d3/in.bulk": {
+      "sha256": "f77e02050253b344f5f77459a1008a3edbad40a1bfeb8f57f2edab62b78b3940",
+      "bytes": 2782
+    },
+    "evidence/gpu-returns/x063-ace-d3/lammps.log": {
+      "sha256": "e43bdd367c24447745f710f8d02f5ae754e93a6323aba07d55e1e2a4a12dd578",
+      "bytes": 35491
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/metadata.json": {
+      "sha256": "a3c1fc603cb4affd422256553d81cf193795a009880a241b03e51d70f9798c5f",
+      "bytes": 2970
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/material-result.json": {
+      "sha256": "13762f47a916030a451751f0e5552a14bf9544e2d9791f0fcefc6d8cecc5cc9e",
+      "bytes": 23748
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/spectrum.npz": {
+      "sha256": "e939dd4c7621f32db64a609879522cd6d9bb41ac11e6faa7ca2337055936135b",
+      "bytes": 978929
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/material.summary.json": {
+      "sha256": "3b2f8e43c079800168408ca2a15013349a9234d781827ff005fb58bfa8d35310",
+      "bytes": 3741
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/native-run.json": {
+      "sha256": "c15cd332a586198b464637a7cb497429069e50a0b77a8fac621db8d9fa20144e",
+      "bytes": 3260
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/return-manifest.json": {
+      "sha256": "83848da370783026a025af0556df40c23bda7bae1906cea5adcdf6a80f7ee31c",
+      "bytes": 10057
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/spatial/spatial-summary.json": {
+      "sha256": "338ee35c2ad860f1d76776398f4917369566254e56088ea7f25893c655cb9bcb",
+      "bytes": 785
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/spatial/nearest-tail.csv": {
+      "sha256": "45c0507f15ae638aed131808e5143a4605ec30701535d84e0a7b239fee516149",
+      "bytes": 12565
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/spatial/spatial-reduced.npz": {
+      "sha256": "006a580b626af16450c06ad931d00f72738b9998fac42fb28b951c09ce29aed9",
+      "bytes": 5674
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/thermal.data": {
+      "sha256": "a16114d883aed65f15ef444bdb83c1c19c9bed9c55ea5eb49e8793a998b5c7f9",
+      "bytes": 3091931
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/final.data": {
+      "sha256": "f4160fe56283b00c1176774e36284d893cc8b5c95595ea635a1654b28f0de986",
+      "bytes": 3092076
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/sites.npz": {
+      "sha256": "3e5dcd8604808e5854225acc3a3248b2041245e52b7a430afc5e28237dc4c092",
+      "bytes": 181267
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/thermal-means.dat": {
+      "sha256": "40dd8b24bd4963f0268dc0388f93cfa9587f807aa91e4fc63ad9f3e2eef08e09",
+      "bytes": 510
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/in.bulk": {
+      "sha256": "29918f0a01428ce0f7d43d6b956e6d7627e1c69a485b79da5207973b68dcfb4b",
+      "bytes": 2865
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/lammps.log": {
+      "sha256": "b4311ead2bd9c7e01f69efbe23b4aaf63ecde026faa453711cc242644be4b0be",
+      "bytes": 35069
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/metadata.json": {
+      "sha256": "0270bbd3bb43118d128b9eb298c16d3ceb42cb823eafba183d54cedafcb23f66",
+      "bytes": 2868
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/material-result.json": {
+      "sha256": "9994970c63c3ca21a30f2c104ece30c3cdedf3e93f14378e64b0c6bb033d8ef3",
+      "bytes": 20810
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/spectrum.npz": {
+      "sha256": "715842e4978ead0bdadea9502e9d3fc3db0fdb4314b728396a9fe60c020631da",
+      "bytes": 642652
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/material.summary.json": {
+      "sha256": "01650785d73cfdf685d8b70c45135581753e0b94102ee9a6092ab3fea6bf56d5",
+      "bytes": 3623
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/native-run.json": {
+      "sha256": "457015f1990473f9ae919667ad6a70e4cb5d0ac69f2196c3f677554023f17fea",
+      "bytes": 2890
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/return-manifest.json": {
+      "sha256": "d4ce7bb4576b1ab532e5456536dd2cac0f66d740c6740ebc11e9e2804c57a9c9",
+      "bytes": 8170
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/spatial/spatial-summary.json": {
+      "sha256": "24a9b8e3c92a5ef3975db128b836a777cb4dbb5fc04a90df5df4793d26475e60",
+      "bytes": 784
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/spatial/nearest-tail.csv": {
+      "sha256": "aac9faba7b239041db6a7fa996eaebb1b1eb2c3ad3cf5a7b80f70d99ec65022f",
+      "bytes": 15103
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/spatial/spatial-reduced.npz": {
+      "sha256": "9898ece3731c6cef0896fc2fdc883075a63f1ba3e0f7311a93227909d57c52d0",
+      "bytes": 13228
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/thermal.data": {
+      "sha256": "1fd7f34ead48bdde7b69a5db0a1e3f7a8b80295bb41fa7801728fe33251671f7",
+      "bytes": 532971
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/final.data": {
+      "sha256": "ca4a0bdde782bb9fa021d88beaba8bcf67b785a0363105fa8f3cea8675e2ee8c",
+      "bytes": 532972
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/sites.npz": {
+      "sha256": "840f066f06857c2898cc8e25f234257041938b61ece6eea8200be60d926cc6f5",
+      "bytes": 33257
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/thermal-means.dat": {
+      "sha256": "bc75ca946f36f35fe686766564bcc0635fef676bb854f0eab67bd495f01a38eb",
+      "bytes": 527
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/in.bulk": {
+      "sha256": "20f566988a2e6fb04bd729a246f6e7f9d6c707fc2159b04dba07a213e0555d97",
+      "bytes": 2860
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/lammps.log": {
+      "sha256": "60bb621381b168339ae0e294d4f419362ff26f318164b2e953a6b7a4b479d1a7",
+      "bytes": 35053
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/metadata.json": {
+      "sha256": "3aeca7e0707e5327969d86175b485934e2c5d43d35ba7380d814fecca3325fbd",
+      "bytes": 2827
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/material-result.json": {
+      "sha256": "cd4f47df569581c7115ad9865f64620751a466441b37787f3010c021324df657",
+      "bytes": 20801
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/spectrum.npz": {
+      "sha256": "bf13fa466264488f9e076cdb638df6bd225760980dc6a7ed42cd332112b67f54",
+      "bytes": 643670
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/material.summary.json": {
+      "sha256": "f26e4aaa96e32357d2de1cf24eb29a1d48db2b4af8acf7e754b9dba83a24f898",
+      "bytes": 3669
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/native-run.json": {
+      "sha256": "871d0d6709b0386fb355f0a2011476b772c5f545152650ff6228cc7e6a4d764a",
+      "bytes": 2899
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/return-manifest.json": {
+      "sha256": "7e6edf1ca69287463cd5bb5a187053e1513f8be61723ded5a19b9fb8c71dd989",
+      "bytes": 8178
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/spatial/spatial-summary.json": {
+      "sha256": "45d57f84a53b50496e3b718006e05a23c8e973266459fa8cba0e0985458e4ae8",
+      "bytes": 791
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/spatial/nearest-tail.csv": {
+      "sha256": "c682777d13c696992ef337911e24a6c13abeafbcdff516ba468866302afffe5f",
+      "bytes": 15084
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/spatial/spatial-reduced.npz": {
+      "sha256": "10814b04fd16379b2f3612f74dc402ef42721c612156155feed9a74406589326",
+      "bytes": 134716
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/thermal.data": {
+      "sha256": "4e4c71f6e2354286714160cf4bc7f3267281e015677720f371c652045cbbccac",
+      "bytes": 845906
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/final.data": {
+      "sha256": "f682760c1dff97f66c409d7bdcf3caa6d02fd744e8ec41c5ccefa8d1a05601f3",
+      "bytes": 846069
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/sites.npz": {
+      "sha256": "14c2627e2a20326945aad367006050da5286c3979da6d40f4cae5fc8620816e2",
+      "bytes": 51784
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/thermal-means.dat": {
+      "sha256": "1b2ec6cbab000d54b5d27ebce5d8811715bf89a48ec34403d5e59492385c1dd0",
+      "bytes": 520
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/in.bulk": {
+      "sha256": "8a88e654b2b6dffb08603e0d9305a110cb6f63ffa1202a3bc903a50d0120a37e",
+      "bytes": 2951
+    },
+    "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/lammps.log": {
+      "sha256": "c7c83dd4909c9fc36c9c062e0fc8d44303255e672f7b64f24977a21b403baae4",
+      "bytes": 35132
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/metadata.json": {
+      "sha256": "59376cc11daf142cc0268376d6d505034d380dc98047776f4741195742630f4b",
+      "bytes": 2805
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/material-result.json": {
+      "sha256": "e49cc3bf5a984a569a88a98375e790a05b926e81d31c8e1599cc62c8f733b2f6",
+      "bytes": 20802
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/spectrum.npz": {
+      "sha256": "320dd4633a80278178552f881d66b7508357f4d15d66660f703fe6101f702b6a",
+      "bytes": 643497
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/material.summary.json": {
+      "sha256": "0d31ec85ed03d4b41ca73061e9c25b04b953c2c18f01d18439786f9430bf2c22",
+      "bytes": 3624
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/native-run.json": {
+      "sha256": "2a22927db281ebcd1779a753de8eb2bffcc7c3d7eaf811515e53bd6f68aeccb2",
+      "bytes": 2894
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/return-manifest.json": {
+      "sha256": "828297878a6fd7d44879a994392a6bd3deb5bd14e361714af81e61f18072d780",
+      "bytes": 8171
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/spatial/spatial-summary.json": {
+      "sha256": "50d55b43a12cf62de65de34d6c1ed17e39d162640f3431618b04e6bf734b8435",
+      "bytes": 791
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/spatial/nearest-tail.csv": {
+      "sha256": "6a4e0ab6b1f3aa579010b23b9dd8291712b8ec955d54c0346c3527986fe6b40e",
+      "bytes": 15045
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/spatial/spatial-reduced.npz": {
+      "sha256": "ce71806581eaf01be3b1d68f95a85286a8eaca8fea618616afecc7b6f8e923b9",
+      "bytes": 135902
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/thermal.data": {
+      "sha256": "07ae73c51e6f05dd897b8913dd74ecc2ce6831cce1fb3d361e47036eceada006",
+      "bytes": 854311
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/final.data": {
+      "sha256": "d4d690df54900cd034164d70d4ea70dfbad6e198c54d480e4d076361c4dc1d0b",
+      "bytes": 854552
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/sites.npz": {
+      "sha256": "36c05a04c1d0eb474828f68a911dea2075ec55f0d007481b64c2bb337dee520e",
+      "bytes": 52204
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/thermal-means.dat": {
+      "sha256": "18898cf55d7c9387c8cc022ea1d970f695d16761ff6ddf31c44c939b138753ba",
+      "bytes": 530
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/in.bulk": {
+      "sha256": "0dcc8217d563190971b77359ca5d35565eb5e0ad0f7dc8473f9f64180b1cc8a3",
+      "bytes": 2860
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/lammps.log": {
+      "sha256": "c22503127b723da49c40691682fa695089955d94e5b0938fa8d7f882d844a963",
+      "bytes": 35043
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/metadata.json": {
+      "sha256": "9334413280e88dabb47c2c87b0d551414f42c145a2e68967dd72d53888b0d7d5",
+      "bytes": 2840
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/material-result.json": {
+      "sha256": "098088ef0229aab9d27ac2dfabc693341d57c6d789962e1f9647418367ef8f8f",
+      "bytes": 20753
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/spectrum.npz": {
+      "sha256": "aba6cab0037bc88eb65f548f208004dbbdfc63e5f1090d6b1af126b6e7b0cde5",
+      "bytes": 643267
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/material.summary.json": {
+      "sha256": "405568d7d1268adce94a196a4523bb1418f2ce5bee2b590e64bf362f06330417",
+      "bytes": 3612
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/native-run.json": {
+      "sha256": "121f63c24a41f7675cf256f352128cbb0d65834c561b78785387dd6086048191",
+      "bytes": 2890
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/return-manifest.json": {
+      "sha256": "4da84b606375fd14b14d895220072396a84b6700495eb85e81137ded774b32f2",
+      "bytes": 8171
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/spatial/spatial-summary.json": {
+      "sha256": "e50381c28315904b833d8a4a0f6fc1a3230bc34934d71412c3c41ea93c127a8a",
+      "bytes": 791
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/spatial/nearest-tail.csv": {
+      "sha256": "10fd597dca8e2db3becc994ac50d5cf3cd205d081f93aac659bdf17b374d60ca",
+      "bytes": 13252
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/spatial/spatial-reduced.npz": {
+      "sha256": "bf96ad0a224680c7941b0ea1fce97595e0c133b62e790fecb3360dcf9254e1bf",
+      "bytes": 203698
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/thermal.data": {
+      "sha256": "a3421b78b5164375b2f475bdc858752153d81f3c7ea454cc0299de69155e102b",
+      "bytes": 1047155
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/final.data": {
+      "sha256": "498f9015e32bf61968e6eb0b8af61b73095afa22d2fa65e27e6887dc721fd90b",
+      "bytes": 1047504
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/sites.npz": {
+      "sha256": "320017797ffe7a3d4bb01a376d916d4b7060c01a88a3b782ee04c7f9fe0eece2",
+      "bytes": 61552
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/thermal-means.dat": {
+      "sha256": "73c2ae4893281dc4404cbae783ac847b117180d9a6c1f3c16cbe921a7337ccbc",
+      "bytes": 522
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/in.bulk": {
+      "sha256": "a3fd4a51114e80590e0665709d5ce2f3da46c19e3d05d936bf729b93bc01918f",
+      "bytes": 2834
+    },
+    "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/lammps.log": {
+      "sha256": "402048e691c849752fd34780db0a6a81b6a0e2cc28934b15cab27281eafcb1c1",
+      "bytes": 35012
+    },
+    "reference/neutron_pdd063.csv": {
+      "sha256": "0a9c3b16ccb02fcdae5d65719dc8a8ffb8933078a768441f0da264d3f0054ae7",
+      "bytes": 11701
+    },
+    "reference/sources.json": {
+      "sha256": "8615b8a537c0e7a3c9e87e32f994230dcbb92cdf55b6f8a58617c40755e736e4",
+      "bytes": 19655
+    },
+    "reference/materials.json": {
+      "sha256": "18bcb5965d766c5d287b1c7e370bdd50bce2a43906bc23a7d52d175c1321912f",
+      "bytes": 7341
+    },
+    "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz": {
+      "sha256": "aa819f39fdef45519e57500e98d961fe9d96782a24a58fdc2ddeecf9b5433735",
+      "bytes": 184452
+    },
+    "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/comparison.json": {
+      "sha256": "7b8df33b6bd817964f84bebfd70b01436907b9cba82a88e3b3e295782f6d933e",
+      "bytes": 17212,
+      "asset_id": 806087459
+    },
+    "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k3/thermal-bulk/point.json": {
+      "sha256": "323c8136a94d6ae7677c93d043338cedcbb7f4d6be6bf6cb40e8e43cbb1efd32",
+      "bytes": 17284,
+      "asset_id": 806087459
+    },
+    "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k3/thermal-vacancy/point.json": {
+      "sha256": "2f9393a9aa41a68385fdeb278cd941893e4817b82a115951f7d574ee2505058d",
+      "bytes": 17074,
+      "asset_id": 806087459
+    },
+    "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k3/matched-Pd-host/point.json": {
+      "sha256": "824940b85c8e3869c4a2e2c6679f62b68b2da35b3990dd886af32b8f4f514a4c",
+      "bytes": 12878,
+      "asset_id": 806087459
+    },
+    "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k3/matched-Pd-vacancy-host/point.json": {
+      "sha256": "4278804da9d5d8f7d2831dec01a2396486e66b5398747a38594b6ebe5f8e45e2",
+      "bytes": 12681,
+      "asset_id": 806087459
+    },
+    "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k4/thermal-bulk/point.json": {
+      "sha256": "c2d02a44be8e13b59c08ffd3fa0ce4c667fd125c6e89f56299f379fcba3a4c5e",
+      "bytes": 18952,
+      "asset_id": 806087459
+    },
+    "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k4/thermal-vacancy/point.json": {
+      "sha256": "3d87021efee8a3862c3018bec888266cdae983943077f6f46c68d88b9cc6256e",
+      "bytes": 18739,
+      "asset_id": 806087459
+    },
+    "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k4/matched-Pd-host/point.json": {
+      "sha256": "79ae067d09b94d7fbf9652c5cab03d1642fcd3603b4d55a6d07f79fdfbac615b",
+      "bytes": 14534,
+      "asset_id": 806087459
+    },
+    "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k4/matched-Pd-vacancy-host/point.json": {
+      "sha256": "3980604f6de9c1b22afd0e3f8296826d706d64b62aa7b7537f838941f78db5ff",
+      "bytes": 14314,
+      "asset_id": 806087459
+    },
+    "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/frames/frames.json": {
+      "sha256": "b6bd984dca1abaf25b071314c65e0b5e1e0eb31f4d99aad3e0fea754db647e8a",
+      "bytes": 5984,
+      "asset_id": 806087459
+    }
+  },
+  "tables": {
+    "sed/x1-ace-d3.csv": [
+      "evidence/bulk/x1/n10-seed261128/ace-d3/spectrum.npz",
+      "evidence/bulk/x1/n10-seed261128/ace-d3/material.summary.json"
+    ],
+    "dos/x1-ace-d3.csv": [
+      "evidence/bulk/x1/n10-seed261128/ace-d3/spectrum.npz"
+    ],
+    "nearest/x1-ace-d3.csv": [
+      "evidence/bulk/x1/n10-seed261128/ace-d3/spatial/spatial-reduced.npz",
+      "evidence/bulk/x1/n10-seed261128/ace-d3/spatial/spatial-summary.json"
+    ],
+    "sed/near-ace-d3.csv": [
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/spectrum.npz",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/material.summary.json"
+    ],
+    "dos/near-ace-d3.csv": [
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/spectrum.npz"
+    ],
+    "nearest/near-ace-d3.csv": [
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/spatial/spatial-reduced.npz",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/spatial/spatial-summary.json"
+    ],
+    "sed/x0-ace-d3.csv": [
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/spectrum.npz",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/material.summary.json"
+    ],
+    "dos/x0-ace-d3.csv": [
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/spectrum.npz"
+    ],
+    "sed/x0-eam.csv": [
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/spectrum.npz",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/material.summary.json"
+    ],
+    "dos/x0-eam.csv": [
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/spectrum.npz"
+    ],
+    "sed/x063_vac001-ace-d3.csv": [
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/spectrum.npz",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/material.summary.json"
+    ],
+    "dos/x063_vac001-ace-d3.csv": [
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/spectrum.npz"
+    ],
+    "nearest/x063_vac001-ace-d3.csv": [
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/spatial/spatial-reduced.npz",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/spatial/spatial-summary.json"
+    ],
+    "sed/deep-ace-d3.csv": [
+      "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/spectrum.npz",
+      "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/material.summary.json"
+    ],
+    "dos/deep-ace-d3.csv": [
+      "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/spectrum.npz"
+    ],
+    "nearest/deep-ace-d3.csv": [
+      "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/spatial/spatial-reduced.npz",
+      "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/spatial/spatial-summary.json"
+    ],
+    "sed/x063-ace-d3.csv": [
+      "evidence/gpu-returns/x063-ace-d3/spectrum.npz",
+      "evidence/gpu-returns/x063-ace-d3/material.summary.json"
+    ],
+    "dos/x063-ace-d3.csv": [
+      "evidence/gpu-returns/x063-ace-d3/spectrum.npz"
+    ],
+    "nearest/x063-ace-d3.csv": [
+      "evidence/gpu-returns/x063-ace-d3/spatial/spatial-reduced.npz",
+      "evidence/gpu-returns/x063-ace-d3/spatial/spatial-summary.json"
+    ],
+    "sed/deep-eam.csv": [
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/spectrum.npz",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/material.summary.json"
+    ],
+    "dos/deep-eam.csv": [
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/spectrum.npz"
+    ],
+    "nearest/deep-eam.csv": [
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/spatial/spatial-reduced.npz",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/spatial/spatial-summary.json"
+    ],
+    "sed/near-eam.csv": [
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/spectrum.npz",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/material.summary.json"
+    ],
+    "dos/near-eam.csv": [
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/spectrum.npz"
+    ],
+    "nearest/near-eam.csv": [
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/spatial/spatial-reduced.npz",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/spatial/spatial-summary.json"
+    ],
+    "sed/x063_vac001-eam.csv": [
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/spectrum.npz",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/material.summary.json"
+    ],
+    "dos/x063_vac001-eam.csv": [
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/spectrum.npz"
+    ],
+    "nearest/x063_vac001-eam.csv": [
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/spatial/spatial-reduced.npz",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/spatial/spatial-summary.json"
+    ],
+    "sed/x063-eam.csv": [
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/spectrum.npz",
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/material.summary.json"
+    ],
+    "dos/x063-eam.csv": [
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/spectrum.npz"
+    ],
+    "nearest/x063-eam.csv": [
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/spatial/spatial-reduced.npz",
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/spatial/spatial-summary.json"
+    ],
+    "sed/x1-eam.csv": [
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/spectrum.npz",
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/material.summary.json"
+    ],
+    "dos/x1-eam.csv": [
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/spectrum.npz"
+    ],
+    "nearest/x1-eam.csv": [
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/spatial/spatial-reduced.npz",
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/spatial/spatial-summary.json"
+    ],
+    "case_summary.csv": [
+      "evidence/bulk/x1/n10-seed261128/ace-d3/material-result.json",
+      "evidence/bulk/x1/n10-seed261128/ace-d3/spectrum.npz",
+      "evidence/bulk/x1/n10-seed261128/ace-d3/spatial/spatial-summary.json",
+      "evidence/bulk/x1/n10-seed261128/ace-d3/spatial/nearest-tail.csv",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/material-result.json",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/spectrum.npz",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/spatial/spatial-summary.json",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/near/n10-seed261128/ace-d3/spatial/nearest-tail.csv",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/material-result.json",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/spectrum.npz",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/spatial/spatial-summary.json",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/ace-d3/spatial/nearest-tail.csv",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/material-result.json",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/spectrum.npz",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/spatial/spatial-summary.json",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x0/n10-seed261128/eam/spatial/nearest-tail.csv",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/material-result.json",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/spectrum.npz",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/spatial/spatial-summary.json",
+      "evidence/gpu-returns/ace-controls-and-Pd/evidence/bulk/x063_vac001/n10-seed261128/ace-d3/spatial/nearest-tail.csv",
+      "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/material-result.json",
+      "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/spectrum.npz",
+      "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/spatial/spatial-summary.json",
+      "evidence/gpu-returns/deep-ACE/evidence/bulk/deep/n18-seed261128/ace-d3/spatial/nearest-tail.csv",
+      "evidence/gpu-returns/x063-ace-d3/material-result.json",
+      "evidence/gpu-returns/x063-ace-d3/spectrum.npz",
+      "evidence/gpu-returns/x063-ace-d3/spatial/spatial-summary.json",
+      "evidence/gpu-returns/x063-ace-d3/spatial/nearest-tail.csv",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/material-result.json",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/spectrum.npz",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/spatial/spatial-summary.json",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/deep/n18-seed261128/eam/spatial/nearest-tail.csv",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/material-result.json",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/spectrum.npz",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/spatial/spatial-summary.json",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/near/n10-seed261128/eam/spatial/nearest-tail.csv",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/material-result.json",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/spectrum.npz",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/spatial/spatial-summary.json",
+      "evidence/gpu-returns/zhou-D-B/evidence/bulk/x063_vac001/n10-seed261128/eam/spatial/nearest-tail.csv",
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/material-result.json",
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/spectrum.npz",
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/spatial/spatial-summary.json",
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x063/n10-seed261128/eam/spatial/nearest-tail.csv",
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/material-result.json",
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/spectrum.npz",
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/spatial/spatial-summary.json",
+      "evidence/gpu-returns/zhou-D-corrected/evidence/bulk/x1/n10-seed261128/eam/spatial/nearest-tail.csv"
+    ],
+    "measured_neutron_x063.csv": [
+      "reference/neutron_pdd063.csv",
+      "reference/sources.json"
+    ],
+    "measured_lattice_context.csv": [
+      "reference/materials.json"
+    ],
+    "vacancy_balanced.csv": [
+      "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/comparison.json",
+      "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz"
+    ],
+    "vacancy_local_force_response.csv": [
+      "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/comparison.json"
+    ],
+    "vacancy_absolute_energies.csv": [
+      "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k3/thermal-bulk/point.json",
+      "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k3/thermal-vacancy/point.json",
+      "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k3/matched-Pd-host/point.json",
+      "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k3/matched-Pd-vacancy-host/point.json",
+      "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k4/thermal-bulk/point.json",
+      "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k4/thermal-vacancy/point.json",
+      "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k4/matched-Pd-host/point.json",
+      "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/native/k4/matched-Pd-vacancy-host/point.json",
+      "evidence/gpu-returns/g17-frozen-pdd-gpaw-reference-original.tar.gz:g17-frozen-pdd-reference/frames/frames.json"
+    ]
+  },
+  "semantics": {
+    "nearest": "[lo,hi); directed D atom-frame counts, correlated in time; x0 absent",
+    "SED": "mass-weighted velocity power in u(Angstrom/ps)^2/meV; Gamma xyz, elsewhere L/T1/T2",
+    "DOS": "full q-integrated classical velocity proxy, not neutron intensity",
+    "temperature": "summary measured NVE COM-corrected total; no rescaling to 300 K",
+    "vacancy": "frozen matched quartet; same deleted Pd ID 128; not relaxed free energy"
+  }
+}

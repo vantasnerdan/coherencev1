@@ -1,0 +1,52 @@
+{
+  "Rowe1974": {
+    "source_kind": "measured",
+    "citation": "J. M. Rowe, J. J. Rush, H. G. Smith, M. Mostoller and H. E. Flotow, Lattice Dynamics of a Single Crystal of PdD0.63, Phys. Rev. Lett. 33, 1297\u20131300 (1974)",
+    "doi": "10.1103/PhysRevLett.33.1297",
+    "condition": "Coherent inelastic neutron scattering on fcc beta PdD0.63 single crystal; 150 K and 295 K from symbol-coded redraws. No imposed compression specified for the experiment in the accessible sources. The APS full paper was not accessible; pressure, geometry, calibrated nominal q values and original experimental errors were not independently recovered from it.",
+    "historical_corroboration": "Cappelletti et al. (including Rowe and Rush), NIST J. Res. 106, 187\u2013230 (2001), \u00a77.2 and ref. 137, https://pmc.ncbi.nlm.nih.gov/articles/PMC4865282/ (acoustic and optic symmetry-axis mapping; not a numeric PdD curve)",
+    "overlay_source": {
+      "citation": "Mishra, Belli, Zurek and Margine, Anharmonicity and Nonadiabaticity in Hydride Superconductors, arXiv:2608.14949v1, Fig. S4(f), PDF page 13",
+      "url": "https://arxiv.org/pdf/2608.14949v1",
+      "sha256": "da3e6b3a7750bea6f26728edf9aec12009648c4dd9ee4246843215c2294cf031",
+      "reextract": "Download the pinned PDF to an external scratch directory; from Part 1 run `pdftocairo -f 13 -l 13 -svg FILE.pdf FIG.svg`; `python3 references.py --rowe-svg FIG.svg > neutron_pdd063.csv`. Blue squares are 150 K and unfilled orange circles 295 K. Their vertical error-bar midpoints and half-widths are recovered from vector paths. Exclude the black Raman squares, green PdT and computed dispersions/DOS. No paper PDFs or plots are bundled.",
+      "q_axis": "Segment-affine horizontal calibration on the plotted Gamma\u2013X\u2013K\u2013Gamma\u2013L path, in conventional Cartesian units 2\u03c0/a. The relative X\u2013K width 0.35355 identifies the short fcc edge X=(1,0,0) to U=(1,.25,.25), equivalent to K. K\u2013Gamma uses its [110] image, K=(.75,.75,0); Gamma\u2013L uses L=(.5,.5,.5). These are symmetry-equivalent segment representatives, not one continuous extended-zone vector. q_norm_Ainv uses a comparison conversion a=4.053 \u00c5 from near-ambient beta PdD0.67\u20130.70 diffraction, not the measured Rowe crystal lattice parameter.",
+      "energy_axis": "Source y in meV. frequency_Hz=E/h (cyclic). denergy_meV is the half-height of the vertical bars in the redraw, not a linewidth, an independent digitization bound, or a confidence specification. Assign additional reading allowances digitization_meV=0.5, dq_rlu=0.01 within this figure (not a bound on figure-to-figure q discrepancy).",
+      "branch_axis": "The visible lower acoustic and upper optic clusters are separated by the gap near 30 meV; no fitted or computed branches identify individual measurement polarizations. Unassigned L/T stays unassigned. Temperature is the measurement temperature, and sparse coverage is not filled in with theoretical lines."
+    },
+    "independent_redraw": {
+      "citation": "Paulatto, Errea, Calandra and Mauri, arXiv:1411.5628v1, Fig. 3(e)",
+      "url": "https://arxiv.org/pdf/1411.5628v1",
+      "sha256": "f73bc7391731551e9238ef03a952d1920d8b6e20d3c3a80c00961e6150df0e93",
+      "role": "The Rowe data are black points, not the colored stoichiometric calculated spectrum. This redraw agrees on the short X\u2013K edge and observed high optical group reaching L; its panel title is the model temperature, not a temperature key for all its points."
+    },
+    "secondary_redraw": {
+      "citation": "Qamar et al., arXiv:2606.09341v1, Fig. 1(d), black hollow circles only",
+      "url": "https://arxiv.org/html/2606.09341v1/images/basic_results.png",
+      "sha256": "bf963e0d7552754435e996d6f3cfa10a6172c82dbc9ec9fbd7efb406794fc455",
+      "reextract": "1800\u00d71200 PNG; marker centers only, no interpolated lines: at x\u2248787,907,1002,1129,1232 the labels are \u0393,X,K,\u0393,L; y\u22481150.5 (0 THz), 1048.5 (5), 946 (10), 843.5 (15), 741.5 (20), 638.5 (25). For a within-figure independent check, visually identify black ring centers; use at least \u00b13 pixels each axis where markers overlap. The high \u0393\u2212L group is ~15\u201316 THz. Do not replace that group with the colored-line minimum.",
+      "limits": "No temperature key. Qamar draws similar energies but does not put all matched points at the same reduced q as Fig. S4(f); e.g. the upper \u0393\u2013L endpoint is near L in one redraw, clearly before L in Qamar. Do not join the redraws as if they were original q values. Qamar colored curves and adjacent DOS are simulated stoichiometric PdH at 15.2 GPa, not measured PdD."
+    },
+    "dos": "Neither Rowe scattering redraw supplies measured full-Brillouin-zone DOS values. Do not synthesize a measured DOS from symmetry-line marker counts or from a hydrogen mass conversion. Compare calculated full DOS and measured dispersion side-by-side without calling either calculated DOS an experimental overlay."
+  },
+  "potentials": {
+    "Zhou2008": {
+      "doi": "10.1557/jmr.2008.0090",
+      "retrieval": "https://www.ctcms.nist.gov/potentials/Download/2008--Zhou-X-W-Zimmerman-J-A-Wong-B-M-Hoyt-J-J--Pd-H/1/PdH_Zhou_June29_2007_2.set",
+      "sha256": "bd816b2f8510b1642671afd0dd15bc4590df2fb6ed3cce585b3f9ca7ae06e7b5",
+      "format": "LAMMPS eam/alloy DYNAMO setfl; Pd H in file; tabulated cutoff 5.35 \u00c5. Keep H chemistry and assign D mass. NIST author's 2011 deposit."
+    },
+    "QamarPBE": {
+      "doi": "10.48550/arXiv.2606.09341",
+      "retrieval": "https://www.ctcms.nist.gov/potentials/Download/2026--Qamar-M-Ngoipala-A-Mrovec-M-et-al--Pd-H/1/PdH_PBE_v03a.yaml",
+      "sha256": "1b4269217bf6948c7cecef926dfb4d27cb9a5e4e9ba64d1d96358e87171d0eec",
+      "format": "pacemaker ACE YAML (NIST ML-PACE entry); no D3; authors' dataset and active-set files DOI 10.5281/zenodo.20591788. Hold measured dots separate from compressed PdH theory."
+    },
+    "QamarPBED3": {
+      "doi": "10.1002/adma.202410951",
+      "retrieval": "https://www.ctcms.nist.gov/potentials/Download/2024--Ngoipala-A-Schott-C-Briega-Martos-V-et-al--Pd-H/1/pdH_D3.yaml",
+      "sha256": "ab6a56f93d2e89570825930299f20174b2251bd177e7d76840066bc396037705",
+      "format": "pacemaker ACE YAML from PBE+D3 training, described alongside PBE in Qamar 2026; not the PBE-only model or its active set."
+    }
+  }
+}

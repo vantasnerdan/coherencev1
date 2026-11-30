@@ -1,0 +1,48 @@
+# Uncompressed output budget bytes: {"all_q_power": 49249024, "estimated_peak_with_16MB_other": 440059040, "largest_species_FFT": 48756544, "native_positions": 33959808, "native_velocity": 212773600, "retained_velocity_cache": 79320064}
+# Memory residency and analytical allowances: {"GPU_VRAM_allowance_bytes": 2147483648, "evidence": "Conservative analytical allowances for this small bulk case, not measured RSS/VRAM. Observe actual native startup and FFT peaks before broadening.", "host_RAM_allowance_bytes": 3221225472, "memory_mapped_disk_peak_bytes": 177325632, "residency": "Velocity mmap, largest species FFT stage and accumulated all-q power are disk-backed; bounded transform tiles and frame buffers are RAM"}
+units metal
+atom_style atomic
+boundary p p p
+atom_modify map array sort 0 0.0
+read_data evidence/bulk/x063_vac001/n10-seed261128/block.data
+pair_style pace product chunksize 1024
+pair_coeff * * potentials/pdH_D3.yaml Pd H
+neighbor 1.0 bin
+neigh_modify delay 0 every 1 check yes
+timer timeout 01:45:00 every 100
+thermo 100
+thermo_style custom step time atoms temp pe ke etotal press lx ly lz
+thermo_modify lost error flush yes
+fix boxrel all box/relax iso 0 vmax 0.001
+min_style cg
+min_modify dmax 0.05 norm max
+minimize 1e-9 1e-4 500 5000
+unfix boxrel
+reset_timestep 0
+velocity all create 300 261129 mom yes rot no dist gaussian
+timestep 0.0005
+variable t equal temp
+variable p equal press
+variable v equal vol
+variable e equal pe
+variable k equal ke
+fix thermal all npt temp 300 300 0.05 iso 0 0 0.5
+fix average all ave/time 10 50 500 v_t v_p v_v file evidence/bulk/x063_vac001/n10-seed261128/ace-d3/thermal-means.dat
+restart 2000 evidence/bulk/x063_vac001/n10-seed261128/ace-d3/preparation-a.restart evidence/bulk/x063_vac001/n10-seed261128/ace-d3/preparation-b.restart
+run 8000
+unfix thermal
+unfix average
+write_data evidence/bulk/x063_vac001/n10-seed261128/ace-d3/thermal.data
+write_restart evidence/bulk/x063_vac001/n10-seed261128/ace-d3/thermal.restart
+write_dump all custom evidence/bulk/x063_vac001/n10-seed261128/ace-d3/thermal-frame.bin id type x y z fx fy fz modify sort id
+reset_timestep 0
+fix dynamics all nve
+fix production_average all ave/time 1 100 100 v_t v_p v_e v_k file evidence/bulk/x063_vac001/n10-seed261128/ace-d3/production-means.dat
+dump velocity all custom 8 evidence/bulk/x063_vac001/n10-seed261128/ace-d3/velocity.bin id vx vy vz
+dump_modify velocity sort id first yes
+dump coordinates all custom 100 evidence/bulk/x063_vac001/n10-seed261128/ace-d3/classical-position-force.bin id type x y z fx fy fz
+dump_modify coordinates sort id first yes
+run 8192
+write_dump all custom evidence/bulk/x063_vac001/n10-seed261128/ace-d3/final-frame.bin id type x y z fx fy fz modify sort id
+write_data evidence/bulk/x063_vac001/n10-seed261128/ace-d3/final.data
+write_restart evidence/bulk/x063_vac001/n10-seed261128/ace-d3/final.restart

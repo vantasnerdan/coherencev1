@@ -1,0 +1,66 @@
+{
+  "scope": "exact native source/dependency delta plus genuine CPU method evidence; no production, rental or Part2 launch",
+  "accepted_base": "00cf5fe1613d90c204119c8ed147e5acad9c0bd4",
+  "cwd": "part1",
+  "deployment_owner": "Main transfers; dedicated run agent alone copies/runs Colab",
+  "new_sources": [
+    "column_resume.py",
+    "column_state.py",
+    "resume_witness.py"
+  ],
+  "changed_sources": [
+    "spectra.py raw-accumulator finalization only; existing bulk/live CLI unchanged",
+    "quantum.py GPU fix ipi rebuilds neighbor every request"
+  ],
+  "dependency_closure": [
+    "column_resume.py",
+    "column_state.py",
+    "resume_witness.py",
+    "spectra.py",
+    "quantum.py",
+    "ipi_witness.py",
+    "model.py",
+    "trajectory.py",
+    "prepare.py",
+    "run_block.py",
+    "observables.py",
+    "README.md",
+    "inputs_ledger.md"
+  ],
+  "references": "All five reference/ files included, including the two consumed CSVs omitted from the preceding column packet",
+  "generate_command": "python prepare.py --case graded --repeats 52 52 464 --a 4.053 --force-law eam --gpu",
+  "expected_generated_hashes": {
+    "block.data": "e4572e390571a171ea991a6c8196b0552c0a9dcf25a4e0d5681c23190989ecf2",
+    "sites.npz": "c51a8e6896f68c4a58f93538c2296cce1374a5c1ded7883998a6a08dd5a54db1"
+  },
+  "unchanged_physics": {
+    "repeats": [
+      52,
+      52,
+      464
+    ],
+    "Pd": 5018624,
+    "D": 40506,
+    "occupied_depth_A": 1880.592,
+    "preparation_ps": 50.0,
+    "production_ps": 100.352,
+    "MD_dt_fs": 0.5,
+    "velocity_dt_fs": 4,
+    "window_steps": 4096,
+    "window_frames": 512,
+    "windows": 49,
+    "D_coordinate_dt_ps": 0.5,
+    "sparse_force": "reference0,10000..190000,final200704",
+    "wave": "all coherent axial samples accumulated at original4fs clock, no reduced q"
+  },
+  "resume_command_template": "python column_resume.py --case graded --gpu --lmp \"$(command -v lmp)\" --checkpoint-root /RUN_AGENT_CHOSEN_DURABLE_PATH --commit-every K --wall-seconds APPROVED_SESSION_SECONDS --require-remote --remote-verifier /RUN_AGENT_ACTUAL_SERVER_VERIFIER",
+  "remote_verifier_contract": "Executable receives staged manifest path. Must actually observe all listed immutable files/output objects on server and return JSON {manifest_sha256: exact manifest SHA, server_verified:true}; missing/failed verifier or unsupported filesystem fsync prevents required-remote commit, preserving predecessor. No fake acknowledgement supplied. Actual adapter/server semantics belong to dedicated run agent.",
+  "checkpoint_semantics": "Fresh native process and identical force/bath setup per4096-step window on uninterrupted and resumed schedules; seed261129+104729*window; not original continuous Langevin RNG. k>=1 only changes durable grouping; final short group commits; uncommitted whole group may replay without exposing duplicate sample prefixes. Completed NPT state retained separately with same equil/npt identity.",
+  "storage": "See evidence/resume-storage-case.json:~31GB raw dense power; about110GB durable planning reserve including3-generation transient/output objects; actual quota/read/write/server persistence/session limit pending run-agent measurements. No assumed compression.",
+  "local_resources": "Original full graded admission applies:128.863GB free disk,14GB available host analytical,8.5GB free VRAM from prior sizing. Stale uncommitted scratch needs extra space/owner cleanup; never delete last verified good state.",
+  "CPU_witness": "evidence/resume-control-v3/resume-witness.json: actual438-atom two-window EAM-D run, staged failure before DONE, nonzero raw-state resume, k2 final short group, bitwise raw/normalized spectra/direct norm/coherent axial/native endpoint agreement with same checkpoint schedule and legacy reducer. Not full-column or accelerator persistence proof.",
+  "Colab_iPI_witness_first": "python ipi_witness.py --data evidence/gpu-returns/x063-ace-d3/thermal.data --out evidence/ipi-Colab-P1 --gpu --lmp \"$(command -v lmp)\" --wall-seconds 600",
+  "P8_boundary": "DesktopGPU-B passed with GPU check no. Actual Colab binary must independently pass updated-bead/mass/clock/force witness before conditional prescribed P8. No P8 has run.",
+  "unmodified_as_is_option": "Previous run_block.py live producer remains available only if its entire unchanged physical job fits an actually approved platform/session; no claim to resume its continuous Langevin RNG.",
+  "verification_gap": "xd://lsp not mounted; scoped Python AST and actual changed-consumer native verification used, no claimed LSP check or broad suite."
+}

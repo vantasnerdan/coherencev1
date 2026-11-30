@@ -1,0 +1,208 @@
+{
+  "provenance": {
+    "source": "evidence/pace-x063/thermal-frame.bin",
+    "source_sha256": "7f5c4bb635c61fdfd6daac93d461808b2258d1dfeacfb08bba8aa43fd95aaff3",
+    "source_site_registry_sha256": "ae7050ac77b0183d1662b48001a3cab49567c845c692c8ef18e4d63771ed5ba4",
+    "source_native_step": 20310,
+    "source_loading": 0.65625,
+    "source_ensemble": "300 K target NPT, final thermal state; observed last-half mean 301.2141 K",
+    "source_scope": "Native periodic ACE accuracy cohort, not the full-target equilibrium trajectory",
+    "coordinate_identity": "source_unwrapped_xyz_A=q_source[source_native_id-1]+source_periodic_image @ source_full_cell_A-source_box_origin_A+cohort_translation_A",
+    "boundary_scope": "New complete small-cell boundary conditions are re-evaluated; original large-cell cropped forces are not reused"
+  },
+  "timestamp_UTC": "2026-11-28T10:09:00.613110+00:00",
+  "models": {
+    "eam": {
+      "pair_style": "eam/alloy",
+      "sha256": "bd816b2f8510b1642671afd0dd15bc4590df2fb6ed3cce585b3f9ca7ae06e7b5"
+    },
+    "ace-d3": {
+      "pair_style": "pace product",
+      "sha256": "ab6a56f93d2e89570825930299f20174b2251bd177e7d76840066bc396037705"
+    }
+  },
+  "cohorts": {
+    "thermal-bulk": {
+      "atoms": 52,
+      "Pd": 32,
+      "D": 20,
+      "cell_A": [
+        [
+          8.119375839098726,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          8.119375839098726,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          8.119375839098726
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "raw_energy_eV": {
+        "eam": -166.90396133899364,
+        "ace-d3": -210.04660218163627
+      },
+      "preparation": "New boundary/counterfactual vacancy on frozen thermal-coordinate source; not re-equilibrated after the cut",
+      "model_force_gap_max_eV_A": 0.7308104925650104,
+      "model_force_gap_rms_component_eV_A": 0.1831528566055498,
+      "npz_sha256": "bab0c8c2012c3ab14a8327ca3296b594278d40f286d4b7ff2df30f0aa8008fa4"
+    },
+    "thermal-vacancy": {
+      "atoms": 51,
+      "Pd": 31,
+      "D": 20,
+      "cell_A": [
+        [
+          8.119375839098726,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          8.119375839098726,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          8.119375839098726
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "raw_energy_eV": {
+        "eam": -162.73240658355118,
+        "ace-d3": -204.41376498113323
+      },
+      "preparation": "New boundary/counterfactual vacancy on frozen thermal-coordinate source; not re-equilibrated after the cut",
+      "model_force_gap_max_eV_A": 0.7197868000439475,
+      "model_force_gap_rms_component_eV_A": 0.18720510317774203,
+      "npz_sha256": "c1450e2e09c1f70f73b53f88a053d8ed41f006bad4a7fab00fb1d0e59d28b1e6"
+    },
+    "thermal-surface": {
+      "atoms": 105,
+      "Pd": 64,
+      "D": 41,
+      "cell_A": [
+        [
+          8.119375839098726,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          8.119375839098726,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          56.23875167819745
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "raw_energy_eV": {
+        "eam": -325.82688388604896,
+        "ace-d3": -406.82055986576154
+      },
+      "preparation": "New boundary/counterfactual vacancy on frozen thermal-coordinate source; not re-equilibrated after the cut",
+      "model_force_gap_max_eV_A": 0.8751680706363472,
+      "model_force_gap_rms_component_eV_A": 0.24749398726371974,
+      "npz_sha256": "7fd16ed685e14c326f1ad0a505ae40bf1c5b74e7e0b3d10e87c6ba87a1566b5c"
+    },
+    "matched-Pd-host": {
+      "atoms": 32,
+      "Pd": 32,
+      "D": 0,
+      "cell_A": [
+        [
+          8.119375839098726,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          8.119375839098726,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          8.119375839098726
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "raw_energy_eV": {
+        "eam": -119.68969714261915,
+        "ace-d3": -135.36437311017298
+      },
+      "preparation": "New boundary/counterfactual vacancy on frozen thermal-coordinate source; not re-equilibrated after the cut",
+      "model_force_gap_max_eV_A": 0.8045412991794373,
+      "model_force_gap_rms_component_eV_A": 0.19011703372398597,
+      "npz_sha256": "42009a8948ea17fa290e7365d79dd2d8ff46d74996307facdea4422130af2882"
+    },
+    "matched-Pd-vacancy-host": {
+      "atoms": 31,
+      "Pd": 31,
+      "D": 0,
+      "cell_A": [
+        [
+          8.119375839098726,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          8.119375839098726,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          8.119375839098726
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "raw_energy_eV": {
+        "eam": -113.41047163990352,
+        "ace-d3": -128.96934755989693
+      },
+      "preparation": "New boundary/counterfactual vacancy on frozen thermal-coordinate source; not re-equilibrated after the cut",
+      "model_force_gap_max_eV_A": 0.7273293006905402,
+      "model_force_gap_rms_component_eV_A": 0.1938762005768022,
+      "npz_sha256": "fcd4b0e62b99180a409c1d74d665791aa7fd57edbbf1708c7dd7141ead880001"
+    }
+  },
+  "chemical_reference": {
+    "definition": "[E(thermal-vacancy)-E(thermal-bulk)]-[E(matched-Pd-vacancy-host)-E(matched-Pd-host)]",
+    "meaning": "D-induced change in the vacancy cost, conditioned on these exact frozen thermal Pd coordinates; all Pd/D counts and chemical energy zeros cancel",
+    "not_claimed": "Not a thermodynamic vacancy formation free energy or a relaxed segregation energy",
+    "eam_connected_eV": -2.1076707472731755,
+    "ace-d3_connected_eV": -0.7621883497729982
+  }
+}

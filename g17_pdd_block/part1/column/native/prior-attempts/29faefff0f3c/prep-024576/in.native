@@ -1,0 +1,26 @@
+units metal
+atom_style atomic
+atom_modify map array sort 0 0.0
+read_restart "/content/work/evidence/graded/attempts/29faefff0f3c/prep-020480/native.restart"
+pair_style eam/alloy
+pair_coeff * * "/content/work/potentials/PdH_Zhou_June29_2007_2.set" Pd H
+mass 1 106.42
+mass 2 2.01410177812
+neighbor 0.5 bin
+neigh_modify delay 0 every 1 check yes
+group Pd type 1
+group D type 2
+compute pd_top Pd reduce min z
+compute pd_back Pd reduce max z
+compute raw_Pd_temperature Pd temp
+compute raw_D_temperature D temp
+compute_modify raw_Pd_temperature extra/dof 0
+compute_modify raw_D_temperature extra/dof 0
+thermo 100
+thermo_style custom step time atoms temp pe ke etotal press pxx pyy pzz vol
+thermo_modify lost error flush yes
+timestep 0.0005
+fix equil all npt temp 300 300 0.05 x 0 0 0.5 y 0 0 0.5 couple xy
+run 4096
+write_restart "/content/work/evidence/graded/attempts/29faefff0f3c/prep-024576/native.restart"
+print "$(step:%.0f) $(atoms:%.0f)" file "/content/work/evidence/graded/attempts/29faefff0f3c/prep-024576/native-clock.txt" screen no

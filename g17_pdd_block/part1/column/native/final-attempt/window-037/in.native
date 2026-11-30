@@ -1,0 +1,40 @@
+units metal
+atom_style atomic
+atom_modify map array sort 0 0.0
+read_restart "/content/work/evidence/graded/attempts/578c8c399df9/window-036/native.restart"
+pair_style eam/alloy
+pair_coeff * * "/content/work/potentials/PdH_Zhou_June29_2007_2.set" Pd H
+mass 1 106.42
+mass 2 2.01410177812
+neighbor 0.5 bin
+neigh_modify delay 0 every 1 check yes
+group Pd type 1
+group D type 2
+compute pd_top Pd reduce min z
+compute pd_back Pd reduce max z
+compute raw_Pd_temperature Pd temp
+compute raw_D_temperature D temp
+compute_modify raw_Pd_temperature extra/dof 0
+compute_modify raw_D_temperature extra/dof 0
+thermo 100
+thermo_style custom step time atoms temp pe ke etotal press pxx pyy pzz vol
+thermo_modify lost error flush yes
+timestep 0.0005
+fix motion all nve
+fix absorb bath langevin 300 300 0.2 4136102 zero yes
+dump velocities all custom 8 "/content/work/evidence/graded/attempts/578c8c399df9/window-037/velocity.pipe.bin" id vx vy vz
+dump_modify velocities sort id first no delay 151560
+dump configurations D custom 1000 "/content/work/evidence/graded/attempts/578c8c399df9/window-037/D.bin" id x y z
+dump_modify configurations sort id first no delay 151553
+variable next_full_witness equal "ternary(step<190000,(floor(step/10000)+1)*10000,200705)"
+dump forces all custom 10000 "/content/work/evidence/graded/attempts/578c8c399df9/window-037/force.bin" id type x y z fx fy fz
+dump_modify forces sort id first no delay 151553 every v_next_full_witness
+variable native_temperature equal temp
+variable count_Pd equal count(Pd)
+variable count_D equal count(D)
+fix kinetic_samples all ave/time 1 1 8 c_raw_Pd_temperature c_raw_D_temperature v_count_Pd v_count_D v_native_temperature file "/content/work/evidence/graded/attempts/578c8c399df9/window-037/kinetic.dat"
+run 4096
+write_restart "/content/work/evidence/graded/attempts/578c8c399df9/window-037/native.restart"
+group isotope_witness id 1 28
+write_dump isotope_witness custom "/content/work/evidence/graded/attempts/578c8c399df9/window-037/masses.bin" id type mass modify sort id
+print "$(step:%.0f) $(atoms:%.0f)" file "/content/work/evidence/graded/attempts/578c8c399df9/window-037/native-clock.txt" screen no

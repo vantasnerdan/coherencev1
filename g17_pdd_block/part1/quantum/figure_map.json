@@ -1,0 +1,41 @@
+{
+  "paper": "Quantum spatial spreading in PdD0.63 at 300 K",
+  "renderer": "source/render_figures.py",
+  "figures": [
+    {
+      "id": "figure-1",
+      "title": "Registered-site radial distributions separate quantum internal spreading from site redistribution",
+      "data": ["plot-data/01-registered-site-distribution.json"],
+      "source_tables": ["figures/registered_site_radial_density.csv", "figures/summary.json"],
+      "columns": {"x": "midpoint(r_lo_A,r_hi_A)", "y": "radial_density_per_A", "group": "population"},
+      "domains": {"stored_radius_A": [0,4], "linear_detail_radius_A": [0,1.2], "log_tail_radius_A": [0,4], "bin_width_A": 0.02},
+      "normalization": "count/(full D-position exposure * radial bin width); each full stored curve has unit integral. This is radial p(r), not shell-volume density, Gaussian fitting, or g(r). shell_volume_density_per_A3 is separately provided but is not the plotted quantity.",
+      "populations": {"quantum_bead": "423360 bead-position exposures, 21 times by 8 beads by 2520 D, 5–10 ps", "quantum_centroid": "52920 centroid-position exposures, 21 times by 2520 D, 5–10 ps", "classical": "206640 position exposures, 82 times by 2520 D, 0–4.05 ps"},
+      "caption": "Exact minimum-image radii relative to the same permanent registered sites, not Gaussian distributions inferred from RMS. PIMD beads sample nuclear positions; their centroid distribution is displayed separately. The classical NVE and PIMD canonical segments have different integration windows and do not isolate a stationary quantum correction.",
+      "sources": "Quantum archive asset805639153 bead XYZ members and native-id-map.npz; classical raw asset812399715; registered sites in asset804519436 spectral-sites.npz. Exact hashes are in figures/sources.json."
+    },
+    {
+      "id": "figure-2",
+      "title": "Stable ring radius coexists with increasing registered-site spread",
+      "data": ["plot-data/02-spread-and-pressure.json"],
+      "source_tables": ["figures/quantum_time.csv", "figures/quantum_thermodynamics.csv", "figures/summary.json"],
+      "domains": {"PIMD_integration_time_ps": [5,10], "coordinate_stride_ps": 0.25, "thermodynamic_stride_ps": 0.01},
+      "panels": ["bead_rg_rms_A", "bead_site_rms_A and centroid_site_rms_A", "centroid_virial_pressure_GPa and its retained-window mean"],
+      "caption": "Root-mean-square ring radius is 0.135291 Å. First-ten/final-eleven-frame block values are 0.135424/0.135171 Å, while site RMS is 0.571905/0.600541 Å. These block summaries are not error bars. The pressure averages +0.232381 GPa in the classical-relaxed fixed cell. Coordinate values use 21 inclusive retained times; the pressure mean uses the 501 native property rows from 5 through 10 ps. The horizontal clock is the PIMD integrator, not real-time quantum motion.",
+      "sources": "Quantum asset805639153 bead XYZ and pimd.out; hashes in figures/sources.json."
+    },
+    {
+      "id": "figure-3",
+      "title": "D–D probabilities on common distance bins and a common 2 Å cutoff",
+      "data": ["plot-data/03-D-D-probabilities.json"],
+      "source_tables": ["figures/nearest_DD_probability.csv", "figures/all_pair_DD_probability.csv", "figures/quantum_bead_clusters.csv", "figures/classical_time.csv", "figures/summary.json"],
+      "domains": {"stored_distance_A": [0,6], "display_distance_A": [1.5,3], "bin_width_A": 0.02, "common_tail_cutoff_A": 2},
+      "bin_semantics": {"nearest": "[lo,hi), except the last overall histogram bin; cumulative_probability_below_hi is strict. The exact ≤2 Å summary is computed directly from coordinates, not inferred from these bin labels.", "unordered_pair": "(lo,hi], first bin also includes zero; cumulative_probability_le_hi includes the upper edge."},
+      "normalization": {"nearest": "one directed nearest distance per D and configuration; counts divided by 423360 quantum or 206640 classical exposures", "unordered_pair": "counts divided by every distinct D pair in every configuration: 533221920 quantum or 260263080 classical exposures; not conditional on the plotted domain"},
+      "caption": "Top panels show probability per common 0.02 Å bin, bottom panels cumulative probabilities. Directed ≤2 Å counts are 384/423360 and 148/206640. All-pair ≤2 Å counts are 192/533221920 and 74/260263080. Both strict <2 Å counts agree with ≤2 Å here. Neither histogram is g(r), and no count is a physical collision rate. Atoms, both ends of a close pair, successive configurations and ring-polymer beads are correlated; there are no independent-trial confidence bars. Zero bins are retained as zero in the CSV and not replaced by pseudocounts; a log plot omits their markers rather than assigning a probability floor.",
+      "sources": "Quantum archive asset805639153 spatial-reduced.npz and bead XYZ; classical asset804519436 spatial-reduced.npz plus raw asset812399715 for direct cutoff counts. Hashes in figures/sources.json."
+    }
+  ],
+  "measured_reference": {"data": "figures/measured_displacement_reference.json", "role": "Separate unmatched-state crystallographic reference, not an overlay, fitted curve or correlation statistic", "citation": "10.5611/hamon.27.3_95 section4; underlying experiment10.1021/jacs.6b04970"},
+  "image_policy": "This capsule contains data and rendering scripts only, no image/PDF/PNG files. Render outside the capsule."
+}

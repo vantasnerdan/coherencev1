@@ -1,0 +1,123 @@
+{
+  "case": "thermal-bulk",
+  "primitive_lateral_mesh_n": 3,
+  "frame": {
+    "file": "thermal-bulk.npz",
+    "sha256": "bab0c8c2012c3ab14a8327ca3296b594278d40f286d4b7ff2df30f0aa8008fa4",
+    "bytes": 10642
+  },
+  "manifest_sha256": "b6bd984dca1abaf25b071314c65e0b5e1e0eb31f4d99aad3e0fea754db647e8a",
+  "stable_source_native_ids": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    9,
+    10,
+    15,
+    16,
+    17,
+    18,
+    22,
+    23,
+    24,
+    57,
+    58,
+    59,
+    64,
+    65,
+    66,
+    70,
+    71,
+    72,
+    76,
+    77,
+    78,
+    112,
+    113,
+    114,
+    118,
+    119,
+    120,
+    121,
+    126,
+    127,
+    128,
+    129,
+    133,
+    134,
+    135,
+    164,
+    165,
+    166,
+    169,
+    170,
+    171,
+    176,
+    177,
+    178,
+    183,
+    184,
+    185
+  ],
+  "calculator": {
+    "kmesh": [
+      3,
+      3,
+      3
+    ],
+    "gamma": true,
+    "occupations": {
+      "name": "methfessel-paxton",
+      "width": 0.1,
+      "order": 0
+    },
+    "nbands": 202,
+    "expected_electrons": 340,
+    "cutoff_eV": 500,
+    "xc": "PBE",
+    "charge": 0,
+    "spinpol": false,
+    "setups": {
+      "Pd": "10",
+      "H": "paw"
+    },
+    "symmetry": {
+      "point_group": false,
+      "time_reversal": true
+    },
+    "convergence": {
+      "energy": 1e-07,
+      "density": 1e-05,
+      "eigenstates": 4e-08,
+      "forces": 0.0002,
+      "bands": "occupied"
+    },
+    "maxiter": 150
+  },
+  "PAW": {
+    "Pd.10.PBE.gz": {
+      "file": "Pd.10.PBE.gz",
+      "sha256": "3c6cfd1de7e6d6815d58c9521b2bc7cec27ede8e83554ed1f0151f979761bbb4",
+      "bytes": 106793
+    },
+    "H.PBE.gz": {
+      "file": "H.PBE.gz",
+      "sha256": "3136ad73c02d471f99dd5f82e451b2061952970556a260d38b53b5020dc94ae7",
+      "bytes": 12501
+    }
+  },
+  "producer": [
+    {
+      "file": "reference_native.py",
+      "sha256": "c692ea1533c3d25ae4c81a88753111207422e3041d23dfbdb070f2e203490869",
+      "bytes": 5416
+    },
+    {
+      "file": "frames.py",
+      "sha256": "dae34e1ab105ae46c1c524fd258cda6c4a0a1467a330ac6088c66fae3af6383a",
+      "bytes": 3097
+    }
+  ]
+}

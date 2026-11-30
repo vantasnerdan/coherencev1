@@ -1,0 +1,103 @@
+{
+  "case": "bulk-x063_vac001-eam-n10",
+  "repeats": [
+    10,
+    10,
+    10
+  ],
+  "seed": 261128,
+  "requested_loading": 0.63,
+  "vacancy_fraction": 0.01,
+  "Pd_atoms": 3960,
+  "D_atoms": 2495,
+  "atoms": 6455,
+  "loading": 0.6300505050505051,
+  "a_initial_A": 4.053,
+  "cell_A": [
+    [
+      40.53,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      40.53,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      40.53
+    ]
+  ],
+  "cell_origin_A": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "pbc": [
+    true,
+    true,
+    true
+  ],
+  "temperature_K": 300.0,
+  "temperature_kind": "requested target, not an inferred kinetic measurement",
+  "composition_ensemble": "Exact fixed Pd/D counts with uniformly sampled static initial sites; all atoms subsequently free",
+  "physical_system": "Fully periodic infinite-crystal supercell; not the graded/surface shot column",
+  "original_site_registry_sha256": "14c2627e2a20326945aad367006050da5286c3979da6d40f4cae5fc8620816e2",
+  "block_sha256": "9f5e2c76b63d931e42534f0fd6c1c4a02ed29b93a241066cf164fba3da546d98",
+  "q_spacing_rlu": 0.1,
+  "deep_pair_scope": null,
+  "force_law": "eam",
+  "model_sha256": "bd816b2f8510b1642671afd0dd15bc4590df2fb6ed3cce585b3f9ca7ae06e7b5",
+  "dt_ps": 0.0005,
+  "frame_stride": 8,
+  "frame_dt_ps": 0.004,
+  "native_first_step": 8,
+  "native_last_step": 8192,
+  "velocity_unit": "A/ps",
+  "thermal_preparation_ps": 4.0,
+  "production_ps": 4.096,
+  "frames": 1024,
+  "expected_segments": 1,
+  "segment_frames": 1024,
+  "require_relaxed_reference": false,
+  "spectral_bin_meV": 1.0096844960937499,
+  "spectral_windows": "Nonoverlapping; one window has no between-window uncertainty",
+  "gpu": true,
+  "native_gpu_arguments": [
+    "-k",
+    "on",
+    "g",
+    "1",
+    "-sf",
+    "kk",
+    "-pk",
+    "kokkos",
+    "neigh",
+    "half",
+    "newton",
+    "on"
+  ],
+  "masses_amu": [
+    106.42,
+    2.01410177812
+  ],
+  "native_deck_lineage": "post-pair_coeff-isotope-reset-20261128",
+  "native_mass_acceptance": "Actual thermal.data and final.data Masses must match populated Pd/D types; metadata intent is insufficient",
+  "expected_output_bytes": {
+    "native_velocity": 212773600,
+    "native_positions": 33959808,
+    "retained_velocity_cache": 79320064,
+    "largest_species_FFT": 48756544,
+    "all_q_power": 49249024,
+    "estimated_peak_with_16MB_other": 440059040
+  },
+  "memory_layout": {
+    "memory_mapped_disk_peak_bytes": 177325632,
+    "host_RAM_allowance_bytes": 3221225472,
+    "GPU_VRAM_allowance_bytes": 2147483648,
+    "residency": "Velocity mmap, largest species FFT stage and accumulated all-q power are disk-backed; bounded transform tiles and frame buffers are RAM",
+    "evidence": "Conservative analytical allowances for this small bulk case, not measured RSS/VRAM. Observe actual native startup and FFT peaks before broadening."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "native_exit": 0,
+  "internal_wall_s": 467.53589674400064,
+  "ranks": 1,
+  "threads_per_rank": 1,
+  "scope": "Bounded genuine periodic finite-T record; equilibrium requires the actual diagnostics",
+  "completed": true,
+  "a_last_half_A": 4.044686164264343,
+  "T_last_half_K": 299.88912500000004,
+  "p_last_half_GPa": 0.0007735400000000003,
+  "a_block_means_A": [
+    4.031958565832504,
+    4.042229677947722,
+    4.04407710159966,
+    4.044621219133653,
+    4.0441443600115266,
+    4.0443257427581765,
+    4.044527486476273,
+    4.044759772495806,
+    4.044643632821117,
+    4.044574353348024,
+    4.044877942862925,
+    4.044619181513383,
+    4.044831083026247,
+    4.044586579309854,
+    4.044743472592936,
+    4.044613068640255
+  ],
+  "stream": {
+    "native_normal_exit": true,
+    "source": "live native MD",
+    "retained_frames": 1024,
+    "segments": 1,
+    "first_step": 8,
+    "last_step": 8192,
+    "excluded_shared_native_steps": [
+      0
+    ],
+    "frame_dt_ps": 0.004,
+    "velocity_float32_component_absolute_roundoff_bound_A_ps": 3.4448981179712364e-06,
+    "max_native_component_speed_A_ps": 57.795799823196916,
+    "segment_history": [
+      {
+        "first_step": 8,
+        "frames": 1024,
+        "path": "evidence/bulk/x063_vac001/n10-seed261128/ace-d3/segments/velocity-0000.npy",
+        "retained": true
+      }
+    ],
+    "model_sha256": "ab6a56f93d2e89570825930299f20174b2251bd177e7d76840066bc396037705",
+    "physical_record_ps": 4.096,
+    "equilibrium_claim": "Requires the actual native thermal/production diagnostics; stream success alone is not equilibration"
+  },
+  "spatial": {
+    "D_atoms": 2495,
+    "coordinate_frames": 82,
+    "site_referenced_MSD_A2": 0.37874691386342524,
+    "site_referenced_rms_A": 0.6154241739348766,
+    "centered_coordinate_rms_A": 0.37548956070042927,
+    "negative_variance_roundoff_A2": 0.0,
+    "nearest_denominator": "one nearest distance per D atom per coordinate frame; directed by distinct tracked atom ID",
+    "nearest_histogram_exposure": 204590,
+    "finite_nearest_observations": 204590,
+    "pbc": [
+      true,
+      true,
+      true
+    ],
+    "pair_denominator": "unordered D-D pairs within 0\u20136 Angstrom; first bin includes zero, other bins (lo,hi]; no density-derived g(r)",
+    "coordinate_interpretation": "native classical coordinate samples",
+    "zero_count_interpretation": "An observed zero is not a zero-probability or unobserved-tail bound"
+  }
+}

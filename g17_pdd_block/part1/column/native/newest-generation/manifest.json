@@ -1,0 +1,5436 @@
+{
+  "binding": "d578dfad30c87465d5248c4b3d84629e966f3e7990aeaf79330106374a485a24",
+  "files": {
+    "axial.npy": {
+      "sha256": "5fe6550b595698a08f029da8b832b6ebc94a58152ba8e48078c83af2f5a23678",
+      "size": 7225472
+    },
+    "native.restart": {
+      "sha256": "af4be0e51fd9be350dce7b9ca81c1693d4cc78a0bd2837f8a1b11212a13a8ad4",
+      "size": 445204373
+    },
+    "powers.npy": {
+      "sha256": "d673d922d76eba43a64e4f4f3f1c3316dc46e858b3cfe1edb5e0663098ec4679",
+      "size": 28353062528
+    },
+    "reduction.json": {
+      "sha256": "736b15605b1cad7de21bcd0d1e817e214c4f96676aabfe12eb28ed996cb6f733",
+      "size": 5726
+    },
+    "spectral-metadata.json": {
+      "sha256": "25f26f413649ff650c7a4673747d108460590bd726159edfb5af88c22a860f66",
+      "size": 4615
+    },
+    "spectral-sites.npz": {
+      "sha256": "3b5ebb557211c08a175dc3aa517452aec8230909333e1d8c1bcc20d6c12fd114",
+      "size": 41399451
+    }
+  },
+  "format": "g17-column-state-v1",
+  "generation": 34,
+  "history": [
+    {
+      "cursor": {
+        "first": 0,
+        "last": 4096
+      },
+      "kind": "preparation",
+      "object": "objects/0a9abb7c2f01843b1634d8766d79b930d32ec366badb897ec85ea41fea0c0585",
+      "original_name": "in.native",
+      "sha256": "0a9abb7c2f01843b1634d8766d79b930d32ec366badb897ec85ea41fea0c0585",
+      "size": 1223
+    },
+    {
+      "cursor": {
+        "first": 0,
+        "last": 4096
+      },
+      "kind": "preparation",
+      "object": "objects/6d0ef670e4a2986d5dc1f731ef705a19cfe98e0ef68abcae3d4c4f251c071919",
+      "original_name": "lammps.log",
+      "sha256": "6d0ef670e4a2986d5dc1f731ef705a19cfe98e0ef68abcae3d4c4f251c071919",
+      "size": 14803
+    },
+    {
+      "cursor": {
+        "first": 0,
+        "last": 4096
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 0,
+        "last": 4096
+      },
+      "kind": "preparation",
+      "object": "objects/2f0df08924c8a36d9e6a989850c697ae6035ecd1c27035aaf51643c1c34d3318",
+      "original_name": "native-clock.txt",
+      "sha256": "2f0df08924c8a36d9e6a989850c697ae6035ecd1c27035aaf51643c1c34d3318",
+      "size": 13
+    },
+    {
+      "cursor": {
+        "first": 4096,
+        "last": 8192
+      },
+      "kind": "preparation",
+      "object": "objects/3beb6dd3050371ff20629c121a5b0a97e1d8fb8e8cf69675e1bbe656d6f6f816",
+      "original_name": "in.native",
+      "sha256": "3beb6dd3050371ff20629c121a5b0a97e1d8fb8e8cf69675e1bbe656d6f6f816",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 4096,
+        "last": 8192
+      },
+      "kind": "preparation",
+      "object": "objects/6ad3580cde37d267f64773652ed90566ef5be07404407a38cfbde20cb972b0ad",
+      "original_name": "lammps.log",
+      "sha256": "6ad3580cde37d267f64773652ed90566ef5be07404407a38cfbde20cb972b0ad",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 4096,
+        "last": 8192
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 4096,
+        "last": 8192
+      },
+      "kind": "preparation",
+      "object": "objects/a500cf0c641d10420244a7ef9a4ba9aa35b35cd22f7fdba597d0e73d67452f22",
+      "original_name": "native-clock.txt",
+      "sha256": "a500cf0c641d10420244a7ef9a4ba9aa35b35cd22f7fdba597d0e73d67452f22",
+      "size": 13
+    },
+    {
+      "cursor": {
+        "first": 8192,
+        "last": 12288
+      },
+      "kind": "preparation",
+      "object": "objects/13fc17ec33f58a6911fe875b19b96bde31a29275ebf997d1a775040bbee48f51",
+      "original_name": "in.native",
+      "sha256": "13fc17ec33f58a6911fe875b19b96bde31a29275ebf997d1a775040bbee48f51",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 8192,
+        "last": 12288
+      },
+      "kind": "preparation",
+      "object": "objects/5cdf894a5d7eb9942d3dadfcfa27d31a76d3fbbc744af16229f7cfaee8c0fa76",
+      "original_name": "lammps.log",
+      "sha256": "5cdf894a5d7eb9942d3dadfcfa27d31a76d3fbbc744af16229f7cfaee8c0fa76",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 8192,
+        "last": 12288
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 8192,
+        "last": 12288
+      },
+      "kind": "preparation",
+      "object": "objects/f499ab1a2cbd84439fa8c4b1d7aaaa109285d1f6938ba78815f7fd5cc37e7296",
+      "original_name": "native-clock.txt",
+      "sha256": "f499ab1a2cbd84439fa8c4b1d7aaaa109285d1f6938ba78815f7fd5cc37e7296",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 12288,
+        "last": 16384
+      },
+      "kind": "preparation",
+      "object": "objects/0d58e9398ced588f41a20ec8298aefb636ccc52ff242dc2c95e23e12646de647",
+      "original_name": "in.native",
+      "sha256": "0d58e9398ced588f41a20ec8298aefb636ccc52ff242dc2c95e23e12646de647",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 12288,
+        "last": 16384
+      },
+      "kind": "preparation",
+      "object": "objects/9011dd0a73c9505f9ee8fcadb2f5951b55cf5e52f1a83261520d1a3c67d2248b",
+      "original_name": "lammps.log",
+      "sha256": "9011dd0a73c9505f9ee8fcadb2f5951b55cf5e52f1a83261520d1a3c67d2248b",
+      "size": 11114
+    },
+    {
+      "cursor": {
+        "first": 12288,
+        "last": 16384
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 12288,
+        "last": 16384
+      },
+      "kind": "preparation",
+      "object": "objects/406bae80609b6a18eaeb2b41889bcca5cdf3ee44b37ffbc6448e380ad58aae6a",
+      "original_name": "native-clock.txt",
+      "sha256": "406bae80609b6a18eaeb2b41889bcca5cdf3ee44b37ffbc6448e380ad58aae6a",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 16384,
+        "last": 20480
+      },
+      "kind": "preparation",
+      "object": "objects/aead3311139c95c4087e0c70b033bb36347475545c010fab9baa0d38ebdfb3a2",
+      "original_name": "in.native",
+      "sha256": "aead3311139c95c4087e0c70b033bb36347475545c010fab9baa0d38ebdfb3a2",
+      "size": 1025
+    },
+    {
+      "cursor": {
+        "first": 16384,
+        "last": 20480
+      },
+      "kind": "preparation",
+      "object": "objects/38a392bc03962fad76c219a2a9b99220089e8814fa25663dd5610bf9497641df",
+      "original_name": "lammps.log",
+      "sha256": "38a392bc03962fad76c219a2a9b99220089e8814fa25663dd5610bf9497641df",
+      "size": 11105
+    },
+    {
+      "cursor": {
+        "first": 16384,
+        "last": 20480
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 16384,
+        "last": 20480
+      },
+      "kind": "preparation",
+      "object": "objects/69c11efc466c9f1dbd44c3092c4a8d8dca2ce6b9a1720faa4fc4cb6c4e633723",
+      "original_name": "native-clock.txt",
+      "sha256": "69c11efc466c9f1dbd44c3092c4a8d8dca2ce6b9a1720faa4fc4cb6c4e633723",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 20480,
+        "last": 24576
+      },
+      "kind": "preparation",
+      "object": "objects/5c068379a5577f0bc8bcaa597365b96b578fa3af52907de844af2146f7448f3a",
+      "original_name": "in.native",
+      "sha256": "5c068379a5577f0bc8bcaa597365b96b578fa3af52907de844af2146f7448f3a",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 20480,
+        "last": 24576
+      },
+      "kind": "preparation",
+      "object": "objects/0d9f3e55bee45e2880da44340992b08ada7e90d527ce57363cc7f0e38a860855",
+      "original_name": "lammps.log",
+      "sha256": "0d9f3e55bee45e2880da44340992b08ada7e90d527ce57363cc7f0e38a860855",
+      "size": 11116
+    },
+    {
+      "cursor": {
+        "first": 20480,
+        "last": 24576
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 20480,
+        "last": 24576
+      },
+      "kind": "preparation",
+      "object": "objects/063110ac0cc011dc236e2f491179591a175c7d358bc61643838e73567f79c822",
+      "original_name": "native-clock.txt",
+      "sha256": "063110ac0cc011dc236e2f491179591a175c7d358bc61643838e73567f79c822",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 24576,
+        "last": 28672
+      },
+      "kind": "preparation",
+      "object": "objects/909452904fcd7844834240bc42a921bdb3091b6c89a4b77b8ae125545a70952b",
+      "original_name": "in.native",
+      "sha256": "909452904fcd7844834240bc42a921bdb3091b6c89a4b77b8ae125545a70952b",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 24576,
+        "last": 28672
+      },
+      "kind": "preparation",
+      "object": "objects/e7264cc0fc58ecfa2aec40f8a716fef81bda06958152a9c73373f68bbc5453b9",
+      "original_name": "lammps.log",
+      "sha256": "e7264cc0fc58ecfa2aec40f8a716fef81bda06958152a9c73373f68bbc5453b9",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 24576,
+        "last": 28672
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 24576,
+        "last": 28672
+      },
+      "kind": "preparation",
+      "object": "objects/664e6a232785fe50203cb8e1d24e682a3702d841095d11a68f391799fee57632",
+      "original_name": "native-clock.txt",
+      "sha256": "664e6a232785fe50203cb8e1d24e682a3702d841095d11a68f391799fee57632",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 28672,
+        "last": 32768
+      },
+      "kind": "preparation",
+      "object": "objects/6b6e4700e372df125d618e5c19cdb795574876610f8d7915a053188df1f2a4c3",
+      "original_name": "in.native",
+      "sha256": "6b6e4700e372df125d618e5c19cdb795574876610f8d7915a053188df1f2a4c3",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 28672,
+        "last": 32768
+      },
+      "kind": "preparation",
+      "object": "objects/b4c91708629d2fe9be244405e0d9cdd1b634ad65844f339da3414b08ded27ea0",
+      "original_name": "lammps.log",
+      "sha256": "b4c91708629d2fe9be244405e0d9cdd1b634ad65844f339da3414b08ded27ea0",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 28672,
+        "last": 32768
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 28672,
+        "last": 32768
+      },
+      "kind": "preparation",
+      "object": "objects/2acf7f6f9a635d911d2d695bc5c36693f0c6f9bf083cd6d1d34b1447acbf7180",
+      "original_name": "native-clock.txt",
+      "sha256": "2acf7f6f9a635d911d2d695bc5c36693f0c6f9bf083cd6d1d34b1447acbf7180",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 32768,
+        "last": 36864
+      },
+      "kind": "preparation",
+      "object": "objects/48050ebacd4e861fe993da0fa2f3cf6dae0ea0ba081897d36ad07333a26e333f",
+      "original_name": "in.native",
+      "sha256": "48050ebacd4e861fe993da0fa2f3cf6dae0ea0ba081897d36ad07333a26e333f",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 32768,
+        "last": 36864
+      },
+      "kind": "preparation",
+      "object": "objects/cbf46e1cc1fe3bf81ebd4b5e6593748b5e40a38eebe2210e7d1a726a0e332684",
+      "original_name": "lammps.log",
+      "sha256": "cbf46e1cc1fe3bf81ebd4b5e6593748b5e40a38eebe2210e7d1a726a0e332684",
+      "size": 11113
+    },
+    {
+      "cursor": {
+        "first": 32768,
+        "last": 36864
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 32768,
+        "last": 36864
+      },
+      "kind": "preparation",
+      "object": "objects/2945860cde9f80c85b006c792be4ee17a614dd26e0d22eb894399eae66c065c9",
+      "original_name": "native-clock.txt",
+      "sha256": "2945860cde9f80c85b006c792be4ee17a614dd26e0d22eb894399eae66c065c9",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 36864,
+        "last": 40960
+      },
+      "kind": "preparation",
+      "object": "objects/2eb1717d7c4f843294cef30501b73b2190f7e6566cca7cf251b6bf9eb0707565",
+      "original_name": "in.native",
+      "sha256": "2eb1717d7c4f843294cef30501b73b2190f7e6566cca7cf251b6bf9eb0707565",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 36864,
+        "last": 40960
+      },
+      "kind": "preparation",
+      "object": "objects/f1e3ec911d2998e5bc013528a207d18b0d643f19a63a3d0d9bec8ffa1b7aaf03",
+      "original_name": "lammps.log",
+      "sha256": "f1e3ec911d2998e5bc013528a207d18b0d643f19a63a3d0d9bec8ffa1b7aaf03",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 36864,
+        "last": 40960
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 36864,
+        "last": 40960
+      },
+      "kind": "preparation",
+      "object": "objects/39ef358ce9ef068ab5473f203a003aa43f9e9540ab084a10732eeb32bd84a05e",
+      "original_name": "native-clock.txt",
+      "sha256": "39ef358ce9ef068ab5473f203a003aa43f9e9540ab084a10732eeb32bd84a05e",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 40960,
+        "last": 45056
+      },
+      "kind": "preparation",
+      "object": "objects/45689d4248e04d8ece339b1ecd96d677225c7e7724e54fed8c4078d1f182a5ee",
+      "original_name": "in.native",
+      "sha256": "45689d4248e04d8ece339b1ecd96d677225c7e7724e54fed8c4078d1f182a5ee",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 40960,
+        "last": 45056
+      },
+      "kind": "preparation",
+      "object": "objects/5962f1eb779fb583361d430345cbbafcb61969d67ea55f71961ed033fe716393",
+      "original_name": "lammps.log",
+      "sha256": "5962f1eb779fb583361d430345cbbafcb61969d67ea55f71961ed033fe716393",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 40960,
+        "last": 45056
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 40960,
+        "last": 45056
+      },
+      "kind": "preparation",
+      "object": "objects/af742f27a0a631f3b07ed4dab0630bb7de7e315831ed9ccccd11d636cc7c9ced",
+      "original_name": "native-clock.txt",
+      "sha256": "af742f27a0a631f3b07ed4dab0630bb7de7e315831ed9ccccd11d636cc7c9ced",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 45056,
+        "last": 49152
+      },
+      "kind": "preparation",
+      "object": "objects/7fce71f52fbe3278ccb710ae65ddcb0c3cbedf5caae86b16addb0bd869b010c8",
+      "original_name": "in.native",
+      "sha256": "7fce71f52fbe3278ccb710ae65ddcb0c3cbedf5caae86b16addb0bd869b010c8",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 45056,
+        "last": 49152
+      },
+      "kind": "preparation",
+      "object": "objects/464630df879a2da08adadd02866cf407cabd9bc42395e765db52bd4c47c65b44",
+      "original_name": "lammps.log",
+      "sha256": "464630df879a2da08adadd02866cf407cabd9bc42395e765db52bd4c47c65b44",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 45056,
+        "last": 49152
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 45056,
+        "last": 49152
+      },
+      "kind": "preparation",
+      "object": "objects/c99580a79009dea47cbed4dfa96de9d91b0dfb93b3702679b629cff61be0c945",
+      "original_name": "native-clock.txt",
+      "sha256": "c99580a79009dea47cbed4dfa96de9d91b0dfb93b3702679b629cff61be0c945",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 49152,
+        "last": 53248
+      },
+      "kind": "preparation",
+      "object": "objects/e6b96de0f48a8d77f20b11f554ab0beb10cead6c8650d532308e714d8c6ce76e",
+      "original_name": "in.native",
+      "sha256": "e6b96de0f48a8d77f20b11f554ab0beb10cead6c8650d532308e714d8c6ce76e",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 49152,
+        "last": 53248
+      },
+      "kind": "preparation",
+      "object": "objects/7eb29fb6984162562835ca7f491abfd343a695c4c997152b7090710ecd34ebbd",
+      "original_name": "lammps.log",
+      "sha256": "7eb29fb6984162562835ca7f491abfd343a695c4c997152b7090710ecd34ebbd",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 49152,
+        "last": 53248
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 49152,
+        "last": 53248
+      },
+      "kind": "preparation",
+      "object": "objects/cbd765facb157787df4582e065067c96de3fe2be9ef19d152a347df802926cc0",
+      "original_name": "native-clock.txt",
+      "sha256": "cbd765facb157787df4582e065067c96de3fe2be9ef19d152a347df802926cc0",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 53248,
+        "last": 57344
+      },
+      "kind": "preparation",
+      "object": "objects/3c3a1edc98b30ffad9588dba7aa3a04cefb468d54dc8b6a7a181717b2e197329",
+      "original_name": "in.native",
+      "sha256": "3c3a1edc98b30ffad9588dba7aa3a04cefb468d54dc8b6a7a181717b2e197329",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 53248,
+        "last": 57344
+      },
+      "kind": "preparation",
+      "object": "objects/21101cfeb2fdaae178a9caa321e7c49820f25efee6f88fbfcf75f8dc38472b27",
+      "original_name": "lammps.log",
+      "sha256": "21101cfeb2fdaae178a9caa321e7c49820f25efee6f88fbfcf75f8dc38472b27",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 53248,
+        "last": 57344
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 53248,
+        "last": 57344
+      },
+      "kind": "preparation",
+      "object": "objects/49f80fbefe1060196d800d614f79d4148be32b5d92f899401ef7059fbf19eedb",
+      "original_name": "native-clock.txt",
+      "sha256": "49f80fbefe1060196d800d614f79d4148be32b5d92f899401ef7059fbf19eedb",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 57344,
+        "last": 61440
+      },
+      "kind": "preparation",
+      "object": "objects/77ceee262abf155158f83696211b3d930162b29b4bb033896b3572e197a948eb",
+      "original_name": "in.native",
+      "sha256": "77ceee262abf155158f83696211b3d930162b29b4bb033896b3572e197a948eb",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 57344,
+        "last": 61440
+      },
+      "kind": "preparation",
+      "object": "objects/0b42bb3afd9d7bc39a5a42a2f60b6dbd4a71477975fb2a9db3ef962a03330c6a",
+      "original_name": "lammps.log",
+      "sha256": "0b42bb3afd9d7bc39a5a42a2f60b6dbd4a71477975fb2a9db3ef962a03330c6a",
+      "size": 11118
+    },
+    {
+      "cursor": {
+        "first": 57344,
+        "last": 61440
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 57344,
+        "last": 61440
+      },
+      "kind": "preparation",
+      "object": "objects/8f299e1eb2c3c3dc6422439499220cd61286a361b0801202069c80983088622b",
+      "original_name": "native-clock.txt",
+      "sha256": "8f299e1eb2c3c3dc6422439499220cd61286a361b0801202069c80983088622b",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 61440,
+        "last": 65536
+      },
+      "kind": "preparation",
+      "object": "objects/d5902329bd3523e31192ada22b992f96c76900d982c133e071ef523620e89c2c",
+      "original_name": "in.native",
+      "sha256": "d5902329bd3523e31192ada22b992f96c76900d982c133e071ef523620e89c2c",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 61440,
+        "last": 65536
+      },
+      "kind": "preparation",
+      "object": "objects/281f516df782c20f239367c9acbb86cc106cb74e00be5f6d880d2e15878cc730",
+      "original_name": "lammps.log",
+      "sha256": "281f516df782c20f239367c9acbb86cc106cb74e00be5f6d880d2e15878cc730",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 61440,
+        "last": 65536
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 61440,
+        "last": 65536
+      },
+      "kind": "preparation",
+      "object": "objects/84a94cdab6093c773b3f4577bb179cd5de3ad2859104e9c1aed7cc6bb2de3835",
+      "original_name": "native-clock.txt",
+      "sha256": "84a94cdab6093c773b3f4577bb179cd5de3ad2859104e9c1aed7cc6bb2de3835",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 65536,
+        "last": 69632
+      },
+      "kind": "preparation",
+      "object": "objects/af8ee6d276e481288ab52aa36cd6364373d1acec506796aeffa49d8786f781a0",
+      "original_name": "in.native",
+      "sha256": "af8ee6d276e481288ab52aa36cd6364373d1acec506796aeffa49d8786f781a0",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 65536,
+        "last": 69632
+      },
+      "kind": "preparation",
+      "object": "objects/b0a7595b0efaf60a2e56ccc9a9455383e737e7ab5e4b8d167b75e4b8e8264cc6",
+      "original_name": "lammps.log",
+      "sha256": "b0a7595b0efaf60a2e56ccc9a9455383e737e7ab5e4b8d167b75e4b8e8264cc6",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 65536,
+        "last": 69632
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 65536,
+        "last": 69632
+      },
+      "kind": "preparation",
+      "object": "objects/381afed2fb3288979667106e401fdb137c72f9aca967f406d045013ff4fe6357",
+      "original_name": "native-clock.txt",
+      "sha256": "381afed2fb3288979667106e401fdb137c72f9aca967f406d045013ff4fe6357",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 69632,
+        "last": 73728
+      },
+      "kind": "preparation",
+      "object": "objects/e0f0276c8a98f3f166f8091e109d36b212ad15a2c69a44e10fcbea35cc85f8e3",
+      "original_name": "in.native",
+      "sha256": "e0f0276c8a98f3f166f8091e109d36b212ad15a2c69a44e10fcbea35cc85f8e3",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 69632,
+        "last": 73728
+      },
+      "kind": "preparation",
+      "object": "objects/8120e26e0fe384c0e0c8dce29cd9848b7a6be9fe1fcec8dc8971681e644d83e1",
+      "original_name": "lammps.log",
+      "sha256": "8120e26e0fe384c0e0c8dce29cd9848b7a6be9fe1fcec8dc8971681e644d83e1",
+      "size": 11115
+    },
+    {
+      "cursor": {
+        "first": 69632,
+        "last": 73728
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 69632,
+        "last": 73728
+      },
+      "kind": "preparation",
+      "object": "objects/66913296074f4a28d10f414cc785a41e429514dd5d68eec974f06126768d57ab",
+      "original_name": "native-clock.txt",
+      "sha256": "66913296074f4a28d10f414cc785a41e429514dd5d68eec974f06126768d57ab",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 73728,
+        "last": 77824
+      },
+      "kind": "preparation",
+      "object": "objects/a8c08932a87171d86fb3c0ced0615cd2990aefdff2ef343872e27e031065c5a8",
+      "original_name": "in.native",
+      "sha256": "a8c08932a87171d86fb3c0ced0615cd2990aefdff2ef343872e27e031065c5a8",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 73728,
+        "last": 77824
+      },
+      "kind": "preparation",
+      "object": "objects/6c2944dbbfa2be8b43359134c8dd4d32929022e135266783aaf58f5aa908684a",
+      "original_name": "lammps.log",
+      "sha256": "6c2944dbbfa2be8b43359134c8dd4d32929022e135266783aaf58f5aa908684a",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 73728,
+        "last": 77824
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 73728,
+        "last": 77824
+      },
+      "kind": "preparation",
+      "object": "objects/b9d2a16a192823627a01e5f5510fc1da5f37dc547c4a5889b74ca76b893f07d5",
+      "original_name": "native-clock.txt",
+      "sha256": "b9d2a16a192823627a01e5f5510fc1da5f37dc547c4a5889b74ca76b893f07d5",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 77824,
+        "last": 81920
+      },
+      "kind": "preparation",
+      "object": "objects/b4286ac70ecfff8430d28f976b9137570107500639400c5c7ac97a37146dd36f",
+      "original_name": "in.native",
+      "sha256": "b4286ac70ecfff8430d28f976b9137570107500639400c5c7ac97a37146dd36f",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 77824,
+        "last": 81920
+      },
+      "kind": "preparation",
+      "object": "objects/dca2c57434e2caf068c833fcd9d662910244c802a6fa5753c07392b004de0a9c",
+      "original_name": "lammps.log",
+      "sha256": "dca2c57434e2caf068c833fcd9d662910244c802a6fa5753c07392b004de0a9c",
+      "size": 11116
+    },
+    {
+      "cursor": {
+        "first": 77824,
+        "last": 81920
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 77824,
+        "last": 81920
+      },
+      "kind": "preparation",
+      "object": "objects/c88bd396711c250a2e18944a142047473f80e22077a0c5de5ea861e1c2e76a9d",
+      "original_name": "native-clock.txt",
+      "sha256": "c88bd396711c250a2e18944a142047473f80e22077a0c5de5ea861e1c2e76a9d",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 81920,
+        "last": 86016
+      },
+      "kind": "preparation",
+      "object": "objects/d0594cab2b7ddfbba7f65c7163693a537f61f0ca3b2d8c9a98dae1b1ece46483",
+      "original_name": "in.native",
+      "sha256": "d0594cab2b7ddfbba7f65c7163693a537f61f0ca3b2d8c9a98dae1b1ece46483",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 81920,
+        "last": 86016
+      },
+      "kind": "preparation",
+      "object": "objects/be3464a9663a12b5249fe5d93fbb650fd36fccb9eab6dd9f20f66e2fa9971276",
+      "original_name": "lammps.log",
+      "sha256": "be3464a9663a12b5249fe5d93fbb650fd36fccb9eab6dd9f20f66e2fa9971276",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 81920,
+        "last": 86016
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 81920,
+        "last": 86016
+      },
+      "kind": "preparation",
+      "object": "objects/df3ab80415c983951d8e67fb84ddf10ad3eeba07e7e83731cbc9752ae6c1d450",
+      "original_name": "native-clock.txt",
+      "sha256": "df3ab80415c983951d8e67fb84ddf10ad3eeba07e7e83731cbc9752ae6c1d450",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 86016,
+        "last": 90112
+      },
+      "kind": "preparation",
+      "object": "objects/3d596f1b7e718e49f0271acb1803c1f996266c0e7ab9f97643f87b131b5efa2a",
+      "original_name": "in.native",
+      "sha256": "3d596f1b7e718e49f0271acb1803c1f996266c0e7ab9f97643f87b131b5efa2a",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 86016,
+        "last": 90112
+      },
+      "kind": "preparation",
+      "object": "objects/89c3a282ca3f108401f3da7b02d9053b76c6804f55b0086b8a9ad3a17d704c12",
+      "original_name": "lammps.log",
+      "sha256": "89c3a282ca3f108401f3da7b02d9053b76c6804f55b0086b8a9ad3a17d704c12",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 86016,
+        "last": 90112
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 86016,
+        "last": 90112
+      },
+      "kind": "preparation",
+      "object": "objects/33b9b0d9690442afea792a4599431f2a2a81320f40644cf30a8b3b4b52769953",
+      "original_name": "native-clock.txt",
+      "sha256": "33b9b0d9690442afea792a4599431f2a2a81320f40644cf30a8b3b4b52769953",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 90112,
+        "last": 94208
+      },
+      "kind": "preparation",
+      "object": "objects/29afcd799bb26ad9ab545cc7a6f7374206e6d5b3dd8a89de64ccb81e65178bd3",
+      "original_name": "in.native",
+      "sha256": "29afcd799bb26ad9ab545cc7a6f7374206e6d5b3dd8a89de64ccb81e65178bd3",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 90112,
+        "last": 94208
+      },
+      "kind": "preparation",
+      "object": "objects/ea47c2bb1ddab9d528d4c9164bd8d0bc2257796efdf414ceea8ed108894a65e5",
+      "original_name": "lammps.log",
+      "sha256": "ea47c2bb1ddab9d528d4c9164bd8d0bc2257796efdf414ceea8ed108894a65e5",
+      "size": 11118
+    },
+    {
+      "cursor": {
+        "first": 90112,
+        "last": 94208
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 90112,
+        "last": 94208
+      },
+      "kind": "preparation",
+      "object": "objects/7b5a973e6996ec63d2db34fc785c350a5ce1ba9559e37be43cd9a0b537db2bbd",
+      "original_name": "native-clock.txt",
+      "sha256": "7b5a973e6996ec63d2db34fc785c350a5ce1ba9559e37be43cd9a0b537db2bbd",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 94208,
+        "last": 98304
+      },
+      "kind": "preparation",
+      "object": "objects/9dd7e5c77e9c1f72dead17624b210a667616f496e63c158e7bd6a6f17b49e604",
+      "original_name": "in.native",
+      "sha256": "9dd7e5c77e9c1f72dead17624b210a667616f496e63c158e7bd6a6f17b49e604",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 94208,
+        "last": 98304
+      },
+      "kind": "preparation",
+      "object": "objects/5c2f5f8049efdd40dfd4f15c7f4c1e5510a3941e87204bb4856e05ff10ed196d",
+      "original_name": "lammps.log",
+      "sha256": "5c2f5f8049efdd40dfd4f15c7f4c1e5510a3941e87204bb4856e05ff10ed196d",
+      "size": 11117
+    },
+    {
+      "cursor": {
+        "first": 94208,
+        "last": 98304
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 94208,
+        "last": 98304
+      },
+      "kind": "preparation",
+      "object": "objects/00c9332056b9eb035f3aab05ab4dedb8ab3138a719045258a6ba76a3dfc1906d",
+      "original_name": "native-clock.txt",
+      "sha256": "00c9332056b9eb035f3aab05ab4dedb8ab3138a719045258a6ba76a3dfc1906d",
+      "size": 14
+    },
+    {
+      "cursor": {
+        "first": 98304,
+        "last": 100000
+      },
+      "kind": "preparation",
+      "object": "objects/1d31a675f99a56b0416eea0d3e414117b1f3dd09d5b1022961e5a2e74f92c55e",
+      "original_name": "in.native",
+      "sha256": "1d31a675f99a56b0416eea0d3e414117b1f3dd09d5b1022961e5a2e74f92c55e",
+      "size": 1037
+    },
+    {
+      "cursor": {
+        "first": 98304,
+        "last": 100000
+      },
+      "kind": "preparation",
+      "object": "objects/531eb88733598f0c46534567e0efe65c8096dd024bc4ce5947567ac0de1102d5",
+      "original_name": "lammps.log",
+      "sha256": "531eb88733598f0c46534567e0efe65c8096dd024bc4ce5947567ac0de1102d5",
+      "size": 6765
+    },
+    {
+      "cursor": {
+        "first": 98304,
+        "last": 100000
+      },
+      "kind": "preparation",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "first": 98304,
+        "last": 100000
+      },
+      "kind": "preparation",
+      "object": "objects/da962b2b9301610339f1e0304630ecc9cf721c50a04e5bcc3a81800d0830e408",
+      "original_name": "native-clock.txt",
+      "sha256": "da962b2b9301610339f1e0304630ecc9cf721c50a04e5bcc3a81800d0830e408",
+      "size": 15
+    },
+    {
+      "cursor": {
+        "count": 5,
+        "first": 0,
+        "last": 4000,
+        "steps": [
+          0,
+          1000,
+          2000,
+          3000,
+          4000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/4f97349bc3b30436bf379036b6a75a599230600fdb8429a1c1fdc7c9ca35c6e3",
+      "original_name": "D.bin",
+      "sha256": "4f97349bc3b30436bf379036b6a75a599230600fdb8429a1c1fdc7c9ca35c6e3",
+      "size": 6481695
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          0
+        ],
+        "first": 8,
+        "last": 4096
+      },
+      "kind": "kinetic",
+      "object": "objects/57d3a61d0a837e93bc7ef774829cfab55593988fb5eca89e55b9e95895ba06e5",
+      "original_name": "kinetic.dat",
+      "sha256": "57d3a61d0a837e93bc7ef774829cfab55593988fb5eca89e55b9e95895ba06e5",
+      "size": 23936
+    },
+    {
+      "cursor": {
+        "first": 0,
+        "last": 4096
+      },
+      "kind": "native-log",
+      "object": "objects/5baddfcd7cdabb4413828bd1218aa0a0c522cb8ebbced91e46f9dbab5742dad7",
+      "original_name": "lammps.log",
+      "sha256": "5baddfcd7cdabb4413828bd1218aa0a0c522cb8ebbced91e46f9dbab5742dad7",
+      "size": 15845
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 261129
+      },
+      "kind": "native-input",
+      "object": "objects/a39ca0e82df3643796442c80fada95cd5c6cc4aab2f301086ce853d58691d6ee",
+      "original_name": "in.native",
+      "sha256": "a39ca0e82df3643796442c80fada95cd5c6cc4aab2f301086ce853d58691d6ee",
+      "size": 3743
+    },
+    {
+      "cursor": {
+        "step": 4096
+      },
+      "kind": "actual-isotope",
+      "object": "objects/7be52702a59f826d62ec5183a5399346e4d93feffef64192849551344cfe7279",
+      "original_name": "masses.bin",
+      "sha256": "7be52702a59f826d62ec5183a5399346e4d93feffef64192849551344cfe7279",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "window": 0
+      },
+      "kind": "production-reference.bin",
+      "object": "objects/30418b16b55be4fa59e90bf26149d7dc7a1dc16c293ec0e6be30fc0ea965479c",
+      "original_name": "production-reference.bin",
+      "sha256": "30418b16b55be4fa59e90bf26149d7dc7a1dc16c293ec0e6be30fc0ea965479c",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "window": 0
+      },
+      "kind": "production-bounds.txt",
+      "object": "objects/a352777e3a3fc1ca213cd56cebe6bd91e4d1520ff080a587efdc88b681b4e0e8",
+      "original_name": "production-bounds.txt",
+      "sha256": "a352777e3a3fc1ca213cd56cebe6bd91e4d1520ff080a587efdc88b681b4e0e8",
+      "size": 51
+    },
+    {
+      "cursor": {
+        "window": 0
+      },
+      "kind": "damped-ids.txt",
+      "object": "objects/38d05bbd3dd3946b00e614c7d773d63eeb71a5785d4bc327cd289d5644bfb942",
+      "original_name": "damped-ids.txt",
+      "sha256": "38d05bbd3dd3946b00e614c7d773d63eeb71a5785d4bc327cd289d5644bfb942",
+      "size": 21236210
+    },
+    {
+      "cursor": {
+        "window": 0
+      },
+      "kind": "thermal.data",
+      "object": "objects/c6316e9e80badf0fdc1d47b473489e4889bb254ed911043ca1461ee9d3439917",
+      "original_name": "thermal.data",
+      "sha256": "c6316e9e80badf0fdc1d47b473489e4889bb254ed911043ca1461ee9d3439917",
+      "size": 694559068
+    },
+    {
+      "cursor": {
+        "window": 0
+      },
+      "kind": "velocity-zero.bin",
+      "object": "objects/05dc8602ad15b879cf669857ae5bb54f5a8b94a6ef60eb985c48f702f1663dea",
+      "original_name": "velocity-zero.bin",
+      "sha256": "05dc8602ad15b879cf669857ae5bb54f5a8b94a6ef60eb985c48f702f1663dea",
+      "size": 161892310
+    },
+    {
+      "cursor": {
+        "window": 0
+      },
+      "kind": "velocity-witness.bin",
+      "object": "objects/66cbf3db4e4862ae9fc4b6e590258128a11959fa12d1c7b6b38492508de6b241",
+      "original_name": "velocity-witness.bin",
+      "sha256": "66cbf3db4e4862ae9fc4b6e590258128a11959fa12d1c7b6b38492508de6b241",
+      "size": 647569240
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 5000,
+        "last": 8000,
+        "steps": [
+          5000,
+          6000,
+          7000,
+          8000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/9477f1ea09c048c0ab1b8285bd395fc2aee45b7a7888fadc00e66fdce1e95704",
+      "original_name": "D.bin",
+      "sha256": "9477f1ea09c048c0ab1b8285bd395fc2aee45b7a7888fadc00e66fdce1e95704",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          4096
+        ],
+        "first": 4104,
+        "last": 8192
+      },
+      "kind": "kinetic",
+      "object": "objects/bcf36a586987709740990dff52a9e3c1d2d8ed5622ef0efb6757fc97170f5905",
+      "original_name": "kinetic.dat",
+      "sha256": "bcf36a586987709740990dff52a9e3c1d2d8ed5622ef0efb6757fc97170f5905",
+      "size": 24068
+    },
+    {
+      "cursor": {
+        "first": 4096,
+        "last": 8192
+      },
+      "kind": "native-log",
+      "object": "objects/3dba5742560ce3a0f7113bb3a04234e0297e70152c5a4002cff8751acdf0c43f",
+      "original_name": "lammps.log",
+      "sha256": "3dba5742560ce3a0f7113bb3a04234e0297e70152c5a4002cff8751acdf0c43f",
+      "size": 12135
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 365858
+      },
+      "kind": "native-input",
+      "object": "objects/e7d23391de32069ba71da0fd0e03ed979afbd2575df529f4d62c903fb2a1c3f9",
+      "original_name": "in.native",
+      "sha256": "e7d23391de32069ba71da0fd0e03ed979afbd2575df529f4d62c903fb2a1c3f9",
+      "size": 2152
+    },
+    {
+      "cursor": {
+        "step": 8192
+      },
+      "kind": "actual-isotope",
+      "object": "objects/9665b7a4e6d417fb19cf65cd44645714e9274c29d3421df6055342fbf9f9f0c7",
+      "original_name": "masses.bin",
+      "sha256": "9665b7a4e6d417fb19cf65cd44645714e9274c29d3421df6055342fbf9f9f0c7",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 9000,
+        "last": 12000,
+        "steps": [
+          9000,
+          10000,
+          11000,
+          12000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/97943c7bf2562a4ed86e68cd86bc4b995f347e4c4492bd1baa494822a6c16611",
+      "original_name": "D.bin",
+      "sha256": "97943c7bf2562a4ed86e68cd86bc4b995f347e4c4492bd1baa494822a6c16611",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 10000,
+        "last": 10000,
+        "steps": [
+          10000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/610356a6d0f399e2ba12882a36502bf84297eaee72c2e7ceade7ab05ee7a812b",
+      "original_name": "force.bin",
+      "sha256": "610356a6d0f399e2ba12882a36502bf84297eaee72c2e7ceade7ab05ee7a812b",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          8192
+        ],
+        "first": 8200,
+        "last": 12288
+      },
+      "kind": "kinetic",
+      "object": "objects/cbb05dd83179d21828d729a530a2202767bcc592597187969f2cb4ecac0adc0c",
+      "original_name": "kinetic.dat",
+      "sha256": "cbb05dd83179d21828d729a530a2202767bcc592597187969f2cb4ecac0adc0c",
+      "size": 24364
+    },
+    {
+      "cursor": {
+        "first": 8192,
+        "last": 12288
+      },
+      "kind": "native-log",
+      "object": "objects/f27b1b6236c485f0de34cab3dafc6e561bc6c9bedef58699377ec380b95aaf40",
+      "original_name": "lammps.log",
+      "sha256": "f27b1b6236c485f0de34cab3dafc6e561bc6c9bedef58699377ec380b95aaf40",
+      "size": 12136
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 470587
+      },
+      "kind": "native-input",
+      "object": "objects/3a84db84db374445d60b9c5eed7464ee70accbf5277a6d920a161d3d67a7ad07",
+      "original_name": "in.native",
+      "sha256": "3a84db84db374445d60b9c5eed7464ee70accbf5277a6d920a161d3d67a7ad07",
+      "size": 2152
+    },
+    {
+      "cursor": {
+        "step": 12288
+      },
+      "kind": "actual-isotope",
+      "object": "objects/5e2f3f76430e0da95ff70e2701d12fd92dd03c67f675122101406e8ae5041465",
+      "original_name": "masses.bin",
+      "sha256": "5e2f3f76430e0da95ff70e2701d12fd92dd03c67f675122101406e8ae5041465",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 13000,
+        "last": 16000,
+        "steps": [
+          13000,
+          14000,
+          15000,
+          16000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/94ee4cb418e8951bf856487da69ae18afb359006c66191a4bb5ea6b2f9f242a0",
+      "original_name": "D.bin",
+      "sha256": "94ee4cb418e8951bf856487da69ae18afb359006c66191a4bb5ea6b2f9f242a0",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          12288
+        ],
+        "first": 12296,
+        "last": 16384
+      },
+      "kind": "kinetic",
+      "object": "objects/d05c90a866574ac099bfbe0caae767180467391613311fb219848fbd75a739f7",
+      "original_name": "kinetic.dat",
+      "sha256": "d05c90a866574ac099bfbe0caae767180467391613311fb219848fbd75a739f7",
+      "size": 24577
+    },
+    {
+      "cursor": {
+        "first": 12288,
+        "last": 16384
+      },
+      "kind": "native-log",
+      "object": "objects/4d49fb7a1f56c6e92ca8b9b260de0516cea8cf680e8163b33b32d3335d6c9eec",
+      "original_name": "lammps.log",
+      "sha256": "4d49fb7a1f56c6e92ca8b9b260de0516cea8cf680e8163b33b32d3335d6c9eec",
+      "size": 12139
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 575316
+      },
+      "kind": "native-input",
+      "object": "objects/65c07840594a850477b302c007372b6fe4e0acaea83751516cf1f7877cb799f2",
+      "original_name": "in.native",
+      "sha256": "65c07840594a850477b302c007372b6fe4e0acaea83751516cf1f7877cb799f2",
+      "size": 2155
+    },
+    {
+      "cursor": {
+        "step": 16384
+      },
+      "kind": "actual-isotope",
+      "object": "objects/e398b29e32c21f738f1d0939c41e5334fafc4c1a808507b9748ca14ea5887d05",
+      "original_name": "masses.bin",
+      "sha256": "e398b29e32c21f738f1d0939c41e5334fafc4c1a808507b9748ca14ea5887d05",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 17000,
+        "last": 20000,
+        "steps": [
+          17000,
+          18000,
+          19000,
+          20000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/d4bb5a446d0d70bf92d707850ca9a8eb94b7f0f8c16b4c937c46c91a18692352",
+      "original_name": "D.bin",
+      "sha256": "d4bb5a446d0d70bf92d707850ca9a8eb94b7f0f8c16b4c937c46c91a18692352",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 20000,
+        "last": 20000,
+        "steps": [
+          20000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/3911f34cb31046d845e3f98cd59102a184b4181ddf647c9870e96bbf6ae34d91",
+      "original_name": "force.bin",
+      "sha256": "3911f34cb31046d845e3f98cd59102a184b4181ddf647c9870e96bbf6ae34d91",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          16384
+        ],
+        "first": 16392,
+        "last": 20480
+      },
+      "kind": "kinetic",
+      "object": "objects/83d161c76b6a74707330d9c9ce90948ac12f185ad28b06f76deac060789ef383",
+      "original_name": "kinetic.dat",
+      "sha256": "83d161c76b6a74707330d9c9ce90948ac12f185ad28b06f76deac060789ef383",
+      "size": 24586
+    },
+    {
+      "cursor": {
+        "first": 16384,
+        "last": 20480
+      },
+      "kind": "native-log",
+      "object": "objects/2788174980689fd16747fe76e1051285ad8ef929e85d010ee5d8d7b2b8bf091c",
+      "original_name": "lammps.log",
+      "sha256": "2788174980689fd16747fe76e1051285ad8ef929e85d010ee5d8d7b2b8bf091c",
+      "size": 12138
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 680045
+      },
+      "kind": "native-input",
+      "object": "objects/b86032352c1dfe4331a04dab428d28f683b6af0c0aff07742d4782bf0c7c6307",
+      "original_name": "in.native",
+      "sha256": "b86032352c1dfe4331a04dab428d28f683b6af0c0aff07742d4782bf0c7c6307",
+      "size": 2155
+    },
+    {
+      "cursor": {
+        "step": 20480
+      },
+      "kind": "actual-isotope",
+      "object": "objects/5e0acdbe948e47581981827ac8470af423cdbc67755bd2ef5986c869d8ff75db",
+      "original_name": "masses.bin",
+      "sha256": "5e0acdbe948e47581981827ac8470af423cdbc67755bd2ef5986c869d8ff75db",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 21000,
+        "last": 24000,
+        "steps": [
+          21000,
+          22000,
+          23000,
+          24000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/935cd31c3a0ca972952c95765fe60d2a3cef21d3fc7c5997d3364aceb1d23701",
+      "original_name": "D.bin",
+      "sha256": "935cd31c3a0ca972952c95765fe60d2a3cef21d3fc7c5997d3364aceb1d23701",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          20480
+        ],
+        "first": 20488,
+        "last": 24576
+      },
+      "kind": "kinetic",
+      "object": "objects/8e67520c14b1ccaae8fb80d0ff575221a7823e0513a462997913a0b8654e5ed6",
+      "original_name": "kinetic.dat",
+      "sha256": "8e67520c14b1ccaae8fb80d0ff575221a7823e0513a462997913a0b8654e5ed6",
+      "size": 24555
+    },
+    {
+      "cursor": {
+        "first": 20480,
+        "last": 24576
+      },
+      "kind": "native-log",
+      "object": "objects/e4d21a4b29a5296daa0d25dc41d569f5cade18a4fe9aa5f0f5af3a9dba1cb866",
+      "original_name": "lammps.log",
+      "sha256": "e4d21a4b29a5296daa0d25dc41d569f5cade18a4fe9aa5f0f5af3a9dba1cb866",
+      "size": 12139
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 784774
+      },
+      "kind": "native-input",
+      "object": "objects/9225f118f7de9601a104c0b63986ae07c545dc975e44545cb9bda107a216f8dc",
+      "original_name": "in.native",
+      "sha256": "9225f118f7de9601a104c0b63986ae07c545dc975e44545cb9bda107a216f8dc",
+      "size": 2155
+    },
+    {
+      "cursor": {
+        "step": 24576
+      },
+      "kind": "actual-isotope",
+      "object": "objects/e7b154a3efe6eb76932b7ca9701aadb61d75372946a5afbedef73ab377d48fc6",
+      "original_name": "masses.bin",
+      "sha256": "e7b154a3efe6eb76932b7ca9701aadb61d75372946a5afbedef73ab377d48fc6",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 25000,
+        "last": 28000,
+        "steps": [
+          25000,
+          26000,
+          27000,
+          28000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/5f87de814bb8ad7836a66de6272f86b9b9521a2c281d38146c2e9a1d74af2e4d",
+      "original_name": "D.bin",
+      "sha256": "5f87de814bb8ad7836a66de6272f86b9b9521a2c281d38146c2e9a1d74af2e4d",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          24576
+        ],
+        "first": 24584,
+        "last": 28672
+      },
+      "kind": "kinetic",
+      "object": "objects/d931033dea290689a9a91f77530c8c266f99598ad4a5b2724de363fbddd9a62d",
+      "original_name": "kinetic.dat",
+      "sha256": "d931033dea290689a9a91f77530c8c266f99598ad4a5b2724de363fbddd9a62d",
+      "size": 24562
+    },
+    {
+      "cursor": {
+        "first": 24576,
+        "last": 28672
+      },
+      "kind": "native-log",
+      "object": "objects/39dd42fd78e5b7e8d2d9f2561c5b20e3fa7dba63f36b80aa75c2c3263efd39ea",
+      "original_name": "lammps.log",
+      "sha256": "39dd42fd78e5b7e8d2d9f2561c5b20e3fa7dba63f36b80aa75c2c3263efd39ea",
+      "size": 12138
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 889503
+      },
+      "kind": "native-input",
+      "object": "objects/3426f73147f1db6e38d02069dcba34aaf6b9d16f3a67ccf58452521959b7a58d",
+      "original_name": "in.native",
+      "sha256": "3426f73147f1db6e38d02069dcba34aaf6b9d16f3a67ccf58452521959b7a58d",
+      "size": 2155
+    },
+    {
+      "cursor": {
+        "step": 28672
+      },
+      "kind": "actual-isotope",
+      "object": "objects/cf53aa1fe4fbe3014bf7bcaeaf9cea59c36d6e2c348a3a295213d95466eeb65d",
+      "original_name": "masses.bin",
+      "sha256": "cf53aa1fe4fbe3014bf7bcaeaf9cea59c36d6e2c348a3a295213d95466eeb65d",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 29000,
+        "last": 32000,
+        "steps": [
+          29000,
+          30000,
+          31000,
+          32000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/9970439639b93415fc68820c1afaf53cae9d251e9bf857a68a36929570233c64",
+      "original_name": "D.bin",
+      "sha256": "9970439639b93415fc68820c1afaf53cae9d251e9bf857a68a36929570233c64",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 30000,
+        "last": 30000,
+        "steps": [
+          30000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/4bec7d13b1079f1c4fc3dd4a43d9589dd599751f3f1ac300ab752048380e2a6c",
+      "original_name": "force.bin",
+      "sha256": "4bec7d13b1079f1c4fc3dd4a43d9589dd599751f3f1ac300ab752048380e2a6c",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          28672
+        ],
+        "first": 28680,
+        "last": 32768
+      },
+      "kind": "kinetic",
+      "object": "objects/c410819427d3a553f04d928f53fd44195d3bdea39e70c50bbc5d41f16a47adc0",
+      "original_name": "kinetic.dat",
+      "sha256": "c410819427d3a553f04d928f53fd44195d3bdea39e70c50bbc5d41f16a47adc0",
+      "size": 24585
+    },
+    {
+      "cursor": {
+        "first": 28672,
+        "last": 32768
+      },
+      "kind": "native-log",
+      "object": "objects/98951dfa8dac01860959afa6fba9ce66ee5527d4cc3577638028fa9a2e150cb2",
+      "original_name": "lammps.log",
+      "sha256": "98951dfa8dac01860959afa6fba9ce66ee5527d4cc3577638028fa9a2e150cb2",
+      "size": 12139
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 994232
+      },
+      "kind": "native-input",
+      "object": "objects/0410aaef9c0d28c9916f79542f5e1ba0912abc9c68601c0ec4fe090c4da4c202",
+      "original_name": "in.native",
+      "sha256": "0410aaef9c0d28c9916f79542f5e1ba0912abc9c68601c0ec4fe090c4da4c202",
+      "size": 2155
+    },
+    {
+      "cursor": {
+        "step": 32768
+      },
+      "kind": "actual-isotope",
+      "object": "objects/948eaf1037929589632610576e8402f7e11d768cfab134442908681e2f049194",
+      "original_name": "masses.bin",
+      "sha256": "948eaf1037929589632610576e8402f7e11d768cfab134442908681e2f049194",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 33000,
+        "last": 36000,
+        "steps": [
+          33000,
+          34000,
+          35000,
+          36000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/dd9d5de08fba5fd274cd421cc78b1ef70a6eb47112efb31132eea44d5b9eb210",
+      "original_name": "D.bin",
+      "sha256": "dd9d5de08fba5fd274cd421cc78b1ef70a6eb47112efb31132eea44d5b9eb210",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          32768
+        ],
+        "first": 32776,
+        "last": 36864
+      },
+      "kind": "kinetic",
+      "object": "objects/d6f49ddc6e89d17ebb4b57211b8d8ab2713e9341beeedd40d22321a32a136deb",
+      "original_name": "kinetic.dat",
+      "sha256": "d6f49ddc6e89d17ebb4b57211b8d8ab2713e9341beeedd40d22321a32a136deb",
+      "size": 24605
+    },
+    {
+      "cursor": {
+        "first": 32768,
+        "last": 36864
+      },
+      "kind": "native-log",
+      "object": "objects/9ba3790c5f53c5955c6093a6f104329ae83f2f40b9ad5bfe39fe54fda2742277",
+      "original_name": "lammps.log",
+      "sha256": "9ba3790c5f53c5955c6093a6f104329ae83f2f40b9ad5bfe39fe54fda2742277",
+      "size": 12140
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 1098961
+      },
+      "kind": "native-input",
+      "object": "objects/f7702b8d9ec709144fc8f2df6b7118bbfe557866bc700ced6b85178cace924ca",
+      "original_name": "in.native",
+      "sha256": "f7702b8d9ec709144fc8f2df6b7118bbfe557866bc700ced6b85178cace924ca",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 36864
+      },
+      "kind": "actual-isotope",
+      "object": "objects/1ce47626d30712123a1511328e52bc371bbbcf89aa0eca7240301aa0a873b545",
+      "original_name": "masses.bin",
+      "sha256": "1ce47626d30712123a1511328e52bc371bbbcf89aa0eca7240301aa0a873b545",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 37000,
+        "last": 40000,
+        "steps": [
+          37000,
+          38000,
+          39000,
+          40000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/feabe836664a367f39601908800a01791798ec081df844db653eb608bd6fedcc",
+      "original_name": "D.bin",
+      "sha256": "feabe836664a367f39601908800a01791798ec081df844db653eb608bd6fedcc",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 40000,
+        "last": 40000,
+        "steps": [
+          40000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/6a0b28fb6e1da68d5cc5415265ca39f7d03cc81930fe0f2169c0bcac0d6d9535",
+      "original_name": "force.bin",
+      "sha256": "6a0b28fb6e1da68d5cc5415265ca39f7d03cc81930fe0f2169c0bcac0d6d9535",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          36864
+        ],
+        "first": 36872,
+        "last": 40960
+      },
+      "kind": "kinetic",
+      "object": "objects/7c40051aca3c3a0e7a36c41385b55440cba0338c8a27a9e228ffdd05699de7bb",
+      "original_name": "kinetic.dat",
+      "sha256": "7c40051aca3c3a0e7a36c41385b55440cba0338c8a27a9e228ffdd05699de7bb",
+      "size": 24610
+    },
+    {
+      "cursor": {
+        "first": 36864,
+        "last": 40960
+      },
+      "kind": "native-log",
+      "object": "objects/1deddc68ab8636b00706238984639649126687c4f87fb260eba15995d05ba684",
+      "original_name": "lammps.log",
+      "sha256": "1deddc68ab8636b00706238984639649126687c4f87fb260eba15995d05ba684",
+      "size": 12140
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 1203690
+      },
+      "kind": "native-input",
+      "object": "objects/465898ed8ac4e51f4164c9037e2466dc951eaef0c7c5320cd1ad8fce34316425",
+      "original_name": "in.native",
+      "sha256": "465898ed8ac4e51f4164c9037e2466dc951eaef0c7c5320cd1ad8fce34316425",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 40960
+      },
+      "kind": "actual-isotope",
+      "object": "objects/a61266b6c3fbeec7a5b3350b854278e46df0802fd814e5129401490c8341d9e1",
+      "original_name": "masses.bin",
+      "sha256": "a61266b6c3fbeec7a5b3350b854278e46df0802fd814e5129401490c8341d9e1",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 5,
+        "first": 41000,
+        "last": 45000,
+        "steps": [
+          41000,
+          42000,
+          43000,
+          44000,
+          45000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/ec57852f617fa455963b93aea2310ea93a503d81c8e73bc3d6223e64b6874224",
+      "original_name": "D.bin",
+      "sha256": "ec57852f617fa455963b93aea2310ea93a503d81c8e73bc3d6223e64b6874224",
+      "size": 6481695
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          40960
+        ],
+        "first": 40968,
+        "last": 45056
+      },
+      "kind": "kinetic",
+      "object": "objects/a6952bacc6b69ee65de37272035acc2b281c89c34657f463f7fc9ab11b527777",
+      "original_name": "kinetic.dat",
+      "sha256": "a6952bacc6b69ee65de37272035acc2b281c89c34657f463f7fc9ab11b527777",
+      "size": 24573
+    },
+    {
+      "cursor": {
+        "first": 40960,
+        "last": 45056
+      },
+      "kind": "native-log",
+      "object": "objects/fcd96d6029632907ad5b79e4acf16ab3a3bd8a378387ea7c66190dec329840bd",
+      "original_name": "lammps.log",
+      "sha256": "fcd96d6029632907ad5b79e4acf16ab3a3bd8a378387ea7c66190dec329840bd",
+      "size": 12138
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 1308419
+      },
+      "kind": "native-input",
+      "object": "objects/84aaf398c23e27ea14fb98030d7e029fc6ee8b3c1560f50a6a84989bfbe4182c",
+      "original_name": "in.native",
+      "sha256": "84aaf398c23e27ea14fb98030d7e029fc6ee8b3c1560f50a6a84989bfbe4182c",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 45056
+      },
+      "kind": "actual-isotope",
+      "object": "objects/e18d075359425bf32f5c4dd2b0a7b56bbb9003c40a7cf3830553e1a51af93ed1",
+      "original_name": "masses.bin",
+      "sha256": "e18d075359425bf32f5c4dd2b0a7b56bbb9003c40a7cf3830553e1a51af93ed1",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 46000,
+        "last": 49000,
+        "steps": [
+          46000,
+          47000,
+          48000,
+          49000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/d2c73c3dfe51683612b1eaa408a0ee50bc12d204f4f39624f04cb1e8f7f22be4",
+      "original_name": "D.bin",
+      "sha256": "d2c73c3dfe51683612b1eaa408a0ee50bc12d204f4f39624f04cb1e8f7f22be4",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          45056
+        ],
+        "first": 45064,
+        "last": 49152
+      },
+      "kind": "kinetic",
+      "object": "objects/2c5b44ad5730895e030e9083893147bded546de55d68bd60a2306048b1842634",
+      "original_name": "kinetic.dat",
+      "sha256": "2c5b44ad5730895e030e9083893147bded546de55d68bd60a2306048b1842634",
+      "size": 24590
+    },
+    {
+      "cursor": {
+        "first": 45056,
+        "last": 49152
+      },
+      "kind": "native-log",
+      "object": "objects/2cabd64a75b8fef7fbe10ef0ac86071c0d31f39b2b8d3422869701a165dd3cb6",
+      "original_name": "lammps.log",
+      "sha256": "2cabd64a75b8fef7fbe10ef0ac86071c0d31f39b2b8d3422869701a165dd3cb6",
+      "size": 12140
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 1413148
+      },
+      "kind": "native-input",
+      "object": "objects/b33a89a4f77d43e75381431e5fce085c6748e279ca7ef5aa8d883f1bb941c159",
+      "original_name": "in.native",
+      "sha256": "b33a89a4f77d43e75381431e5fce085c6748e279ca7ef5aa8d883f1bb941c159",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 49152
+      },
+      "kind": "actual-isotope",
+      "object": "objects/33ca6870aeb58007496fa59735cfba13101cdafc9b5fb343389baa87496e03e1",
+      "original_name": "masses.bin",
+      "sha256": "33ca6870aeb58007496fa59735cfba13101cdafc9b5fb343389baa87496e03e1",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 50000,
+        "last": 53000,
+        "steps": [
+          50000,
+          51000,
+          52000,
+          53000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/07badbd15977de5d98935bec409e138a440ac0bcdecfd6678f60b588c9c65f9b",
+      "original_name": "D.bin",
+      "sha256": "07badbd15977de5d98935bec409e138a440ac0bcdecfd6678f60b588c9c65f9b",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 50000,
+        "last": 50000,
+        "steps": [
+          50000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/2b1770893611cd3dbf4a171a57a9f001ab02faadd5e16c517e09e7c40a5acf60",
+      "original_name": "force.bin",
+      "sha256": "2b1770893611cd3dbf4a171a57a9f001ab02faadd5e16c517e09e7c40a5acf60",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          49152
+        ],
+        "first": 49160,
+        "last": 53248
+      },
+      "kind": "kinetic",
+      "object": "objects/be10d2e89afa28249ac04a7805435ad14d335f9bbb6307185625478c656c7dbb",
+      "original_name": "kinetic.dat",
+      "sha256": "be10d2e89afa28249ac04a7805435ad14d335f9bbb6307185625478c656c7dbb",
+      "size": 24609
+    },
+    {
+      "cursor": {
+        "first": 49152,
+        "last": 53248
+      },
+      "kind": "native-log",
+      "object": "objects/2d08e68b14cd208c0352332a706914501356af1399f0bffaab80c8baa698099f",
+      "original_name": "lammps.log",
+      "sha256": "2d08e68b14cd208c0352332a706914501356af1399f0bffaab80c8baa698099f",
+      "size": 12139
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 1517877
+      },
+      "kind": "native-input",
+      "object": "objects/4ba9959214ad7f7618721539fb47f6fdb1fcf0a4db654572bf79f9dab798ed01",
+      "original_name": "in.native",
+      "sha256": "4ba9959214ad7f7618721539fb47f6fdb1fcf0a4db654572bf79f9dab798ed01",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 53248
+      },
+      "kind": "actual-isotope",
+      "object": "objects/fc79fb09b488681fc3c8992425a52869381021c7519beb6fcb0f90bc5313002f",
+      "original_name": "masses.bin",
+      "sha256": "fc79fb09b488681fc3c8992425a52869381021c7519beb6fcb0f90bc5313002f",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 54000,
+        "last": 57000,
+        "steps": [
+          54000,
+          55000,
+          56000,
+          57000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/c0f55f7a14a2767860fc334eb58f8eeb8d610c3547290821b30caea86cc5c559",
+      "original_name": "D.bin",
+      "sha256": "c0f55f7a14a2767860fc334eb58f8eeb8d610c3547290821b30caea86cc5c559",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          53248
+        ],
+        "first": 53256,
+        "last": 57344
+      },
+      "kind": "kinetic",
+      "object": "objects/750a272757874e85fcbc68bf00ddece4c53dd3b061ab266a06f204631ff9a039",
+      "original_name": "kinetic.dat",
+      "sha256": "750a272757874e85fcbc68bf00ddece4c53dd3b061ab266a06f204631ff9a039",
+      "size": 24583
+    },
+    {
+      "cursor": {
+        "first": 53248,
+        "last": 57344
+      },
+      "kind": "native-log",
+      "object": "objects/1cc2ad902fe3ff50402611edf258c3613e021536774d2ceb54885376ec7e000b",
+      "original_name": "lammps.log",
+      "sha256": "1cc2ad902fe3ff50402611edf258c3613e021536774d2ceb54885376ec7e000b",
+      "size": 12140
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 1622606
+      },
+      "kind": "native-input",
+      "object": "objects/c3122a89df1cdabf08743edfd2cb28f485784fc5d091a6335814d013bff8a828",
+      "original_name": "in.native",
+      "sha256": "c3122a89df1cdabf08743edfd2cb28f485784fc5d091a6335814d013bff8a828",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 57344
+      },
+      "kind": "actual-isotope",
+      "object": "objects/fb4d4ef1baa627516d676e6f5905e0c0c3ee2803ce087fb5cda71cef93e8d180",
+      "original_name": "masses.bin",
+      "sha256": "fb4d4ef1baa627516d676e6f5905e0c0c3ee2803ce087fb5cda71cef93e8d180",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 58000,
+        "last": 61000,
+        "steps": [
+          58000,
+          59000,
+          60000,
+          61000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/b44e5175ca9006cdda7d0292b52d7ed7767275772f4604de1ca2ab4eaed3809a",
+      "original_name": "D.bin",
+      "sha256": "b44e5175ca9006cdda7d0292b52d7ed7767275772f4604de1ca2ab4eaed3809a",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 60000,
+        "last": 60000,
+        "steps": [
+          60000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/cc24e0197ab576c674f99c67f7ae61b3e659d917f78ad6e02f2ac487026e4108",
+      "original_name": "force.bin",
+      "sha256": "cc24e0197ab576c674f99c67f7ae61b3e659d917f78ad6e02f2ac487026e4108",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          57344
+        ],
+        "first": 57352,
+        "last": 61440
+      },
+      "kind": "kinetic",
+      "object": "objects/62981cd334fbb3c9152f6cb29ffccac049c725918abb9424517b56fc372b28e3",
+      "original_name": "kinetic.dat",
+      "sha256": "62981cd334fbb3c9152f6cb29ffccac049c725918abb9424517b56fc372b28e3",
+      "size": 24591
+    },
+    {
+      "cursor": {
+        "first": 57344,
+        "last": 61440
+      },
+      "kind": "native-log",
+      "object": "objects/6a285e64008f4f7816afc9a4d6a8eae0d2d542e0bf70ce3a29b3f1a83b0e61ae",
+      "original_name": "lammps.log",
+      "sha256": "6a285e64008f4f7816afc9a4d6a8eae0d2d542e0bf70ce3a29b3f1a83b0e61ae",
+      "size": 12140
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 1727335
+      },
+      "kind": "native-input",
+      "object": "objects/91b3617aaf54ee524fa601ef5a3f283c77101e9865bdf55a660c3bb0c371c183",
+      "original_name": "in.native",
+      "sha256": "91b3617aaf54ee524fa601ef5a3f283c77101e9865bdf55a660c3bb0c371c183",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 61440
+      },
+      "kind": "actual-isotope",
+      "object": "objects/d7ae68baeaa470112387ea54311292041d5c2db954ee90658366bac2d8203785",
+      "original_name": "masses.bin",
+      "sha256": "d7ae68baeaa470112387ea54311292041d5c2db954ee90658366bac2d8203785",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 62000,
+        "last": 65000,
+        "steps": [
+          62000,
+          63000,
+          64000,
+          65000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/3a853f4a55fd6de624c72585cf36011de41f34793b8b83fe858e1f52142233c4",
+      "original_name": "D.bin",
+      "sha256": "3a853f4a55fd6de624c72585cf36011de41f34793b8b83fe858e1f52142233c4",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          61440
+        ],
+        "first": 61448,
+        "last": 65536
+      },
+      "kind": "kinetic",
+      "object": "objects/1c0e096df0f20e6631a7cdbaa1097a160f92915e406161922f0ec6509910423d",
+      "original_name": "kinetic.dat",
+      "sha256": "1c0e096df0f20e6631a7cdbaa1097a160f92915e406161922f0ec6509910423d",
+      "size": 24580
+    },
+    {
+      "cursor": {
+        "first": 61440,
+        "last": 65536
+      },
+      "kind": "native-log",
+      "object": "objects/66dee04c94cc20465fb7e1e0591abe7d571bf8f4d5ce71ec9375e09f84467380",
+      "original_name": "lammps.log",
+      "sha256": "66dee04c94cc20465fb7e1e0591abe7d571bf8f4d5ce71ec9375e09f84467380",
+      "size": 12139
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 1832064
+      },
+      "kind": "native-input",
+      "object": "objects/fd88386538a9f1d850129b29a52a0b4af365b0c968562f62e1ec8702bdb2483d",
+      "original_name": "in.native",
+      "sha256": "fd88386538a9f1d850129b29a52a0b4af365b0c968562f62e1ec8702bdb2483d",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 65536
+      },
+      "kind": "actual-isotope",
+      "object": "objects/ee7e79c09bc682044d0240f764c8044bee8d2a63bf8cb05afb80d4f4def690e6",
+      "original_name": "masses.bin",
+      "sha256": "ee7e79c09bc682044d0240f764c8044bee8d2a63bf8cb05afb80d4f4def690e6",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 66000,
+        "last": 69000,
+        "steps": [
+          66000,
+          67000,
+          68000,
+          69000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/0bbf2defc5ab1ea3d7139446f3227e06e28a323c3e4bd58b937b40854e757e3d",
+      "original_name": "D.bin",
+      "sha256": "0bbf2defc5ab1ea3d7139446f3227e06e28a323c3e4bd58b937b40854e757e3d",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          65536
+        ],
+        "first": 65544,
+        "last": 69632
+      },
+      "kind": "kinetic",
+      "object": "objects/9a44a8e8f2a80bcc16364979e155b0cce840775e9a4acd139ee3f0a088b3ac62",
+      "original_name": "kinetic.dat",
+      "sha256": "9a44a8e8f2a80bcc16364979e155b0cce840775e9a4acd139ee3f0a088b3ac62",
+      "size": 24600
+    },
+    {
+      "cursor": {
+        "first": 65536,
+        "last": 69632
+      },
+      "kind": "native-log",
+      "object": "objects/a7e7aa428c12a9441334bd6ec41c4ff30140dbc606d1145f47e6a81757d338bf",
+      "original_name": "lammps.log",
+      "sha256": "a7e7aa428c12a9441334bd6ec41c4ff30140dbc606d1145f47e6a81757d338bf",
+      "size": 12140
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 1936793
+      },
+      "kind": "native-input",
+      "object": "objects/bcadfc90b28f870d9084e3c5ce9281cf6a11a04616d7725469630a104fb0efcb",
+      "original_name": "in.native",
+      "sha256": "bcadfc90b28f870d9084e3c5ce9281cf6a11a04616d7725469630a104fb0efcb",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 69632
+      },
+      "kind": "actual-isotope",
+      "object": "objects/5b58c0c560428ee110738abbd9d6a1665e58297aa84822c2cd0e6f79021cc5a5",
+      "original_name": "masses.bin",
+      "sha256": "5b58c0c560428ee110738abbd9d6a1665e58297aa84822c2cd0e6f79021cc5a5",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 70000,
+        "last": 73000,
+        "steps": [
+          70000,
+          71000,
+          72000,
+          73000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/a071ee8182f4b86af589fb2fd2d315b60c1aafd5e124ca4a59ad10e9712653af",
+      "original_name": "D.bin",
+      "sha256": "a071ee8182f4b86af589fb2fd2d315b60c1aafd5e124ca4a59ad10e9712653af",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 70000,
+        "last": 70000,
+        "steps": [
+          70000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/52e8e0ebb765b9b5a928997d3a54ca131f98e7d4c8dc09cd73ab10b66d52fa81",
+      "original_name": "force.bin",
+      "sha256": "52e8e0ebb765b9b5a928997d3a54ca131f98e7d4c8dc09cd73ab10b66d52fa81",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          69632
+        ],
+        "first": 69640,
+        "last": 73728
+      },
+      "kind": "kinetic",
+      "object": "objects/af785f1a5065d45d9ec4726acdba8bc3baa1fc6f7c541cc37a52818dcefddddd",
+      "original_name": "kinetic.dat",
+      "sha256": "af785f1a5065d45d9ec4726acdba8bc3baa1fc6f7c541cc37a52818dcefddddd",
+      "size": 24601
+    },
+    {
+      "cursor": {
+        "first": 69632,
+        "last": 73728
+      },
+      "kind": "native-log",
+      "object": "objects/91ce745b5c08b6352585744e97aa1cbe3acac88a4136b26b57e41acd0f4e8f5c",
+      "original_name": "lammps.log",
+      "sha256": "91ce745b5c08b6352585744e97aa1cbe3acac88a4136b26b57e41acd0f4e8f5c",
+      "size": 12140
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 2041522
+      },
+      "kind": "native-input",
+      "object": "objects/d0fb6766d9884f9978c1979164f6a5b3c84b1297ded24f2a7c8d10d85c12c34b",
+      "original_name": "in.native",
+      "sha256": "d0fb6766d9884f9978c1979164f6a5b3c84b1297ded24f2a7c8d10d85c12c34b",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 73728
+      },
+      "kind": "actual-isotope",
+      "object": "objects/b28ae9898d8451dde07c0afaee83000290e9f0fef6a1cc69c2a5d043a16b1c61",
+      "original_name": "masses.bin",
+      "sha256": "b28ae9898d8451dde07c0afaee83000290e9f0fef6a1cc69c2a5d043a16b1c61",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 74000,
+        "last": 77000,
+        "steps": [
+          74000,
+          75000,
+          76000,
+          77000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/e3fa9bfb0e9aedef5948c04d3da9afe29848cd20936de5a93603be0d64c8eba1",
+      "original_name": "D.bin",
+      "sha256": "e3fa9bfb0e9aedef5948c04d3da9afe29848cd20936de5a93603be0d64c8eba1",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          73728
+        ],
+        "first": 73736,
+        "last": 77824
+      },
+      "kind": "kinetic",
+      "object": "objects/fc5df143176dfe0b6654a3ea09a3cf73d09cafdc245b830c4ea15f9d27b74188",
+      "original_name": "kinetic.dat",
+      "sha256": "fc5df143176dfe0b6654a3ea09a3cf73d09cafdc245b830c4ea15f9d27b74188",
+      "size": 24591
+    },
+    {
+      "cursor": {
+        "first": 73728,
+        "last": 77824
+      },
+      "kind": "native-log",
+      "object": "objects/fa28fe95377b1c4d74fce4c77dc3592b3a58144e18a0b083cbeceafbed2d8546",
+      "original_name": "lammps.log",
+      "sha256": "fa28fe95377b1c4d74fce4c77dc3592b3a58144e18a0b083cbeceafbed2d8546",
+      "size": 12140
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 2146251
+      },
+      "kind": "native-input",
+      "object": "objects/39001752e609776e79f8ba932c53d1beb7d2e4c9fcd93eec5841920aaff4a822",
+      "original_name": "in.native",
+      "sha256": "39001752e609776e79f8ba932c53d1beb7d2e4c9fcd93eec5841920aaff4a822",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 77824
+      },
+      "kind": "actual-isotope",
+      "object": "objects/fd25c62612e35e0f9b79a2e3df026bc3ede8895db5322071ef10eba7db708eb6",
+      "original_name": "masses.bin",
+      "sha256": "fd25c62612e35e0f9b79a2e3df026bc3ede8895db5322071ef10eba7db708eb6",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 78000,
+        "last": 81000,
+        "steps": [
+          78000,
+          79000,
+          80000,
+          81000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/65b5a1db223d7d559393a35c143c0f7c9247e83b0c9ec3c9c99e3fa144e8644a",
+      "original_name": "D.bin",
+      "sha256": "65b5a1db223d7d559393a35c143c0f7c9247e83b0c9ec3c9c99e3fa144e8644a",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 80000,
+        "last": 80000,
+        "steps": [
+          80000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/e4a15c67e71601aba8f9edb5dc4034fac20309c4e60dec5e022ff69d81282838",
+      "original_name": "force.bin",
+      "sha256": "e4a15c67e71601aba8f9edb5dc4034fac20309c4e60dec5e022ff69d81282838",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          77824
+        ],
+        "first": 77832,
+        "last": 81920
+      },
+      "kind": "kinetic",
+      "object": "objects/29608fc55a371a789c2050e3a5437b1afd9a180d7f786b139d2a52370f114327",
+      "original_name": "kinetic.dat",
+      "sha256": "29608fc55a371a789c2050e3a5437b1afd9a180d7f786b139d2a52370f114327",
+      "size": 24603
+    },
+    {
+      "cursor": {
+        "first": 77824,
+        "last": 81920
+      },
+      "kind": "native-log",
+      "object": "objects/4782d207c55a38949c55fcccaad232bd407c704684f2b065bc7a6d44307e970e",
+      "original_name": "lammps.log",
+      "sha256": "4782d207c55a38949c55fcccaad232bd407c704684f2b065bc7a6d44307e970e",
+      "size": 12139
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 2250980
+      },
+      "kind": "native-input",
+      "object": "objects/a837780e82a4b7d3f93cec01ab2095428102cf3580b15718770dfdc7cdde1aa9",
+      "original_name": "in.native",
+      "sha256": "a837780e82a4b7d3f93cec01ab2095428102cf3580b15718770dfdc7cdde1aa9",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 81920
+      },
+      "kind": "actual-isotope",
+      "object": "objects/7d74214481a3d0bd9c0e0e89c83f2f4acc3fa000677d0dab67ca0717419b33d6",
+      "original_name": "masses.bin",
+      "sha256": "7d74214481a3d0bd9c0e0e89c83f2f4acc3fa000677d0dab67ca0717419b33d6",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 5,
+        "first": 82000,
+        "last": 86000,
+        "steps": [
+          82000,
+          83000,
+          84000,
+          85000,
+          86000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/40f225d68dfe9168037dfa04f4c23451e31dd9ac616c32592562696937a377a9",
+      "original_name": "D.bin",
+      "sha256": "40f225d68dfe9168037dfa04f4c23451e31dd9ac616c32592562696937a377a9",
+      "size": 6481695
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          81920
+        ],
+        "first": 81928,
+        "last": 86016
+      },
+      "kind": "kinetic",
+      "object": "objects/0801e45e52e382b5159150c35d5b6645368724aa13d125834c0edadbb484f93a",
+      "original_name": "kinetic.dat",
+      "sha256": "0801e45e52e382b5159150c35d5b6645368724aa13d125834c0edadbb484f93a",
+      "size": 24589
+    },
+    {
+      "cursor": {
+        "first": 81920,
+        "last": 86016
+      },
+      "kind": "native-log",
+      "object": "objects/6ea1b5d42bc1a19252b1dc050bc8858edcd899950c5436726794baf1ea79dacd",
+      "original_name": "lammps.log",
+      "sha256": "6ea1b5d42bc1a19252b1dc050bc8858edcd899950c5436726794baf1ea79dacd",
+      "size": 12140
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 2355709
+      },
+      "kind": "native-input",
+      "object": "objects/a2e8f2adb09d4dd6bc598ea79e45b1218e4aaf987ee3ffae40120e5503fa3424",
+      "original_name": "in.native",
+      "sha256": "a2e8f2adb09d4dd6bc598ea79e45b1218e4aaf987ee3ffae40120e5503fa3424",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 86016
+      },
+      "kind": "actual-isotope",
+      "object": "objects/08245ff1d83ca64477ecc646e4d7a7bd7a6a3a901dfaa4e5a5fb7631c10896ea",
+      "original_name": "masses.bin",
+      "sha256": "08245ff1d83ca64477ecc646e4d7a7bd7a6a3a901dfaa4e5a5fb7631c10896ea",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 87000,
+        "last": 90000,
+        "steps": [
+          87000,
+          88000,
+          89000,
+          90000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/72400f28c584bed821fb5636d2be6fbdb87b7a46c756e5104efae8902ef01b2f",
+      "original_name": "D.bin",
+      "sha256": "72400f28c584bed821fb5636d2be6fbdb87b7a46c756e5104efae8902ef01b2f",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 90000,
+        "last": 90000,
+        "steps": [
+          90000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/d0a70e281682a02db0e81c177c6e8bee4619c18db0196d3f52daec9ba3243407",
+      "original_name": "force.bin",
+      "sha256": "d0a70e281682a02db0e81c177c6e8bee4619c18db0196d3f52daec9ba3243407",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          86016
+        ],
+        "first": 86024,
+        "last": 90112
+      },
+      "kind": "kinetic",
+      "object": "objects/0365350fc9dd85531eca22aaebe28369e446f80dc16cdf70a53f50fbddc6535f",
+      "original_name": "kinetic.dat",
+      "sha256": "0365350fc9dd85531eca22aaebe28369e446f80dc16cdf70a53f50fbddc6535f",
+      "size": 24596
+    },
+    {
+      "cursor": {
+        "first": 86016,
+        "last": 90112
+      },
+      "kind": "native-log",
+      "object": "objects/ad414a8438ef828c757f1d4cbb19b589808c7820b801198b581a818b83855bd2",
+      "original_name": "lammps.log",
+      "sha256": "ad414a8438ef828c757f1d4cbb19b589808c7820b801198b581a818b83855bd2",
+      "size": 12140
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 2460438
+      },
+      "kind": "native-input",
+      "object": "objects/b295f307e22739b1e4a9e90be5f04471be2ab56d40de30b07b82663c41a39d0e",
+      "original_name": "in.native",
+      "sha256": "b295f307e22739b1e4a9e90be5f04471be2ab56d40de30b07b82663c41a39d0e",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 90112
+      },
+      "kind": "actual-isotope",
+      "object": "objects/0b2678d68b2777e250f920cff5ec04c13108ef9a89e23e86fd08d34ed5da6e54",
+      "original_name": "masses.bin",
+      "sha256": "0b2678d68b2777e250f920cff5ec04c13108ef9a89e23e86fd08d34ed5da6e54",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 91000,
+        "last": 94000,
+        "steps": [
+          91000,
+          92000,
+          93000,
+          94000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/471b3f284a61a3d9001078e9ecb165af5f665230b2bb24135ffbab878f0e0fd2",
+      "original_name": "D.bin",
+      "sha256": "471b3f284a61a3d9001078e9ecb165af5f665230b2bb24135ffbab878f0e0fd2",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          90112
+        ],
+        "first": 90120,
+        "last": 94208
+      },
+      "kind": "kinetic",
+      "object": "objects/840a54dee02ba7f7a9fb26c7457aa2fca4323bce1948b6e26bb4b6d8879cedae",
+      "original_name": "kinetic.dat",
+      "sha256": "840a54dee02ba7f7a9fb26c7457aa2fca4323bce1948b6e26bb4b6d8879cedae",
+      "size": 24598
+    },
+    {
+      "cursor": {
+        "first": 90112,
+        "last": 94208
+      },
+      "kind": "native-log",
+      "object": "objects/96131263acd9d5d7383e4fe1630a4d49f6e9cc045a8747b4bac7fcfd347fe538",
+      "original_name": "lammps.log",
+      "sha256": "96131263acd9d5d7383e4fe1630a4d49f6e9cc045a8747b4bac7fcfd347fe538",
+      "size": 12140
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 2565167
+      },
+      "kind": "native-input",
+      "object": "objects/1128924a71fa4d004b174df87e7ef2654415fcb93b58e419ed0523410a24c308",
+      "original_name": "in.native",
+      "sha256": "1128924a71fa4d004b174df87e7ef2654415fcb93b58e419ed0523410a24c308",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 94208
+      },
+      "kind": "actual-isotope",
+      "object": "objects/6cad5f929a29ab82331fd585c7b18bd938e33a5e1665a8992b9d2c4c7b55da20",
+      "original_name": "masses.bin",
+      "sha256": "6cad5f929a29ab82331fd585c7b18bd938e33a5e1665a8992b9d2c4c7b55da20",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 95000,
+        "last": 98000,
+        "steps": [
+          95000,
+          96000,
+          97000,
+          98000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/dbf02fd4e67d9e699c0a14bd89fb970dc70b5a472067ae5dd0f7f4da05d5321d",
+      "original_name": "D.bin",
+      "sha256": "dbf02fd4e67d9e699c0a14bd89fb970dc70b5a472067ae5dd0f7f4da05d5321d",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          94208
+        ],
+        "first": 94216,
+        "last": 98304
+      },
+      "kind": "kinetic",
+      "object": "objects/2b3609f68c88dd8b15cf0542d44789bf6bcbc16f26a7a063961caeae3ace1827",
+      "original_name": "kinetic.dat",
+      "sha256": "2b3609f68c88dd8b15cf0542d44789bf6bcbc16f26a7a063961caeae3ace1827",
+      "size": 24603
+    },
+    {
+      "cursor": {
+        "first": 94208,
+        "last": 98304
+      },
+      "kind": "native-log",
+      "object": "objects/1df04b5983a189daa3b3b14ff5d8cd0f175b2413bb9eef214817a0e923f6c6e0",
+      "original_name": "lammps.log",
+      "sha256": "1df04b5983a189daa3b3b14ff5d8cd0f175b2413bb9eef214817a0e923f6c6e0",
+      "size": 12139
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 2669896
+      },
+      "kind": "native-input",
+      "object": "objects/07a4f27862782c3966296d9bd5ed70a93a202465496f647afed35956b35d7474",
+      "original_name": "in.native",
+      "sha256": "07a4f27862782c3966296d9bd5ed70a93a202465496f647afed35956b35d7474",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 98304
+      },
+      "kind": "actual-isotope",
+      "object": "objects/a890a60337e4cbc4c6338379c9e982163a6ba3fb1feef35217ba839f23f15b15",
+      "original_name": "masses.bin",
+      "sha256": "a890a60337e4cbc4c6338379c9e982163a6ba3fb1feef35217ba839f23f15b15",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 99000,
+        "last": 102000,
+        "steps": [
+          99000,
+          100000,
+          101000,
+          102000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/cff388b9c401160b1769ba6e18146ec95cb698531e7751bed9fedf7c18980173",
+      "original_name": "D.bin",
+      "sha256": "cff388b9c401160b1769ba6e18146ec95cb698531e7751bed9fedf7c18980173",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 100000,
+        "last": 100000,
+        "steps": [
+          100000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/8ecd755f4e23ddab81cffffa9d7d6a9d6b5c7f6208a20a268a2408c48ce10422",
+      "original_name": "force.bin",
+      "sha256": "8ecd755f4e23ddab81cffffa9d7d6a9d6b5c7f6208a20a268a2408c48ce10422",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          98304
+        ],
+        "first": 98312,
+        "last": 102400
+      },
+      "kind": "kinetic",
+      "object": "objects/32edb1407053d4ef0489f0cc7157e1b88f836af8dab49403cad6d18aac33efdf",
+      "original_name": "kinetic.dat",
+      "sha256": "32edb1407053d4ef0489f0cc7157e1b88f836af8dab49403cad6d18aac33efdf",
+      "size": 24898
+    },
+    {
+      "cursor": {
+        "first": 98304,
+        "last": 102400
+      },
+      "kind": "native-log",
+      "object": "objects/696a7766c0ba036ebf5257b5eaef9c91745715df1f57942e544ba207374d0d2c",
+      "original_name": "lammps.log",
+      "sha256": "696a7766c0ba036ebf5257b5eaef9c91745715df1f57942e544ba207374d0d2c",
+      "size": 11965
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 2774625
+      },
+      "kind": "native-input",
+      "object": "objects/db2b38b3112acbb659cff23cb8b08d60aa547b5e30279e0b53046bbfc5a1d5cd",
+      "original_name": "in.native",
+      "sha256": "db2b38b3112acbb659cff23cb8b08d60aa547b5e30279e0b53046bbfc5a1d5cd",
+      "size": 2156
+    },
+    {
+      "cursor": {
+        "step": 102400
+      },
+      "kind": "actual-isotope",
+      "object": "objects/cc61319c145dbb0e63bc6a7387053721ebf8bde72312f1316157abac6bb58a80",
+      "original_name": "masses.bin",
+      "sha256": "cc61319c145dbb0e63bc6a7387053721ebf8bde72312f1316157abac6bb58a80",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 103000,
+        "last": 106000,
+        "steps": [
+          103000,
+          104000,
+          105000,
+          106000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/4ea974fa418aff90b8f55a814504397cecb9d27d324e31be71d7b14bdb13b04b",
+      "original_name": "D.bin",
+      "sha256": "4ea974fa418aff90b8f55a814504397cecb9d27d324e31be71d7b14bdb13b04b",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          102400
+        ],
+        "first": 102408,
+        "last": 106496
+      },
+      "kind": "kinetic",
+      "object": "objects/ac4d4d074d6869fba59f58b3f0243978631698e4dee9f1fe075d6ddf82e299f3",
+      "original_name": "kinetic.dat",
+      "sha256": "ac4d4d074d6869fba59f58b3f0243978631698e4dee9f1fe075d6ddf82e299f3",
+      "size": 25104
+    },
+    {
+      "cursor": {
+        "first": 102400,
+        "last": 106496
+      },
+      "kind": "native-log",
+      "object": "objects/39371f75bce00948b543aa1fa40c36675db8577dcbdd103fc5d4282a8dcb407f",
+      "original_name": "lammps.log",
+      "sha256": "39371f75bce00948b543aa1fa40c36675db8577dcbdd103fc5d4282a8dcb407f",
+      "size": 11969
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 2879354
+      },
+      "kind": "native-input",
+      "object": "objects/5e5a3d041938289b30528e8e35ce750a72f9e60e229aaab410b82c3da49c02c6",
+      "original_name": "in.native",
+      "sha256": "5e5a3d041938289b30528e8e35ce750a72f9e60e229aaab410b82c3da49c02c6",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 106496
+      },
+      "kind": "actual-isotope",
+      "object": "objects/93a4af477bf6a2488f43d21cb6299280ee7e00174ca6c346f33398fd4ba1bfda",
+      "original_name": "masses.bin",
+      "sha256": "93a4af477bf6a2488f43d21cb6299280ee7e00174ca6c346f33398fd4ba1bfda",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 107000,
+        "last": 110000,
+        "steps": [
+          107000,
+          108000,
+          109000,
+          110000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/39fa2aecf29a201e20782001a66923db51d462f16cf66bf9490480e7dadea90f",
+      "original_name": "D.bin",
+      "sha256": "39fa2aecf29a201e20782001a66923db51d462f16cf66bf9490480e7dadea90f",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 110000,
+        "last": 110000,
+        "steps": [
+          110000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/7ebfc8140d9bb348ffb4aa313d41e14e405d9c81208c953a6aadc595b479cd6b",
+      "original_name": "force.bin",
+      "sha256": "7ebfc8140d9bb348ffb4aa313d41e14e405d9c81208c953a6aadc595b479cd6b",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          106496
+        ],
+        "first": 106504,
+        "last": 110592
+      },
+      "kind": "kinetic",
+      "object": "objects/29fa932eabdbefaa0ccb1730706be3e3a9e489832b29f0ba2d90c9fd6ab27c66",
+      "original_name": "kinetic.dat",
+      "sha256": "29fa932eabdbefaa0ccb1730706be3e3a9e489832b29f0ba2d90c9fd6ab27c66",
+      "size": 25101
+    },
+    {
+      "cursor": {
+        "first": 106496,
+        "last": 110592
+      },
+      "kind": "native-log",
+      "object": "objects/6eb97afc0f24b7783f90bf845a62e6a1d7d97208535797efe610d205cd570718",
+      "original_name": "lammps.log",
+      "sha256": "6eb97afc0f24b7783f90bf845a62e6a1d7d97208535797efe610d205cd570718",
+      "size": 12143
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 2984083
+      },
+      "kind": "native-input",
+      "object": "objects/4c6f627ad7c4605eedaa88af7d1b0a3ac9cc8405f6d7350f79d76e824c5eb5d6",
+      "original_name": "in.native",
+      "sha256": "4c6f627ad7c4605eedaa88af7d1b0a3ac9cc8405f6d7350f79d76e824c5eb5d6",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 110592
+      },
+      "kind": "actual-isotope",
+      "object": "objects/3feab78064062fe745c34374b248a18d29ec9935770cd70ebd2a8d26c30c1d72",
+      "original_name": "masses.bin",
+      "sha256": "3feab78064062fe745c34374b248a18d29ec9935770cd70ebd2a8d26c30c1d72",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 111000,
+        "last": 114000,
+        "steps": [
+          111000,
+          112000,
+          113000,
+          114000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/a97374e140444f53eabf3a234e5cf1a6d3914811542df3dc43c490dab29599db",
+      "original_name": "D.bin",
+      "sha256": "a97374e140444f53eabf3a234e5cf1a6d3914811542df3dc43c490dab29599db",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          110592
+        ],
+        "first": 110600,
+        "last": 114688
+      },
+      "kind": "kinetic",
+      "object": "objects/5ce2ac5c880f69d41fd6b406004a71bc08fe9771a4936e70f588658a7faa31ba",
+      "original_name": "kinetic.dat",
+      "sha256": "5ce2ac5c880f69d41fd6b406004a71bc08fe9771a4936e70f588658a7faa31ba",
+      "size": 25131
+    },
+    {
+      "cursor": {
+        "first": 110592,
+        "last": 114688
+      },
+      "kind": "native-log",
+      "object": "objects/06ce80599e01e82e30f19ce1b9735dbf27c1f9480d86bc96871cd78f59dc82c9",
+      "original_name": "lammps.log",
+      "sha256": "06ce80599e01e82e30f19ce1b9735dbf27c1f9480d86bc96871cd78f59dc82c9",
+      "size": 12143
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 3088812
+      },
+      "kind": "native-input",
+      "object": "objects/1b36c3a44837ac2da160c56ddc9bc133c46db5c43fed6e2f2f133991a8b3a737",
+      "original_name": "in.native",
+      "sha256": "1b36c3a44837ac2da160c56ddc9bc133c46db5c43fed6e2f2f133991a8b3a737",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 114688
+      },
+      "kind": "actual-isotope",
+      "object": "objects/19c5c5209ae80c9e7397155d3c031aab7fa426cae98367983b552b476c77ea85",
+      "original_name": "masses.bin",
+      "sha256": "19c5c5209ae80c9e7397155d3c031aab7fa426cae98367983b552b476c77ea85",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 115000,
+        "last": 118000,
+        "steps": [
+          115000,
+          116000,
+          117000,
+          118000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/a8df1b63fb1ae47f41696124a94b25af1b37d0539b7d41879923fb130a1067bb",
+      "original_name": "D.bin",
+      "sha256": "a8df1b63fb1ae47f41696124a94b25af1b37d0539b7d41879923fb130a1067bb",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          114688
+        ],
+        "first": 114696,
+        "last": 118784
+      },
+      "kind": "kinetic",
+      "object": "objects/31007955277111e1f1e4d1dfff42c63bb310a542a4466312c8acda97ca427845",
+      "original_name": "kinetic.dat",
+      "sha256": "31007955277111e1f1e4d1dfff42c63bb310a542a4466312c8acda97ca427845",
+      "size": 25111
+    },
+    {
+      "cursor": {
+        "first": 114688,
+        "last": 118784
+      },
+      "kind": "native-log",
+      "object": "objects/85a176b87297269c6118e2939cf10eb11bac2c800b86994a7de3c898a8ffe337",
+      "original_name": "lammps.log",
+      "sha256": "85a176b87297269c6118e2939cf10eb11bac2c800b86994a7de3c898a8ffe337",
+      "size": 12142
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 3193541
+      },
+      "kind": "native-input",
+      "object": "objects/39a63cf09b77b75ac07672aa5aa808afc8e2a769920bb4a993400be6dfe9502d",
+      "original_name": "in.native",
+      "sha256": "39a63cf09b77b75ac07672aa5aa808afc8e2a769920bb4a993400be6dfe9502d",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 118784
+      },
+      "kind": "actual-isotope",
+      "object": "objects/b1ee783efa584c046d40456e185ff446384d65a608d1c01fe9e0e4c430de33ab",
+      "original_name": "masses.bin",
+      "sha256": "b1ee783efa584c046d40456e185ff446384d65a608d1c01fe9e0e4c430de33ab",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 119000,
+        "last": 122000,
+        "steps": [
+          119000,
+          120000,
+          121000,
+          122000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/4bbb696d90de5272047628688c1464543e1102c6da3606d55f4ef5bd223556f3",
+      "original_name": "D.bin",
+      "sha256": "4bbb696d90de5272047628688c1464543e1102c6da3606d55f4ef5bd223556f3",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 120000,
+        "last": 120000,
+        "steps": [
+          120000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/d172e06896411e251a33502156d70bff60bf5b63c8afb8be974e6ef8330cdf65",
+      "original_name": "force.bin",
+      "sha256": "d172e06896411e251a33502156d70bff60bf5b63c8afb8be974e6ef8330cdf65",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          118784
+        ],
+        "first": 118792,
+        "last": 122880
+      },
+      "kind": "kinetic",
+      "object": "objects/82003e03281f9ae4a1880cc97ab163bc46f3c37c832b4b5b341b1f3a281f19ca",
+      "original_name": "kinetic.dat",
+      "sha256": "82003e03281f9ae4a1880cc97ab163bc46f3c37c832b4b5b341b1f3a281f19ca",
+      "size": 25104
+    },
+    {
+      "cursor": {
+        "first": 118784,
+        "last": 122880
+      },
+      "kind": "native-log",
+      "object": "objects/86aa29f73eeb4ac1051eef0b8e5e1c22dade8536b14f45cc05792cea9c2199dc",
+      "original_name": "lammps.log",
+      "sha256": "86aa29f73eeb4ac1051eef0b8e5e1c22dade8536b14f45cc05792cea9c2199dc",
+      "size": 12143
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 3298270
+      },
+      "kind": "native-input",
+      "object": "objects/698b1897b0975a93ca5c69f853ae339becda63a5bbbcad9c835af28699dc24d2",
+      "original_name": "in.native",
+      "sha256": "698b1897b0975a93ca5c69f853ae339becda63a5bbbcad9c835af28699dc24d2",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 122880
+      },
+      "kind": "actual-isotope",
+      "object": "objects/03a2744f36e8cab97db1c07385c12a368645ee871d28a3cde4755141cf57e3bd",
+      "original_name": "masses.bin",
+      "sha256": "03a2744f36e8cab97db1c07385c12a368645ee871d28a3cde4755141cf57e3bd",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 123000,
+        "last": 126000,
+        "steps": [
+          123000,
+          124000,
+          125000,
+          126000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/6827656a1d20456ac536b8303964db103aadfacfca8eff63d0f4119eefffb4d0",
+      "original_name": "D.bin",
+      "sha256": "6827656a1d20456ac536b8303964db103aadfacfca8eff63d0f4119eefffb4d0",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          122880
+        ],
+        "first": 122888,
+        "last": 126976
+      },
+      "kind": "kinetic",
+      "object": "objects/21a99544411304b34596fe08babebef1088f84ad54c471648ebad25fe93b0c0c",
+      "original_name": "kinetic.dat",
+      "sha256": "21a99544411304b34596fe08babebef1088f84ad54c471648ebad25fe93b0c0c",
+      "size": 25094
+    },
+    {
+      "cursor": {
+        "first": 122880,
+        "last": 126976
+      },
+      "kind": "native-log",
+      "object": "objects/2b14dad8f0a856d7af90383eecb88ac7966cd83e6125a3f0685fa48272ab0a8b",
+      "original_name": "lammps.log",
+      "sha256": "2b14dad8f0a856d7af90383eecb88ac7966cd83e6125a3f0685fa48272ab0a8b",
+      "size": 12142
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 3402999
+      },
+      "kind": "native-input",
+      "object": "objects/10f3c91268253b38c19319281a3c395d93ffc147472737b765028cf58708ca05",
+      "original_name": "in.native",
+      "sha256": "10f3c91268253b38c19319281a3c395d93ffc147472737b765028cf58708ca05",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 126976
+      },
+      "kind": "actual-isotope",
+      "object": "objects/67f55d0504b89aaf9e850b90bdf7a87762bd9187d3b59f0d676b7b083521184f",
+      "original_name": "masses.bin",
+      "sha256": "67f55d0504b89aaf9e850b90bdf7a87762bd9187d3b59f0d676b7b083521184f",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 5,
+        "first": 127000,
+        "last": 131000,
+        "steps": [
+          127000,
+          128000,
+          129000,
+          130000,
+          131000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/bf0ac1891a3f3b3b7aeb9268915a3053bd4cc92bf0a10e3ec03713a4c9533552",
+      "original_name": "D.bin",
+      "sha256": "bf0ac1891a3f3b3b7aeb9268915a3053bd4cc92bf0a10e3ec03713a4c9533552",
+      "size": 6481695
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 130000,
+        "last": 130000,
+        "steps": [
+          130000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/f745833b35067b4a22a448d0fca0117761cb0c3fe5c3c483c3cfb720b1e53fea",
+      "original_name": "force.bin",
+      "sha256": "f745833b35067b4a22a448d0fca0117761cb0c3fe5c3c483c3cfb720b1e53fea",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          126976
+        ],
+        "first": 126984,
+        "last": 131072
+      },
+      "kind": "kinetic",
+      "object": "objects/7292d646169161207fa01151478c2542d303102149fe076c0bd3d066bdcca509",
+      "original_name": "kinetic.dat",
+      "sha256": "7292d646169161207fa01151478c2542d303102149fe076c0bd3d066bdcca509",
+      "size": 25107
+    },
+    {
+      "cursor": {
+        "first": 126976,
+        "last": 131072
+      },
+      "kind": "native-log",
+      "object": "objects/f6b858cbc2ccab26afd6987498757dfc7a1a7e4da3f2a1e307daefe7ccb3cd45",
+      "original_name": "lammps.log",
+      "sha256": "f6b858cbc2ccab26afd6987498757dfc7a1a7e4da3f2a1e307daefe7ccb3cd45",
+      "size": 12142
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 3507728
+      },
+      "kind": "native-input",
+      "object": "objects/ce4ecb0b8307f08266c4a8027bd6a1f54b4ae48896d008f86675c44736a89c52",
+      "original_name": "in.native",
+      "sha256": "ce4ecb0b8307f08266c4a8027bd6a1f54b4ae48896d008f86675c44736a89c52",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 131072
+      },
+      "kind": "actual-isotope",
+      "object": "objects/f3d48a6ad09283170633285cabad9316152521855cc5ac1b877f283bdccde1d6",
+      "original_name": "masses.bin",
+      "sha256": "f3d48a6ad09283170633285cabad9316152521855cc5ac1b877f283bdccde1d6",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 132000,
+        "last": 135000,
+        "steps": [
+          132000,
+          133000,
+          134000,
+          135000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/d23d22223040c9998ae3148c6394156d39d80f24492e4349625f25fae709b957",
+      "original_name": "D.bin",
+      "sha256": "d23d22223040c9998ae3148c6394156d39d80f24492e4349625f25fae709b957",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          131072
+        ],
+        "first": 131080,
+        "last": 135168
+      },
+      "kind": "kinetic",
+      "object": "objects/d3d756774dafdec2592c5bada1fffb3b1480cfd65270cf0418f9ba71b0465af8",
+      "original_name": "kinetic.dat",
+      "sha256": "d3d756774dafdec2592c5bada1fffb3b1480cfd65270cf0418f9ba71b0465af8",
+      "size": 25103
+    },
+    {
+      "cursor": {
+        "first": 131072,
+        "last": 135168
+      },
+      "kind": "native-log",
+      "object": "objects/9a0377f0a6915e38859ae480e2eb17a4768211aded2525d0fd08cf2608122d9f",
+      "original_name": "lammps.log",
+      "sha256": "9a0377f0a6915e38859ae480e2eb17a4768211aded2525d0fd08cf2608122d9f",
+      "size": 12142
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 3612457
+      },
+      "kind": "native-input",
+      "object": "objects/72decaa5901eafb2e53992bc81d309d07abad407fae7ace79f305f0733da6d28",
+      "original_name": "in.native",
+      "sha256": "72decaa5901eafb2e53992bc81d309d07abad407fae7ace79f305f0733da6d28",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 135168
+      },
+      "kind": "actual-isotope",
+      "object": "objects/71b16c958d76b290d78fa853459318675477da0676d221ecfef0f2c32b96f1e2",
+      "original_name": "masses.bin",
+      "sha256": "71b16c958d76b290d78fa853459318675477da0676d221ecfef0f2c32b96f1e2",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 136000,
+        "last": 139000,
+        "steps": [
+          136000,
+          137000,
+          138000,
+          139000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/1c1b8edb83a47978b1cda28348a2b96fff69580be22cc27f33103bcef44dd4d3",
+      "original_name": "D.bin",
+      "sha256": "1c1b8edb83a47978b1cda28348a2b96fff69580be22cc27f33103bcef44dd4d3",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          135168
+        ],
+        "first": 135176,
+        "last": 139264
+      },
+      "kind": "kinetic",
+      "object": "objects/3b13403bc1424f6d4e8e75d661aa32e01450361f942641354842a61f5464bf42",
+      "original_name": "kinetic.dat",
+      "sha256": "3b13403bc1424f6d4e8e75d661aa32e01450361f942641354842a61f5464bf42",
+      "size": 25100
+    },
+    {
+      "cursor": {
+        "first": 135168,
+        "last": 139264
+      },
+      "kind": "native-log",
+      "object": "objects/fab7be0929ff30f4c27bd92488fa665cf380571e8e80a60e80606b13189443e1",
+      "original_name": "lammps.log",
+      "sha256": "fab7be0929ff30f4c27bd92488fa665cf380571e8e80a60e80606b13189443e1",
+      "size": 12143
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 3717186
+      },
+      "kind": "native-input",
+      "object": "objects/41ac2279606b747d1022135bb13ba763c5fea9de9e71384620d794c67c3ba410",
+      "original_name": "in.native",
+      "sha256": "41ac2279606b747d1022135bb13ba763c5fea9de9e71384620d794c67c3ba410",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 139264
+      },
+      "kind": "actual-isotope",
+      "object": "objects/132035d4697703c225e5d0e67395294c57850fc9170e797f8a875140cc803167",
+      "original_name": "masses.bin",
+      "sha256": "132035d4697703c225e5d0e67395294c57850fc9170e797f8a875140cc803167",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 140000,
+        "last": 143000,
+        "steps": [
+          140000,
+          141000,
+          142000,
+          143000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/9661204922e127e5e51d022edffecdcabc88903c3100b57a7913d3e0650565bf",
+      "original_name": "D.bin",
+      "sha256": "9661204922e127e5e51d022edffecdcabc88903c3100b57a7913d3e0650565bf",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 140000,
+        "last": 140000,
+        "steps": [
+          140000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/f432b0c38780fe34f74abd2dda231dfffede0111e3ed55bca1644fdefb206b73",
+      "original_name": "force.bin",
+      "sha256": "f432b0c38780fe34f74abd2dda231dfffede0111e3ed55bca1644fdefb206b73",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          139264
+        ],
+        "first": 139272,
+        "last": 143360
+      },
+      "kind": "kinetic",
+      "object": "objects/1f080fcee08c12ea84749df5fc8e6fc52690cdaab3ad2992fd6da9a978493345",
+      "original_name": "kinetic.dat",
+      "sha256": "1f080fcee08c12ea84749df5fc8e6fc52690cdaab3ad2992fd6da9a978493345",
+      "size": 25087
+    },
+    {
+      "cursor": {
+        "first": 139264,
+        "last": 143360
+      },
+      "kind": "native-log",
+      "object": "objects/d44c7429334ec008dfc7daa939d0510d70ebefac091bf3273f9b3fe736ccbbfa",
+      "original_name": "lammps.log",
+      "sha256": "d44c7429334ec008dfc7daa939d0510d70ebefac091bf3273f9b3fe736ccbbfa",
+      "size": 12141
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 3821915
+      },
+      "kind": "native-input",
+      "object": "objects/3753a6f24fad3f36814496d403f17cb866baa424766adc2906c30c3e8f5351ae",
+      "original_name": "in.native",
+      "sha256": "3753a6f24fad3f36814496d403f17cb866baa424766adc2906c30c3e8f5351ae",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 143360
+      },
+      "kind": "actual-isotope",
+      "object": "objects/78039ae6cf9e99b9288636f6e46bb09c36961d1fa9eb41923e9ae15b58b8fd03",
+      "original_name": "masses.bin",
+      "sha256": "78039ae6cf9e99b9288636f6e46bb09c36961d1fa9eb41923e9ae15b58b8fd03",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 144000,
+        "last": 147000,
+        "steps": [
+          144000,
+          145000,
+          146000,
+          147000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/83aef3cee7f66f17309d067cb928fd5c1004afabc3b0fcb7bb4bb8d09a5befab",
+      "original_name": "D.bin",
+      "sha256": "83aef3cee7f66f17309d067cb928fd5c1004afabc3b0fcb7bb4bb8d09a5befab",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          143360
+        ],
+        "first": 143368,
+        "last": 147456
+      },
+      "kind": "kinetic",
+      "object": "objects/a4ad1139500c3082723f6b8d78cb93b5349150abb163cfa3d5e878eda2e55273",
+      "original_name": "kinetic.dat",
+      "sha256": "a4ad1139500c3082723f6b8d78cb93b5349150abb163cfa3d5e878eda2e55273",
+      "size": 25105
+    },
+    {
+      "cursor": {
+        "first": 143360,
+        "last": 147456
+      },
+      "kind": "native-log",
+      "object": "objects/fc9bdecf90856c126d567b61c45e33a988f60f5ddf1bdbe3425a1fa6e020c98c",
+      "original_name": "lammps.log",
+      "sha256": "fc9bdecf90856c126d567b61c45e33a988f60f5ddf1bdbe3425a1fa6e020c98c",
+      "size": 12142
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 3926644
+      },
+      "kind": "native-input",
+      "object": "objects/37e9fb193b7925dbb9c1071366c8eb29e8ca783365e8fae40aaf4f4e253d8ff1",
+      "original_name": "in.native",
+      "sha256": "37e9fb193b7925dbb9c1071366c8eb29e8ca783365e8fae40aaf4f4e253d8ff1",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 147456
+      },
+      "kind": "actual-isotope",
+      "object": "objects/0fed327bc382ee5e1e95c7910a8af39cbf4bfa6f5f1082121142c3bbf47fcefa",
+      "original_name": "masses.bin",
+      "sha256": "0fed327bc382ee5e1e95c7910a8af39cbf4bfa6f5f1082121142c3bbf47fcefa",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 148000,
+        "last": 151000,
+        "steps": [
+          148000,
+          149000,
+          150000,
+          151000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/a0f4c24cd8a20ec0def37c9bc93efd2587c2988427f6079d351ae804da13c788",
+      "original_name": "D.bin",
+      "sha256": "a0f4c24cd8a20ec0def37c9bc93efd2587c2988427f6079d351ae804da13c788",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 150000,
+        "last": 150000,
+        "steps": [
+          150000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/d120cffcd637287d299fe54faf5661f4b62adbcd242d59ae76d823bf25e47262",
+      "original_name": "force.bin",
+      "sha256": "d120cffcd637287d299fe54faf5661f4b62adbcd242d59ae76d823bf25e47262",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          147456
+        ],
+        "first": 147464,
+        "last": 151552
+      },
+      "kind": "kinetic",
+      "object": "objects/686e2f3eda5e44e678ec6227aa65c2ccd84a3d10ac1aff30f39e147ea7465bb7",
+      "original_name": "kinetic.dat",
+      "sha256": "686e2f3eda5e44e678ec6227aa65c2ccd84a3d10ac1aff30f39e147ea7465bb7",
+      "size": 25104
+    },
+    {
+      "cursor": {
+        "first": 147456,
+        "last": 151552
+      },
+      "kind": "native-log",
+      "object": "objects/150882f7062b86828906d1c03d6011f1fd7d818edb2f5e9ce709bcb62e63e1ce",
+      "original_name": "lammps.log",
+      "sha256": "150882f7062b86828906d1c03d6011f1fd7d818edb2f5e9ce709bcb62e63e1ce",
+      "size": 12143
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 4031373
+      },
+      "kind": "native-input",
+      "object": "objects/7a23eb2770b7415d80679ff25b95d61a0a550107142db56dfdfa78206baa72b5",
+      "original_name": "in.native",
+      "sha256": "7a23eb2770b7415d80679ff25b95d61a0a550107142db56dfdfa78206baa72b5",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 151552
+      },
+      "kind": "actual-isotope",
+      "object": "objects/e3162370321e3610ce050d08c85aa10a5db37e4a1e4c2b31527316eceb121599",
+      "original_name": "masses.bin",
+      "sha256": "e3162370321e3610ce050d08c85aa10a5db37e4a1e4c2b31527316eceb121599",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 152000,
+        "last": 155000,
+        "steps": [
+          152000,
+          153000,
+          154000,
+          155000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/a5bfd19d848962a93b4e54d88b5c3d577c0da6668a010ba7fa117c8681e8d886",
+      "original_name": "D.bin",
+      "sha256": "a5bfd19d848962a93b4e54d88b5c3d577c0da6668a010ba7fa117c8681e8d886",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          151552
+        ],
+        "first": 151560,
+        "last": 155648
+      },
+      "kind": "kinetic",
+      "object": "objects/7666455ecd1cdd915767146a2bfe9c8b389191ca5d26e862a46d9cbd9896f66e",
+      "original_name": "kinetic.dat",
+      "sha256": "7666455ecd1cdd915767146a2bfe9c8b389191ca5d26e862a46d9cbd9896f66e",
+      "size": 25117
+    },
+    {
+      "cursor": {
+        "first": 151552,
+        "last": 155648
+      },
+      "kind": "native-log",
+      "object": "objects/d22ee7da1d3f1fcf9c39d2dcdbaf428460ac5491a4adb8e083e04c228dc0e00f",
+      "original_name": "lammps.log",
+      "sha256": "d22ee7da1d3f1fcf9c39d2dcdbaf428460ac5491a4adb8e083e04c228dc0e00f",
+      "size": 12143
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 4136102
+      },
+      "kind": "native-input",
+      "object": "objects/9ac29dc7d0ffb8265222cb5c34a5450680a4df6f5ae43c47abb230906a0ced0c",
+      "original_name": "in.native",
+      "sha256": "9ac29dc7d0ffb8265222cb5c34a5450680a4df6f5ae43c47abb230906a0ced0c",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 155648
+      },
+      "kind": "actual-isotope",
+      "object": "objects/f2565c45c728737e760d9542d86e2de97b1d42a9328e25792f2de750d76554c1",
+      "original_name": "masses.bin",
+      "sha256": "f2565c45c728737e760d9542d86e2de97b1d42a9328e25792f2de750d76554c1",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 156000,
+        "last": 159000,
+        "steps": [
+          156000,
+          157000,
+          158000,
+          159000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/eba0ebc966d4f35a0fd6ae3dc96d20a6116be28ebd4b62eb9f27590949ff7cdd",
+      "original_name": "D.bin",
+      "sha256": "eba0ebc966d4f35a0fd6ae3dc96d20a6116be28ebd4b62eb9f27590949ff7cdd",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          155648
+        ],
+        "first": 155656,
+        "last": 159744
+      },
+      "kind": "kinetic",
+      "object": "objects/efc815d167a7d5395d6b7d11d4bb5de72bce6d8c58314bb10718fa2d09dcd47b",
+      "original_name": "kinetic.dat",
+      "sha256": "efc815d167a7d5395d6b7d11d4bb5de72bce6d8c58314bb10718fa2d09dcd47b",
+      "size": 25112
+    },
+    {
+      "cursor": {
+        "first": 155648,
+        "last": 159744
+      },
+      "kind": "native-log",
+      "object": "objects/5e1adc01c79be0c15583820663ebb67a2cf299af964b385c8c3bd6c7e6e83f9d",
+      "original_name": "lammps.log",
+      "sha256": "5e1adc01c79be0c15583820663ebb67a2cf299af964b385c8c3bd6c7e6e83f9d",
+      "size": 12141
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 4240831
+      },
+      "kind": "native-input",
+      "object": "objects/069225a4b2feae1b0ea6d490a07f66d29796bf24595f2e333221c31f4597f4e6",
+      "original_name": "in.native",
+      "sha256": "069225a4b2feae1b0ea6d490a07f66d29796bf24595f2e333221c31f4597f4e6",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 159744
+      },
+      "kind": "actual-isotope",
+      "object": "objects/3d02a86bba61dd424cf8cfa079b07c9bd6c40b63f28c656c8759b3f9a910b638",
+      "original_name": "masses.bin",
+      "sha256": "3d02a86bba61dd424cf8cfa079b07c9bd6c40b63f28c656c8759b3f9a910b638",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 160000,
+        "last": 163000,
+        "steps": [
+          160000,
+          161000,
+          162000,
+          163000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/e981655c1d2ac0522cf5fd4f3f99635226a36c70aa46c7cfa46af5e9cf655eb0",
+      "original_name": "D.bin",
+      "sha256": "e981655c1d2ac0522cf5fd4f3f99635226a36c70aa46c7cfa46af5e9cf655eb0",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 160000,
+        "last": 160000,
+        "steps": [
+          160000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/563bc71f10e092c5caa8d52a8cfdf9ac24edf27ef5623a69a87031ff00905b39",
+      "original_name": "force.bin",
+      "sha256": "563bc71f10e092c5caa8d52a8cfdf9ac24edf27ef5623a69a87031ff00905b39",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          159744
+        ],
+        "first": 159752,
+        "last": 163840
+      },
+      "kind": "kinetic",
+      "object": "objects/502e27870c205d64fd08100949a7a18b5be67ddabc00d0129e630422dc3414f8",
+      "original_name": "kinetic.dat",
+      "sha256": "502e27870c205d64fd08100949a7a18b5be67ddabc00d0129e630422dc3414f8",
+      "size": 25087
+    },
+    {
+      "cursor": {
+        "first": 159744,
+        "last": 163840
+      },
+      "kind": "native-log",
+      "object": "objects/55bf4d5afb5b0f5b6c39c9147a8accd45166b3ce6a52c05f8b689be883bf4ec8",
+      "original_name": "lammps.log",
+      "sha256": "55bf4d5afb5b0f5b6c39c9147a8accd45166b3ce6a52c05f8b689be883bf4ec8",
+      "size": 12143
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 4345560
+      },
+      "kind": "native-input",
+      "object": "objects/b52076bb304c73bd9d19eae8b3ffabb4f3e6adb4bb7c316deef9dd74863a19ea",
+      "original_name": "in.native",
+      "sha256": "b52076bb304c73bd9d19eae8b3ffabb4f3e6adb4bb7c316deef9dd74863a19ea",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 163840
+      },
+      "kind": "actual-isotope",
+      "object": "objects/ba9e4786ed50073cfbbf67b8235b3c17058ab9491d29bd879701e58166aa38ca",
+      "original_name": "masses.bin",
+      "sha256": "ba9e4786ed50073cfbbf67b8235b3c17058ab9491d29bd879701e58166aa38ca",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 164000,
+        "last": 167000,
+        "steps": [
+          164000,
+          165000,
+          166000,
+          167000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/221ddc86ba256a431828566804a3766681cbc2244f7473710966084568724f0a",
+      "original_name": "D.bin",
+      "sha256": "221ddc86ba256a431828566804a3766681cbc2244f7473710966084568724f0a",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          163840
+        ],
+        "first": 163848,
+        "last": 167936
+      },
+      "kind": "kinetic",
+      "object": "objects/c8b038bfbdd7f367233a35bc9b36c4b7b8be3623c7d8bfd5fd13c9fc44062d0d",
+      "original_name": "kinetic.dat",
+      "sha256": "c8b038bfbdd7f367233a35bc9b36c4b7b8be3623c7d8bfd5fd13c9fc44062d0d",
+      "size": 25061
+    },
+    {
+      "cursor": {
+        "first": 163840,
+        "last": 167936
+      },
+      "kind": "native-log",
+      "object": "objects/e460724101b6c49cb613483fce2cc733a6675566b7f4e4cf31b482b5dbcf8cea",
+      "original_name": "lammps.log",
+      "sha256": "e460724101b6c49cb613483fce2cc733a6675566b7f4e4cf31b482b5dbcf8cea",
+      "size": 12143
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 4450289
+      },
+      "kind": "native-input",
+      "object": "objects/e2f3d5e0df2c7396e57314f75beeb00932edb555e3694314e039cbe0f324e0dc",
+      "original_name": "in.native",
+      "sha256": "e2f3d5e0df2c7396e57314f75beeb00932edb555e3694314e039cbe0f324e0dc",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 167936
+      },
+      "kind": "actual-isotope",
+      "object": "objects/691d597443689bd5804da99f1778c14c5a2a7d611568d3e416f6739610c08ae6",
+      "original_name": "masses.bin",
+      "sha256": "691d597443689bd5804da99f1778c14c5a2a7d611568d3e416f6739610c08ae6",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 5,
+        "first": 168000,
+        "last": 172000,
+        "steps": [
+          168000,
+          169000,
+          170000,
+          171000,
+          172000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/2fb6f494e5fd7ca7d29d2d1ba1b603c763f5d647135278d1d2c26a2f5ce15a05",
+      "original_name": "D.bin",
+      "sha256": "2fb6f494e5fd7ca7d29d2d1ba1b603c763f5d647135278d1d2c26a2f5ce15a05",
+      "size": 6481695
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 170000,
+        "last": 170000,
+        "steps": [
+          170000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/cdcf14cdaeb5ca5a4f81be15146a8540757386b5dbd2b2b1166e66f35992c8f8",
+      "original_name": "force.bin",
+      "sha256": "cdcf14cdaeb5ca5a4f81be15146a8540757386b5dbd2b2b1166e66f35992c8f8",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          167936
+        ],
+        "first": 167944,
+        "last": 172032
+      },
+      "kind": "kinetic",
+      "object": "objects/64eb71a3df6829a04d428439d050eee4e93459f1cc76bdc6a6487e724f263435",
+      "original_name": "kinetic.dat",
+      "sha256": "64eb71a3df6829a04d428439d050eee4e93459f1cc76bdc6a6487e724f263435",
+      "size": 25089
+    },
+    {
+      "cursor": {
+        "first": 167936,
+        "last": 172032
+      },
+      "kind": "native-log",
+      "object": "objects/de7125ffa37a107157fbbf62b140d16703aebbc452152a91eff7abb54f7d8a43",
+      "original_name": "lammps.log",
+      "sha256": "de7125ffa37a107157fbbf62b140d16703aebbc452152a91eff7abb54f7d8a43",
+      "size": 12142
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 4555018
+      },
+      "kind": "native-input",
+      "object": "objects/53c146a03078fda5f3c999217623cbb625cf0a10ec1b11a137f017fc083d36f9",
+      "original_name": "in.native",
+      "sha256": "53c146a03078fda5f3c999217623cbb625cf0a10ec1b11a137f017fc083d36f9",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 172032
+      },
+      "kind": "actual-isotope",
+      "object": "objects/754506741221257ea1264821338f185eef0b43bdd38fc9a4e76633c191feef4e",
+      "original_name": "masses.bin",
+      "sha256": "754506741221257ea1264821338f185eef0b43bdd38fc9a4e76633c191feef4e",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 173000,
+        "last": 176000,
+        "steps": [
+          173000,
+          174000,
+          175000,
+          176000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/55c52c5814033c4ed68b8ed28c7890912aafa58e58a6f500760baa8b70c8c4de",
+      "original_name": "D.bin",
+      "sha256": "55c52c5814033c4ed68b8ed28c7890912aafa58e58a6f500760baa8b70c8c4de",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          172032
+        ],
+        "first": 172040,
+        "last": 176128
+      },
+      "kind": "kinetic",
+      "object": "objects/4a486fc2d83952cb727894a496c5b5d44bd54ea14e3881e6a5d59558a412322a",
+      "original_name": "kinetic.dat",
+      "sha256": "4a486fc2d83952cb727894a496c5b5d44bd54ea14e3881e6a5d59558a412322a",
+      "size": 25088
+    },
+    {
+      "cursor": {
+        "first": 172032,
+        "last": 176128
+      },
+      "kind": "native-log",
+      "object": "objects/a68c73099d4cd141af8bb2f8854339a1f5767ca9459e0e2a062a8b3e3b1a4852",
+      "original_name": "lammps.log",
+      "sha256": "a68c73099d4cd141af8bb2f8854339a1f5767ca9459e0e2a062a8b3e3b1a4852",
+      "size": 12143
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 4659747
+      },
+      "kind": "native-input",
+      "object": "objects/67d073a692f90b3532f21c2cf501aa9219589d3d330292d285575bc2225ad847",
+      "original_name": "in.native",
+      "sha256": "67d073a692f90b3532f21c2cf501aa9219589d3d330292d285575bc2225ad847",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 176128
+      },
+      "kind": "actual-isotope",
+      "object": "objects/47c82c9c7ffb191f1cc3284508afbdd7172ec8d67ff6339f60d8e1898aaadc61",
+      "original_name": "masses.bin",
+      "sha256": "47c82c9c7ffb191f1cc3284508afbdd7172ec8d67ff6339f60d8e1898aaadc61",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 177000,
+        "last": 180000,
+        "steps": [
+          177000,
+          178000,
+          179000,
+          180000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/23d4ee075beb46f85442f3e72e750304725b98ccb756bbd4c0a7307163fe9274",
+      "original_name": "D.bin",
+      "sha256": "23d4ee075beb46f85442f3e72e750304725b98ccb756bbd4c0a7307163fe9274",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 180000,
+        "last": 180000,
+        "steps": [
+          180000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/223dd5e01479cdca5c8daeb3bd31c7c00bb73f78e3ad79f017e08940874dbca1",
+      "original_name": "force.bin",
+      "sha256": "223dd5e01479cdca5c8daeb3bd31c7c00bb73f78e3ad79f017e08940874dbca1",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          176128
+        ],
+        "first": 176136,
+        "last": 180224
+      },
+      "kind": "kinetic",
+      "object": "objects/9a9a8f7ee578073175129765e0a74be0ffe78ec2accb47f2b4333ebdf1c8a6d1",
+      "original_name": "kinetic.dat",
+      "sha256": "9a9a8f7ee578073175129765e0a74be0ffe78ec2accb47f2b4333ebdf1c8a6d1",
+      "size": 25114
+    },
+    {
+      "cursor": {
+        "first": 176128,
+        "last": 180224
+      },
+      "kind": "native-log",
+      "object": "objects/1f9d45ded41289cf24968674ae90266d5cff6a6221abec66036929b3643bc747",
+      "original_name": "lammps.log",
+      "sha256": "1f9d45ded41289cf24968674ae90266d5cff6a6221abec66036929b3643bc747",
+      "size": 12143
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 4764476
+      },
+      "kind": "native-input",
+      "object": "objects/2648aa4db8907e49549fc536124ecca17471f545a9d34b157579ff444c76711e",
+      "original_name": "in.native",
+      "sha256": "2648aa4db8907e49549fc536124ecca17471f545a9d34b157579ff444c76711e",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 180224
+      },
+      "kind": "actual-isotope",
+      "object": "objects/a9bb8c8775fa260a67625a268f6299c2b427f7db1480adbf9022e07fe187f611",
+      "original_name": "masses.bin",
+      "sha256": "a9bb8c8775fa260a67625a268f6299c2b427f7db1480adbf9022e07fe187f611",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 181000,
+        "last": 184000,
+        "steps": [
+          181000,
+          182000,
+          183000,
+          184000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/a73783dcdccf5677768f158b93021ff36a77f0c79728df69ccabfa75191bb543",
+      "original_name": "D.bin",
+      "sha256": "a73783dcdccf5677768f158b93021ff36a77f0c79728df69ccabfa75191bb543",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          180224
+        ],
+        "first": 180232,
+        "last": 184320
+      },
+      "kind": "kinetic",
+      "object": "objects/e6b2962e08517cf31108c6311443c323c36e8bfcec52e847e7c67699e5a5a915",
+      "original_name": "kinetic.dat",
+      "sha256": "e6b2962e08517cf31108c6311443c323c36e8bfcec52e847e7c67699e5a5a915",
+      "size": 25079
+    },
+    {
+      "cursor": {
+        "first": 180224,
+        "last": 184320
+      },
+      "kind": "native-log",
+      "object": "objects/3a94e6edbaec9823d17926c714674a4e390bec80413c57cf4c67b181824e13ba",
+      "original_name": "lammps.log",
+      "sha256": "3a94e6edbaec9823d17926c714674a4e390bec80413c57cf4c67b181824e13ba",
+      "size": 12142
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 4869205
+      },
+      "kind": "native-input",
+      "object": "objects/06ddf40a36dabc82356081d11d162d3411dc298485ad2047a9185cd22e3d7495",
+      "original_name": "in.native",
+      "sha256": "06ddf40a36dabc82356081d11d162d3411dc298485ad2047a9185cd22e3d7495",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 184320
+      },
+      "kind": "actual-isotope",
+      "object": "objects/457fdc457657fd7414843d29c1d969686438dcf338b690cdb449213698fac01d",
+      "original_name": "masses.bin",
+      "sha256": "457fdc457657fd7414843d29c1d969686438dcf338b690cdb449213698fac01d",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 185000,
+        "last": 188000,
+        "steps": [
+          185000,
+          186000,
+          187000,
+          188000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/d1cfe52fe08b739fc14ef5574f49d298b778c3f38ddaca4aabbf8896658edd14",
+      "original_name": "D.bin",
+      "sha256": "d1cfe52fe08b739fc14ef5574f49d298b778c3f38ddaca4aabbf8896658edd14",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          184320
+        ],
+        "first": 184328,
+        "last": 188416
+      },
+      "kind": "kinetic",
+      "object": "objects/7c06cdb0eef30019a58217c169cb89685fdd6ba95f5f67dd47355bb695893416",
+      "original_name": "kinetic.dat",
+      "sha256": "7c06cdb0eef30019a58217c169cb89685fdd6ba95f5f67dd47355bb695893416",
+      "size": 25081
+    },
+    {
+      "cursor": {
+        "first": 184320,
+        "last": 188416
+      },
+      "kind": "native-log",
+      "object": "objects/e7dcd11b4295f2a8aeb645ac1a0c6f08d8ae27b461bc011c06a54c3decf254cf",
+      "original_name": "lammps.log",
+      "sha256": "e7dcd11b4295f2a8aeb645ac1a0c6f08d8ae27b461bc011c06a54c3decf254cf",
+      "size": 12143
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 4973934
+      },
+      "kind": "native-input",
+      "object": "objects/fb0c09d7943f9e5b5a2c3702e3b86e86da71b80f3e92f33c9aa05aed82d532cc",
+      "original_name": "in.native",
+      "sha256": "fb0c09d7943f9e5b5a2c3702e3b86e86da71b80f3e92f33c9aa05aed82d532cc",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 188416
+      },
+      "kind": "actual-isotope",
+      "object": "objects/347442987be29c79fd6daf7ba5be72a4cf461fbfe66091b547ee70f2a285b8e7",
+      "original_name": "masses.bin",
+      "sha256": "347442987be29c79fd6daf7ba5be72a4cf461fbfe66091b547ee70f2a285b8e7",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 189000,
+        "last": 192000,
+        "steps": [
+          189000,
+          190000,
+          191000,
+          192000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/fad2e77f212cabc5b2d7876c88fd69184f291a0f2517338caccc69d01c43278d",
+      "original_name": "D.bin",
+      "sha256": "fad2e77f212cabc5b2d7876c88fd69184f291a0f2517338caccc69d01c43278d",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 1,
+        "first": 190000,
+        "last": 190000,
+        "steps": [
+          190000
+        ]
+      },
+      "kind": "force",
+      "object": "objects/c492382212b793cf946d85b18eb874964d03d59b14ad998e19f0c37308c90c1c",
+      "original_name": "force.bin",
+      "sha256": "c492382212b793cf946d85b18eb874964d03d59b14ad998e19f0c37308c90c1c",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          188416
+        ],
+        "first": 188424,
+        "last": 192512
+      },
+      "kind": "kinetic",
+      "object": "objects/95122deeac93f7f010f4be979ead3996d6ef26908ef581ec2d0794acd91e9b33",
+      "original_name": "kinetic.dat",
+      "sha256": "95122deeac93f7f010f4be979ead3996d6ef26908ef581ec2d0794acd91e9b33",
+      "size": 25138
+    },
+    {
+      "cursor": {
+        "first": 188416,
+        "last": 192512
+      },
+      "kind": "native-log",
+      "object": "objects/09400a8ff70ad97a03cd2a14f32baa2fd17d2d93b25bb5f40919b2da1101805d",
+      "original_name": "lammps.log",
+      "sha256": "09400a8ff70ad97a03cd2a14f32baa2fd17d2d93b25bb5f40919b2da1101805d",
+      "size": 12143
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 5078663
+      },
+      "kind": "native-input",
+      "object": "objects/bc421ba062c135c12fc3338e82e5da7de709428958d339932669c106948b375a",
+      "original_name": "in.native",
+      "sha256": "bc421ba062c135c12fc3338e82e5da7de709428958d339932669c106948b375a",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 192512
+      },
+      "kind": "actual-isotope",
+      "object": "objects/2d989f0d17b62db542f092969c3576e91cfce54c6f35efccccbd13e452ff6d00",
+      "original_name": "masses.bin",
+      "sha256": "2d989f0d17b62db542f092969c3576e91cfce54c6f35efccccbd13e452ff6d00",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 193000,
+        "last": 196000,
+        "steps": [
+          193000,
+          194000,
+          195000,
+          196000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/6486a68c1d3f4ae0c7f551a23a0c18779efe83506e4653b5a06701378cf3e32b",
+      "original_name": "D.bin",
+      "sha256": "6486a68c1d3f4ae0c7f551a23a0c18779efe83506e4653b5a06701378cf3e32b",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          192512
+        ],
+        "first": 192520,
+        "last": 196608
+      },
+      "kind": "kinetic",
+      "object": "objects/27060b786316db678ed9cb9e05bcd0f16e62be008b4af7888f35ca17a0759e20",
+      "original_name": "kinetic.dat",
+      "sha256": "27060b786316db678ed9cb9e05bcd0f16e62be008b4af7888f35ca17a0759e20",
+      "size": 25089
+    },
+    {
+      "cursor": {
+        "first": 192512,
+        "last": 196608
+      },
+      "kind": "native-log",
+      "object": "objects/d346b4f8078cd36b4fbc76aa00f03f926bdce6f6c0c8f565ece5d7e48da909f8",
+      "original_name": "lammps.log",
+      "sha256": "d346b4f8078cd36b4fbc76aa00f03f926bdce6f6c0c8f565ece5d7e48da909f8",
+      "size": 12143
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 5183392
+      },
+      "kind": "native-input",
+      "object": "objects/1952d7d391a0313d2d9c96c3915c23cd1307530295f253b4dd4ba918deee8d96",
+      "original_name": "in.native",
+      "sha256": "1952d7d391a0313d2d9c96c3915c23cd1307530295f253b4dd4ba918deee8d96",
+      "size": 2159
+    },
+    {
+      "cursor": {
+        "step": 196608
+      },
+      "kind": "actual-isotope",
+      "object": "objects/c5129a7db9834d4800e7b07f02340e1b336927d18178b1b6dba7fbf78ea66a50",
+      "original_name": "masses.bin",
+      "sha256": "c5129a7db9834d4800e7b07f02340e1b336927d18178b1b6dba7fbf78ea66a50",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "count": 4,
+        "first": 197000,
+        "last": 200000,
+        "steps": [
+          197000,
+          198000,
+          199000,
+          200000
+        ]
+      },
+      "kind": "D-coordinate",
+      "object": "objects/01a8132293f4913a5b6f7b044e6eaaa429fdab0e8b14c5a302f12bbe8242ff1b",
+      "original_name": "D.bin",
+      "sha256": "01a8132293f4913a5b6f7b044e6eaaa429fdab0e8b14c5a302f12bbe8242ff1b",
+      "size": 5185356
+    },
+    {
+      "cursor": {
+        "count": 0,
+        "first": null,
+        "last": null,
+        "steps": []
+      },
+      "kind": "force",
+      "object": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_name": "force.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "cursor": {
+        "count": 512,
+        "excluded_native_boundary": [
+          196608
+        ],
+        "first": 196616,
+        "last": 200704
+      },
+      "kind": "kinetic",
+      "object": "objects/706001d0ac17e81953ff146fbd61235f04d9a442b3d8aed2205235559c4e7af4",
+      "original_name": "kinetic.dat",
+      "sha256": "706001d0ac17e81953ff146fbd61235f04d9a442b3d8aed2205235559c4e7af4",
+      "size": 25075
+    },
+    {
+      "cursor": {
+        "first": 196608,
+        "last": 200704
+      },
+      "kind": "native-log",
+      "object": "objects/317b8ca69f15a2ceb5cccddbaaa5f6329739d59330dbf1982e21492bc3ed84d8",
+      "original_name": "lammps.log",
+      "sha256": "317b8ca69f15a2ceb5cccddbaaa5f6329739d59330dbf1982e21492bc3ed84d8",
+      "size": 12402
+    },
+    {
+      "cursor": {},
+      "kind": "native-process",
+      "object": "objects/61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "original_name": "process.log",
+      "sha256": "61c4a2bdfb3d9814ea4f782d5669442dca0dbc2ea94a60104fe7afefc001cecd",
+      "size": 173
+    },
+    {
+      "cursor": {
+        "bath_seed": 5288121
+      },
+      "kind": "native-input",
+      "object": "objects/6bc0989c465fccda92174d4dec82e64959f3ff3ad9b084b3d00f2267da470f02",
+      "original_name": "in.native",
+      "sha256": "6bc0989c465fccda92174d4dec82e64959f3ff3ad9b084b3d00f2267da470f02",
+      "size": 2387
+    },
+    {
+      "cursor": {
+        "step": 200704
+      },
+      "kind": "actual-isotope",
+      "object": "objects/eec0df746a2b1cbc3b5c64b3b221789594584c07df52bf269012b1af5102d219",
+      "original_name": "masses.bin",
+      "sha256": "eec0df746a2b1cbc3b5c64b3b221789594584c07df52bf269012b1af5102d219",
+      "size": 199
+    },
+    {
+      "cursor": {
+        "window": 48
+      },
+      "kind": "final-frame.bin",
+      "object": "objects/3197527eec63e894ccacf8ce6ef2d4aa8042ec5a86b0ceafccdf3cb71681f03d",
+      "original_name": "final-frame.bin",
+      "sha256": "3197527eec63e894ccacf8ce6ef2d4aa8042ec5a86b0ceafccdf3cb71681f03d",
+      "size": 323784481
+    },
+    {
+      "cursor": {
+        "window": 48
+      },
+      "kind": "final.data",
+      "object": "objects/c1b2e4029aee75b58293bcbb55d7b27511c63b6dedb5365802c23833fa1a6052",
+      "original_name": "final.data",
+      "sha256": "c1b2e4029aee75b58293bcbb55d7b27511c63b6dedb5365802c23833fa1a6052",
+      "size": 694550197
+    }
+  ],
+  "previous": "generation-000033-877bb9d95242",
+  "state": {
+    "accepted_velocity": {
+      "count": 25088,
+      "first": 8,
+      "last": 200704
+    },
+    "committed_window_range": [
+      45,
+      49
+    ],
+    "phase": "production",
+    "preparation_step": 100000,
+    "windows": 49
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "accepted_base": "00cf5fe1613d90c204119c8ed147e5acad9c0bd4",
+  "Rowe1974": {
+    "source_kind": "measured",
+    "citation": "J. M. Rowe, J. J. Rush, H. G. Smith, M. Mostoller and H. E. Flotow, Lattice Dynamics of a Single Crystal of PdD0.63, Phys. Rev. Lett. 33, 1297–1300 (1974)",
+    "doi": "10.1103/PhysRevLett.33.1297",
+    "condition": "Coherent inelastic neutron scattering on fcc beta PdD0.63 single crystal; 150 K and 295 K from symbol-coded redraws. No imposed compression specified for the experiment in the accessible sources. The APS full paper was not accessible; pressure, geometry, calibrated nominal q values and original experimental errors were not independently recovered from it.",
+    "historical_corroboration": "Cappelletti et al. (including Rowe and Rush), NIST J. Res. 106, 187–230 (2001), §7.2 and ref. 137, https://pmc.ncbi.nlm.nih.gov/articles/PMC4865282/ (acoustic and optic symmetry-axis mapping; not a numeric PdD curve)",
+    "overlay_source": {
+      "citation": "Mishra, Belli, Zurek and Margine, Anharmonicity and Nonadiabaticity in Hydride Superconductors, arXiv:2608.14949v1, Fig. S4(f), PDF page 13",
+      "url": "https://arxiv.org/pdf/2608.14949v1",
+      "sha256": "da3e6b3a7750bea6f26728edf9aec12009648c4dd9ee4246843215c2294cf031",
+      "reextract": "Download the pinned PDF to an external scratch directory; from Part 1 run `pdftocairo -f 13 -l 13 -svg FILE.pdf FIG.svg`; `python3 references.py --rowe-svg FIG.svg > neutron_pdd063.csv`. Blue squares are 150 K and unfilled orange circles 295 K. Their vertical error-bar midpoints and half-widths are recovered from vector paths. Exclude the black Raman squares, green PdT and computed dispersions/DOS. No paper PDFs or plots are bundled.",
+      "q_axis": "Segment-affine horizontal calibration on the plotted Gamma–X–K–Gamma–L path, in conventional Cartesian units 2π/a. The relative X–K width 0.35355 identifies the short fcc edge X=(1,0,0) to U=(1,.25,.25), equivalent to K. K–Gamma uses its [110] image, K=(.75,.75,0); Gamma–L uses L=(.5,.5,.5). These are symmetry-equivalent segment representatives, not one continuous extended-zone vector. q_norm_Ainv uses a comparison conversion a=4.053 Å from near-ambient beta PdD0.67–0.70 diffraction, not the measured Rowe crystal lattice parameter.",
+      "energy_axis": "Source y in meV. frequency_Hz=E/h (cyclic). denergy_meV is the half-height of the vertical bars in the redraw, not a linewidth, an independent digitization bound, or a confidence specification. Assign additional reading allowances digitization_meV=0.5, dq_rlu=0.01 within this figure (not a bound on figure-to-figure q discrepancy).",
+      "branch_axis": "The visible lower acoustic and upper optic clusters are separated by the gap near 30 meV; no fitted or computed branches identify individual measurement polarizations. Unassigned L/T stays unassigned. Temperature is the measurement temperature, and sparse coverage is not filled in with theoretical lines."
+    },
+    "independent_redraw": {"citation": "Paulatto, Errea, Calandra and Mauri, arXiv:1411.5628v1, Fig. 3(e)", "url": "https://arxiv.org/pdf/1411.5628v1", "sha256": "f73bc7391731551e9238ef03a952d1920d8b6e20d3c3a80c00961e6150df0e93", "role": "The Rowe data are black points, not the colored stoichiometric calculated spectrum. This redraw agrees on the short X–K edge and observed high optical group reaching L; its panel title is the model temperature, not a temperature key for all its points."},
+    "secondary_redraw": {
+      "citation": "Qamar et al., arXiv:2606.09341v1, Fig. 1(d), black hollow circles only",
+      "url": "https://arxiv.org/html/2606.09341v1/images/basic_results.png",
+      "sha256": "bf963e0d7552754435e996d6f3cfa10a6172c82dbc9ec9fbd7efb406794fc455",
+      "reextract": "1800×1200 PNG; marker centers only, no interpolated lines: at x≈787,907,1002,1129,1232 the labels are Γ,X,K,Γ,L; y≈1150.5 (0 THz), 1048.5 (5), 946 (10), 843.5 (15), 741.5 (20), 638.5 (25). For a within-figure independent check, visually identify black ring centers; use at least ±3 pixels each axis where markers overlap. The high Γ−L group is ~15–16 THz. Do not replace that group with the colored-line minimum.",
+      "limits": "No temperature key. Qamar draws similar energies but does not put all matched points at the same reduced q as Fig. S4(f); e.g. the upper Γ–L endpoint is near L in one redraw, clearly before L in Qamar. Do not join the redraws as if they were original q values. Qamar colored curves and adjacent DOS are simulated stoichiometric PdH at 15.2 GPa, not measured PdD."
+    },
+    "dos": "Neither Rowe scattering redraw supplies measured full-Brillouin-zone DOS values. Do not synthesize a measured DOS from symmetry-line marker counts or from a hydrogen mass conversion. Compare calculated full DOS and measured dispersion side-by-side without calling either calculated DOS an experimental overlay."
+  },
+  "potentials": {
+    "Zhou2008": {
+      "doi": "10.1557/jmr.2008.0090",
+      "retrieval": "https://www.ctcms.nist.gov/potentials/Download/2008--Zhou-X-W-Zimmerman-J-A-Wong-B-M-Hoyt-J-J--Pd-H/1/PdH_Zhou_June29_2007_2.set",
+      "sha256": "bd816b2f8510b1642671afd0dd15bc4590df2fb6ed3cce585b3f9ca7ae06e7b5",
+      "format": "LAMMPS eam/alloy DYNAMO setfl; Pd H in file; tabulated cutoff 5.35 Å. Keep H chemistry and assign D mass. NIST author's 2011 deposit."
+    },
+    "QamarPBE": {
+      "doi": "10.48550/arXiv.2606.09341",
+      "retrieval": "https://www.ctcms.nist.gov/potentials/Download/2026--Qamar-M-Ngoipala-A-Mrovec-M-et-al--Pd-H/1/PdH_PBE_v03a.yaml",
+      "sha256": "1b4269217bf6948c7cecef926dfb4d27cb9a5e4e9ba64d1d96358e87171d0eec",
+      "format": "pacemaker ACE YAML (NIST ML-PACE entry); no D3; authors' dataset and active-set files DOI 10.5281/zenodo.20591788. Hold measured dots separate from compressed PdH theory."
+    },
+    "QamarPBED3": {
+      "doi": "10.1002/adma.202410951",
+      "retrieval": "https://www.ctcms.nist.gov/potentials/Download/2024--Ngoipala-A-Schott-C-Briega-Martos-V-et-al--Pd-H/1/pdH_D3.yaml",
+      "sha256": "ab6a56f93d2e89570825930299f20174b2251bd177e7d76840066bc396037705",
+      "format": "pacemaker ACE YAML from PBE+D3 training, described alongside PBE in Qamar 2026; not the PBE-only model or its active set."
+    }
+  },
+  "chart": {
+    "source_kind": "transport model (not an experimental loading measurement)",
+    "selection": "g4_beam.merit.api.reference('PdD').profiles(2.5); exact 2.5 CM keV, preloaded Pd with beam time 7200 s, not initially unloaded Pd. Pd endpoint also kept explicitly for contrast, not the x=0 criterion. No overlayer in these records; depth below actual free surface. Do not use the remote last layer (foil depth 250 micrometres) as the block deep control.",
+    "formula": "Model.profile sets n_Pd = nM/(1+0.16*(x+xt)); n_D=n_Pd*(x+xt). Columns [2] and [6] equal here; use [3]/[6] for all D per metal. State x and xt are solute/trapped loading; v is sites vacant per host cell, not a D occupancy. nads is a separate surface areal population, never added to volumetric loading. In a vacancy-free oct-only initialization, using total x for a control preserves D/Pd, not chart trapping speciation.",
+    "near": {"decision": "Use the chart's 0–5 nm density-weighted end.DM5 control, reference(material='PdD')", "loading": 0.013276680292553673, "vacancy_fraction": 0.00999943488343317},
+    "deep": {"decision": "Use the bin containing z=130 nm, the upper stopped-path support plus margin, not a surface average", "depth_nm": [120.86913969925375, 132.4158199501402], "loading": 0.00008525520873032645, "vacancy_fraction": 8.650935745585082e-16},
+    "graded": "Use depth bins as published (piecewise constant); retain x, xt and v columns. Use chart loading and vacancy fraction across the actual structural depth; vacancy variant removes Pd sites, not D sites. The initial periodic row counts require finite-layer rounding and use of the intended denominator.",
+    "reextract": "`python3 references.py --chart-root REPOSITORY_ROOT`; uses the exact bound chart without rerunning the transport model."
+  },
+  "gpaw_projection": {
+    "condition": "Ordered rocksalt PdD x=1, a=4.084 Å (77 K author-extrapolated lattice anchor, not 300 K relaxed zero-stress PBE); Pd fixed. Gamma and X rows are D-only force projections, not all-ion eigenmodes or spectral peak predictions. K(k) includes mode geometry; frequency is cyclic sqrt(K/m_D)/(2π). The 300 K in g16 is electronic T only; ionic temperature unassigned in all GPAW rows.",
+    "comparison": "g2 primitive k12/k16 unstrained KΓ; g3 x1 k3 D-only sum from a local column (not the source diagonal); g16 exact folded primitive k12/k16 Gamma and longitudinal/transverse X. Use both meshes, especially transverse X: 0.06531 vs 0.12938 eV/Å² (no tight X_T convergence claimed). The g3 partial ordered-site tangents are local finite differences with nonzero F0 and specific missing-octahedral-D motifs, not phonons and not metal vacancies.",
+    "reextract": "`python3 references.py --gpaw-root REPOSITORY_ROOT` reads accepted files without GPAW."
+  },
+  "accepted_inputs": {
+    "g4_beam/merit/api.py": {"sha256":"1b77432a6db9fcdeb4d6cf2bb673dc88a5485a10a7b488628c3de52f9f4e6156", "meaning":"Reference chart loader"},
+    "g4_beam/merit/profiles.json": {"sha256":"e2e91077595de602b815ae86f45c1a675d6a553153272d0e1295b72e2a5a9943", "meaning":"Frozen run-end depth charts for both target initial states"},
+    "g4_beam/transport/export_profiles.py": {"sha256":"7d85f4cdfe2ca2ed8ef85a1ad7dec6599a54b8f2139c8cacf78520a55f9dffff", "meaning":"Seven-field SI chart semantics"},
+    "g4_beam/transport/run_all.py": {"sha256":"bad142400f0d940d930bb1acab06fc052306b3fdd9b5d416414a40764ac32005", "meaning":"Pd vs initial PdD mapping"},
+    "g4_beam/transport/transport.py": {"sha256":"326970130f3d3baeec4b87acc3ced4098f4085ace18114c3fd7cd9d749d05cd7", "meaning":"Model.profile and window_DM definitions"},
+    "g2_input/model-inputs.json": {"sha256":"9c188f41c3b229505b8a7684210f5ab25c35495b81d887bb49514c2fc9f03b92", "meaning":"Unstrained primitive Γ/PW convergence vs separate strain cases"},
+    "g2_input/collective-wells.json": {"sha256":"2ba112cb97342e5cfacbfa492a02878af9985c6e8b721cc104d209aea6a2c55f", "meaning":"Frozen fixed-Pd unstrained Γ collective finite displacement wells; retain state keys rather than blend strain"},
+    "g2_input/primitive_Pd/k12_pw500/result.json": {"sha256":"308693c43fbaaa636acdee320aae7c92aeb246024f8fbe1a0171978ac865e318", "meaning":"Unstrained primitive k12 Gamma K; despite filename Pd this is PdD"},
+    "g2_input/primitive_Pd/k16_pw500/result.json": {"sha256":"1b99c88cc4b3c33acd5079d8c36cb0f4ce1dadf147b947940d7134d780ab0c34", "meaning":"Unstrained primitive k16 Gamma K; not pure Pd or hydro strain"},
+    "g2_input/collective_Pd/k12_zero_100/result.json": {"sha256":"17e528cb19770a26b3a2a1d22e3658d662eb16143362b0b10afb02ad7f5d0a63", "meaning":"Raw unstrained Γ [100] electronic free-energy and forces"},
+    "g2_input/collective_Pd/k12_zero_111/result.json": {"sha256":"db146dd4e6df49bac565b14022244fd186a2e45357dcb452acc84711646a48dd", "meaning":"Raw unstrained Γ [111] electronic free-energy and forces"},
+    "g3_loading/x1/dense-x1-summary.json": {"sha256":"efd3ae275576b596237287659d240153bd416f9be5a46ed980e9377f01917f1f", "meaning":"x=1 Kii=0.59065868 eV/Å² (force); KΓ=0.20164636 eV/Å² (fixed Pd) by sum subtraction, not same observable"},
+    "g3_loading/x1/dense_Pd/k3/final-x1-dense-readout-20261114T0213Z.json": {"sha256":"c87e06ae646d2311c77d6cc8bfb3b9548bafa06d6342914a4fe14fd6c182d3cf", "meaning":"x=1 native all-atom force columns and energies from independent signs"},
+    "g3_loading/x0875_spread/loading-configs/x0875-spread4.json": {"sha256":"e6d589693d683285cf1ba1ab6322fee8b4a31b8b7bc67139162fbc3a76a8b76f", "meaning":"x=.875 spread geometry, a=4.061599657409625 Å"},
+    "g3_loading/x0875_bunched/loading-configs/x0875-bunched4.json": {"sha256":"15bf08c3fa5154c0525c465000bf5dcec8f90cbfee7d225c385d3c6127de3ae7", "meaning":"x=.875 bunched geometry, same a as spread"},
+    "g3_loading/x0750_bunched/loading-configs/x0750-bunched8.json": {"sha256":"4da6c333404397aaf42858246c674f9f4da8d4df909b45355e121ddfe9a57416", "meaning":"x=.75 bunched geometry, uses 77 K relation outside measured domain"},
+    "g3_loading/x0875_spread/loading_Pd/x0875-spread4/k3/readout-near-20261114T0500Z.json": {"sha256":"bffda77262ed32f4d130bc7baa69bd534840e6738f69afb86c96b7090613ea03", "meaning":"Registered-site K=.52944571834 eV/Å², 2 nearest unoccupied D sites, axis [-1,0,1]/sqrt(2), not a relaxed minimum"},
+    "g3_loading/x0875_bunched/loading_Pd/x0875-bunched4/k3/readout-near-20261114T0746Z.json": {"sha256":"36a8cbe26c7a6b444bbb6230607d3e20e90169a931e0fad99aaff33cd1c8fc9e", "meaning":"Registered-site K=.43073910718 eV/Å², 2 nearest unoccupied D sites, same axis; records arrangement shift"},
+    "g3_loading/x0750_bunched/loading_Pd/x0750-bunched8/k3/readout-near-20261114T0647Z.json": {"sha256":"167b0b64374c9e50308e017ff376f785caa176473b51e9e34a3067d512207172", "meaning":"Registered-site K=.47720979684 eV/Å², 4 nearest unoccupied D sites, same axis"},
+    "g16_hot_electrons/response.csv": {"sha256":"33be6cc9fc683767bb0f47f5c60a15213ea9bdeb0877a6b87055d03f7441e4f8", "meaning":"Primitive Γ baseline and electronic-temperature probe rows, not actual finite ion temperature"},
+    "g16_hot_electrons/response.json": {"sha256":"f19aaffe9b34b331b2031a8b62713a14e290e2a155d5fc9a04bf567c431e6383", "meaning":"Primitive raw stiffness readout cited by folded source"},
+    "g16_hot_electrons/followup/folded-response.json": {"sha256":"34ff5148c979266230f95db3b00b9eb56a552dc0de9e91fe79e0913f58d8750a", "meaning":"Matched same-cell Γ and X projection forces incl. longitudinal/transverse and energy finite differences"},
+    "g10_quantum_site/pdd-nearest-pair/pair-cut.csv": {"sha256":"8b610c379ab585b01a2a17b140de97835d0733fe29a09d5bfe2e350f3b30f8b6", "meaning":"Frozen symmetric closing ray, 2.648–1.288 Å, total AB vs connected AB−A−B+0 separately. Closest two rows nominal Pd/H PAW overlap; no short-end replacement for G6"},
+    "g10_quantum_site/pdd-nearest-pair/pair-wells.json": {"sha256":"9bb7ee706522386f281bdf79e02bf1494e9453727f1bb396223f5e9e09032ce4", "meaning":"Matched raw positions, forces and electronic free energies for A (D25), B (D63), AB and G3 zero. Reproduce the quartet, not a relaxed D2 well."},
+    "g10_quantum_site/pdd-nearest-pair/pair-additions.json": {"sha256":"6e7b3242289623e9b53c8036a8987cbbe573bab31aa1495bc797e1311abd3a6f", "meaning":"Shortest-point mesh comparison of total AB only, and separate one-site tetrahedral ray"},
+    "g10_quantum_site/pdd-nearest-pair/references/Pd_zero.json": {"sha256":"fa387488aabefa56420b0ab30ec27ca9a63c126ddb2f64683882291045d0ad95", "meaning":"Exact reference geometry with no displaced D"},
+    "g10_quantum_site/pdd-nearest-pair/replay/pair_geometry.py": {"sha256":"c17979963767010bf934849cae0427d65df11b0e88fc7e68b72e5965999e7d79", "meaning":"Original row geometry construction"},
+    "g6_collision/curves/baseline_BO_pair.json": {"sha256":"854c570dc53ac5f0ff792f38393dea18c66dab7aa474d4f03b29d5e4e98a32a5", "meaning":"Frozen occupied/vacant target-conditioned probe BO pair, unshifted ordered PdD, 0.1–1.6 Å. Compare matched neutral hosts and probe quartet; not absolute lattice compression or total two-D approach."},
+    "g6_collision/curves/gamma_BO_pair.json": {"sha256":"b94ce34a94d7cc7c87fe07b84db3726cc7721212c96121d3303620f7db979a5c", "meaning":"Same under imposed 0.0768 Å all-D [100] shift; deliberately not a relaxed equilibrium response"},
+    "g6_collision/sources/relaxed-pdd-original.json": {"sha256":"a4c40d17f51c6f32a2ce6795ee4e2028a8464ad48980230a4563b1aade8cb5c7", "meaning":"Registered original cell geometry for the collision experiment"},
+    "g6_collision/runs/base-occ/input.json": {"sha256":"dbc1b8ff3b08f1f2104bc87b2256d3cc96f55b33e55e7de7df787e6d24dc951c", "meaning":"Actual occupied unshifted probe geometry and electronic settings"},
+    "g6_collision/runs/base-vac/input.json": {"sha256":"cf1c857949102458aff49dd840b30d0ea74f8bcec45596b6c413a03ab33127ed", "meaning":"Actual matched unshifted target-only removal geometry and electronic settings"},
+    "g6_collision/runs/base-occ/calculation/bo/host-reference.json": {"sha256":"9d4b396f92e4b18534d1769432abc1466ff4dfd89fee89428b5cfd5ae667b9f8", "meaning":"Occupied neutral host reference used in BO energy zero"},
+    "g6_collision/runs/base-vac/calculation/bo/host-reference.json": {"sha256":"29c840868fe5be09d489a69e03c28e05fcf7a702711e2a664d5654a23370f9af", "meaning":"Vacant neutral host reference used in BO energy zero"},
+    "g10_quantum_site/pd-vacancy-r4-six-D/native/reference.json": {"sha256":"0bda3d044fdb291542b0283e299bf1d0e93c3bb25642f0def6f11baf8a9ac888", "meaning":"Exact relaxed 63Pd+6D cage in 64-site fcc Pd, six D retained near vacancy; closest 1.966074631 Å, range through 3.28975 Å"},
+    "g10_quantum_site/pd-vacancy-r4-six-D-pair/native/reference.json": {"sha256":"0bda3d044fdb291542b0283e299bf1d0e93c3bb25642f0def6f11baf8a9ac888", "meaning":"Same cage bytes, pair D0/D3 native indices 63,66"},
+    "g10_quantum_site/pd-vacancy-r4-six-D-pair/replay/geometry-plan.json": {"sha256":"5e8d9653bad6f2bb54f1e578b84474bb16f33633a03d24e7936993013b399e60", "meaning":"Frozen vacancy quartet geometry, move only chosen D0 and D3 per matching control"},
+    "g10_quantum_site/pd-vacancy-r4-six-D-pair/pair.json": {"sha256":"427c259b5b7495f1c78bb2aadc95cd8e183cb8e3646e4a9868e11e64f98e7a18", "meaning":"Separate total AB and connected energies; shortest W=23.64 vs 24.54 meV k2/k3, all three rows nominal Pd/H PAW overlap"},
+    "g7_defect/capsule/curves/A_BO_pair.json": {"sha256":"90236dac2b0b8a1a5570cea00cb3d7c132e5b3898e44ec47ef40a6cead5a5610", "meaning":"Low-loading relaxed geometry without metal vacancy; BO probe quartet after frozen geometry"},
+    "g7_defect/capsule/curves/B_BO_pair.json": {"sha256":"e9d99da16b79c67f9abfbab5a525e8b53cc99e03fdde79e57f2d31472ad183cb", "meaning":"High-loading no-metal-vacancy comparison; inherited G6 baseline"},
+    "g7_defect/capsule/curves/C_BO_pair.json": {"sha256":"7df0896cb5047ef71e2929c922f5698ab75780381627023ccb197e8d0a2351e3", "meaning":"Low loading with one metal vacancy, not the six-D cage"},
+    "g7_defect/capsule/curves/D_BO_pair.json": {"sha256":"e30c60bbecfc9568e4dcd96d80672f1a69ebda20fb12407cb96bce84e8086573", "meaning":"High loading with one metal vacancy, not the six-D cage"},
+    "g7_defect/capsule/inputs.json": {"sha256":"943eeb8709f33be6f37924084d0c8f4beef90a59494cce25f635b0cf7100741f", "meaning":"Native specimen / occupied-vacant quartet settings"},
+    "g7_defect/capsule/manifest.json": {"sha256":"327b4ff931fe83a5e7410096c78e64a7385e6acbc8b7ce10608d876cf1369b8b", "meaning":"Bindings for individual G7 geometry and raw forces"},
+    "g10_quantum_site/bulk-refit-080/results/observables.json": {"sha256":"ab15b0f8e92429c7c352c8824c028e3279366d237bc747d228daad0ca1b7695b", "meaning":"300 K x=1 radial MSD values with D mass: 0.08159923 Å² isolated canonical, 0.08389190 Å² tagged P=32 graph at wide-quadratic. Compare radius from site (RMS 0.286/0.290 Å), not Cartesian or global minimum D–D. Tagged >0.8 Å unavailable, not zero."},
+    "g10_quantum_site/output/tables/PdD_300K_P16_coupled_position_band.csv": {"sha256":"9031203c96e1899e2fde95ad85fa99a7500b834ca06c72064615d4dc5bf308f8", "meaning":"Separate earlier reduced benchmark with radial position measure and support flags, not a measured total-PdD pair distribution"}
+  }
+}

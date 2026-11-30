@@ -1,0 +1,102 @@
+{
+  "case": "matched-Pd-vacancy-host",
+  "primitive_lateral_mesh_n": 3,
+  "frame": {
+    "file": "matched-Pd-vacancy-host.npz",
+    "sha256": "fcd4b0e62b99180a409c1d74d665791aa7fd57edbbf1708c7dd7141ead880001",
+    "bytes": 8537
+  },
+  "manifest_sha256": "b6bd984dca1abaf25b071314c65e0b5e1e0eb31f4d99aad3e0fea754db647e8a",
+  "stable_source_native_ids": [
+    1,
+    3,
+    8,
+    10,
+    15,
+    17,
+    22,
+    24,
+    57,
+    59,
+    64,
+    65,
+    70,
+    72,
+    76,
+    78,
+    112,
+    113,
+    119,
+    121,
+    126,
+    133,
+    135,
+    164,
+    166,
+    169,
+    170,
+    176,
+    178,
+    183,
+    185
+  ],
+  "calculator": {
+    "kmesh": [
+      3,
+      3,
+      3
+    ],
+    "gamma": true,
+    "occupations": {
+      "name": "methfessel-paxton",
+      "width": 0.1,
+      "order": 0
+    },
+    "nbands": 187,
+    "expected_electrons": 310,
+    "cutoff_eV": 500,
+    "xc": "PBE",
+    "charge": 0,
+    "spinpol": false,
+    "setups": {
+      "Pd": "10",
+      "H": "paw"
+    },
+    "symmetry": {
+      "point_group": false,
+      "time_reversal": true
+    },
+    "convergence": {
+      "energy": 1e-07,
+      "density": 1e-05,
+      "eigenstates": 4e-08,
+      "forces": 0.0002,
+      "bands": "occupied"
+    },
+    "maxiter": 150
+  },
+  "PAW": {
+    "Pd.10.PBE.gz": {
+      "file": "Pd.10.PBE.gz",
+      "sha256": "3c6cfd1de7e6d6815d58c9521b2bc7cec27ede8e83554ed1f0151f979761bbb4",
+      "bytes": 106793
+    },
+    "H.PBE.gz": {
+      "file": "H.PBE.gz",
+      "sha256": "3136ad73c02d471f99dd5f82e451b2061952970556a260d38b53b5020dc94ae7",
+      "bytes": 12501
+    }
+  },
+  "producer": [
+    {
+      "file": "reference_native.py",
+      "sha256": "c692ea1533c3d25ae4c81a88753111207422e3041d23dfbdb070f2e203490869",
+      "bytes": 5416
+    },
+    {
+      "file": "frames.py",
+      "sha256": "dae34e1ab105ae46c1c524fd258cda6c4a0a1467a330ac6088c66fae3af6383a",
+      "bytes": 3097
+    }
+  ]
+}

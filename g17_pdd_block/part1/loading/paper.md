@@ -1,0 +1,104 @@
+
+# Palladium deuteride across loading
+
+## Standfirst
+
+We filled palladium with deuterium from empty metal to one deuteron per palladium atom and ran each crystal under two different force laws. The lattice swells and the deuterium vibrations shift as loading climbs, while the two force laws part ways sharply.
+
+## Abstract
+
+Higher deuterium loading expands the periodic palladium host and shifts its vibrational spectrum. The size of both changes depends strongly on the interatomic force law. Twelve matched classical simulations compare the machine-learned ACE-D3 potential against the Zhou embedded-atom (EAM) potential with deuterium masses across six compositions, including a dilute two-deuteron cell and a 1% uniform palladium-vacancy cell. At D/Pd = 0.63, ACE-D3 gives a 4.05046 Å lattice parameter and a 39.38 meV summed deuterium optical peak at Γ. Zhou gives 4.19214 Å and 27.26 meV. Frozen first-principles calculations also show that nearby deuterium lowers the energy needed to remove a palladium atom by −0.884 eV and −0.822 eV at two PBE electronic meshes, compared with −0.762 eV in ACE-D3 and −2.108 eV in Zhou.
+
+## 01 The blocks | Six loadings and two force laws
+
+All twelve classical runs used LAMMPS with either the published Ngoipala ACE-D3 (`pace product`) potential or the Zhou Pd–H embedded-atom (`eam/alloy`) potential. Palladium carried mass 106.42 u and deuterium carried mass 2.01410177812 u (assigned to the potential's electronic H species). Both force laws started from the exact same initial atomic coordinates for each composition. Every atom moved inside a three-dimensionally periodic cubic supercell with fixed atom counts. Five compositions used 10×10×10 conventional face-centred cubic cells, while the dilute `deep` cell used an 18×18×18 supercell holding 23,328 palladium atoms and exactly two deuterons. Section 02 lists all six compositions and realised temperatures.
+
+Each trajectory began with energy minimisation, followed by 4 ps of isotropic zero-pressure NPT preparation (constant atom count, pressure and temperature) near 300 K and 4.096 ps of fixed-cell NVE production (constant atom count, volume and energy) at a 0.5 fs time step. Velocities were saved every 4 fs and positions every 0.05 ps. Spectral energy density (SED, the distribution of vibrational power across both wave vector and energy) came from unitary spatial transforms of mass-weighted velocities using initial site labels, four fcc reciprocal aliases and a single periodic Hann window. Velocity density of states (DOS) integrates SED over all wave vectors and velocity channels. Nearest-neighbour distances use the actual periodic cell.
+
+The separate frozen-vacancy quartet ran in GPAW 26.7.0 and ASE 3.29.0 using spin-paired PBE density functional theory, a 500 eV plane-wave cutoff, `Pd.10` and `H` PAW setups, 0.10 eV Gaussian smearing and 3×3×3 and 4×4×4 Γ-centred k-point meshes inside an 8.119375839 Å cubic cell. Atomic positions stayed frozen, and the energy balance uses the force-consistent electronic energy.
+
+## 02 Expansion | Loading expands the host differently in the two force laws
+
+Both force laws give nearly identical lattice parameters in pure and dilute palladium, then diverge strongly as loading rises. At x = 0.63, the Zhou preparation lattice parameter sits 0.14169 Å above ACE-D3. At x = 1, the gap reaches 0.19967 Å. Every value reports the free zero-pressure state produced by each force law rather than a cell constrained to a measured spacing.
+
+| Initial population | Pd / D atoms | Actual D/Pd | ACE-D3 a (Å) | Zhou-D a (Å) | ACE / Zhou NPT T (K) | ACE / Zhou NVE T (K) |
+|---|---:|---:|---:|---:|---:|---:|
+| x0 | 4000 / 0 | 0 | 3.898950 | 3.899438 | 299.93 / 299.79 | 302.56 / 303.37 |
+| deep | 23328 / 2 | 0.0000857339 | 3.898958 | 3.899520 | 300.12 / 299.98 | 297.82 / 299.64 |
+| near | 4000 / 53 | 0.01325 | 3.902559 | 3.905560 | 300.04 / 299.90 | 304.65 / 298.02 |
+| x063 | 4000 / 2520 | 0.63 | 4.050456 | 4.192142 | 300.04 / 300.05 | 300.51 / 304.96 |
+| uniform vacancy | 3960 / 2495 | 0.6300505 | 4.044686 | 4.182705 | 299.89 / 299.95 | 299.70 / 302.70 |
+| x1 | 4000 / 4000 | 1 | 4.123131 | 4.322798 | 299.99 / 300.12 | 296.93 / 297.02 |
+
+The reported lattice parameter a is the mean over the second half of the zero-pressure NPT preparation rather than the fixed NVE cell divided by its repeat count. NVE temperature is the measured kinetic temperature with three centre-of-mass degrees of freedom removed. Neither temperatures nor vibrational frequencies are rescaled to 300 K.
+
+Diffraction measurements offer nearby experimental reference points. The Risø foil study gives a = 3.895 Å for virgin palladium and a = 4.053 Å for β-PdD at an inferred composition of x = 0.67 to 0.70, measured in a cell held at or below 303.15 K without an exact reported specimen temperature. Schirber and Morosin measured β-PdD across 0.8 < x < 0.98 at 77 K and extrapolated a = 4.084 Å to x = 1. That figure is a 77 K extrapolation rather than a 300 K measurement at x = 1.
+
+[FIG lattice] Lattice parameter against deuterium loading. Mean lattice parameter over the second half of zero-pressure preparation for both force laws alongside measured reference values with their stated conditions.
+
+## 03 Vibrations | The full dispersion maps show the loading-dependent vibrational changes
+
+The dispersion atlas (Fig. 2) maps separate palladium and deuterium spectral energy densities across every composition and both force laws along five crystal paths: Γ–X `[100]`, the short X–U edge (equivalent to X–K), Γ–K `[110]`, Γ–L `[111]` and `[001]`. Fig. 3 shows the corresponding wave-vector-integrated velocity density of states including the high-energy tail.
+
+The summed deuterium optical peak at Γ (within 25 to 110 meV) at x = 0.63 sits at 39.3777 meV in ACE-D3 and 27.2615 meV in Zhou-D. The closest 295 K neutron measurement sits at 38.04 meV (at reduced wave-vector offset 0.00810 from Γ in the digitised redraw). The wave-vector-integrated deuterium DOS maximum in ACE-D3 lies higher at 43.4164 meV because it averages over the full Brillouin zone rather than Γ alone. At x = 1, the deuterium Γ optical peaks shift to 40.3874 meV in ACE-D3 and 25.2421 meV in Zhou-D. Fig. 4 places the two x = 0.63 force laws side by side at their own realised volumes and temperatures.
+
+Neutron dispersion points on PdD₀.₆₃ at 150 K and 295 K (digitised from the cited Rowe-data redraw) appear only alongside the x = 0.63 comparison. Their vertical error bars come from the redraw energy uncertainty (with a 0.5 meV digitisation allowance and a 0.01 r.l.u. wave-vector allowance) rather than measured phonon linewidths. The 4.096 ps Hann window gives 1.00968 meV energy bins and a 1.51453 meV equivalent-noise bandwidth, so spectral peak widths reflect finite-record resolution rather than fitted phonon lifetimes. Initial site labels remain fixed as deuterons hop and compositional disorder mixes wave vectors, so the maps record site-labelled velocity correlations rather than exact Bloch modes.
+
+[FIG atlas] Vibration maps across deuterium loading. Velocity power of palladium and deuterium along five crystal directions for each loading and force law. Neutron points for PdD₀.₆₃ appear only at x = 0.63.
+
+[FIG dos] Velocity density of states across loading. Species-resolved velocity density of states normalised to unit area for each composition and force law.
+
+[FIG x063] Deuterium vibration power at x = 0.63. Deuterium velocity power from Γ to X for ACE-D3 and Zhou-D on matched scales alongside measured neutron energies.
+
+## 04 Deuterium | D nearest distances retain a finite loading-dependent short-distance population
+
+Fig. 5 plots the full per-deuteron nearest-neighbour distance distributions across every loaded composition and both force laws.
+
+| Population | ACE / Zhou sampled minimum (Å) | ACE / Zhou directed counts strictly below 2 Å | D atom-frame exposure per law |
+|---|---:|---:|---:|
+| deep | 23.2805 / 22.9633 | 0 / 0 | 164 |
+| near | 2.21487 / 2.33765 | 0 / 0 | 4346 |
+| x063 | 1.69415 / 2.15595 | 148 / 0 | 206640 |
+| uniform vacancy | 1.73394 / 2.14338 | 262 / 0 | 204590 |
+| x1 | 1.82147 / 2.05817 | 72 / 0 | 328000 |
+
+Each nearest-neighbour entry is directed by tracked deuteron ID and binned on `[lo, hi)` intervals. A shared close pair can therefore contribute two entries, and successive frames remain correlated in time. The two-deuteron `deep` cell holds only one unordered pair, so both directed entries in each frame record the same distance. Zero counts below 2 Å reflect the finite sample rather than zero physical probability. These nearest-neighbour histograms are distinct from a density-normalised pair correlation function g(r), an encounter rate or a diffusion coefficient.
+
+The uniform-vacancy cell removes 40 of the 4,000 palladium atoms and has its own initial deuterium layout. It yields more sub-2 Å ACE-D3 samples (262) than the pristine x = 0.63 cell (148). Because the two runs differ in both quenched layout and realised state, that difference alone does not isolate a causal vacancy effect. Section 05 isolates the local energetic effect of deuterium on a palladium vacancy by holding every shared atomic coordinate fixed.
+
+[FIG nearest] Nearest deuterium neighbour distance across loading. Probability density of each deuteron's nearest-neighbour distance at each loading for both force laws. The marked line sits at 2 Å.
+
+## 05 Vacancy | Frozen deletion isolates a local D-induced energetic response
+
+A separate frozen quartet compares Pd₃₂D₂₀, Pd₃₁D₂₀, Pd₃₂ and Pd₃₁ at identical shared coordinates by removing the same palladium atom (ID 128). The balanced deletion contrast is
+
+`Δ_D E_delete = [E(Pd31D20) − E(Pd32D20)] − [E(Pd31) − E(Pd32)]`.
+
+A negative value means nearby deuterium lowers the energy cost of deleting that palladium atom in this frozen geometry. The quartet comes from a single 301.214 K ACE-D3 snapshot at parent composition D/Pd = 0.65625, with D/Pd = 20/32 inside the cut coupon.
+
+| Method | Frozen balanced contrast (eV) |
+|---|---:|
+| GPAW PBE, 3×3×3 electronic mesh | −0.883837 |
+| GPAW PBE, 4×4×4 electronic mesh | −0.822302 |
+| ACE-D3 | −0.762188 |
+| Zhou EAM | −2.107671 |
+
+Refining the PBE electronic mesh from 3×3×3 to 4×4×4 shifts the contrast by 0.061535 eV. ACE-D3 differs from the finer 4×4×4 PBE value by 0.060114 eV, whereas Zhou EAM differs by 1.285369 eV (more than twenty times as far). The DFT benchmark uses plain PBE while ACE-D3 was trained on PBE+D3. Fig. 6 also shows the signed radial force changes on neighbouring atoms upon deletion. All 12 first-shell palladium atoms experience an inward radial force change in both PBE meshes, while the five nearby deuterons show mixed signs. Bare-host radial force errors do not necessarily follow the same ranking as the loaded-cage contrast.
+
+Energy zeros differ across codes and species, so only the balanced same-method subtraction cancels them. This frozen quartet measures an unrelaxed local deletion response rather than a relaxed vacancy formation free energy, a segregation free energy or a hopping barrier.
+
+[FIG vacancy] Deuterium lowers the cost of removing a palladium atom. Balanced frozen deletion contrast on identical coordinates from first-principles PBE at two meshes, ACE-D3 and Zhou EAM.
+
+## 06 Limits | What the runs leave out
+
+1. **Quantum nuclear motion.** All trajectories here are classical. Deuterium zero-point spread and quantum anharmonic sampling can shift both the optical band and the short-distance tail.
+2. **Relaxed defects and long-time transport.** A frozen deletion and a 4.096 ps periodic trajectory omit equilibrium vacancy concentrations, relaxed trapping free energies and long-lag diffusion. Those processes govern whether local rearrangements persist and redistribute deuterium.
+3. **Electronic excitation and nuclear reactions.** Ground-state interatomic potentials omit nonthermal electronic screening, beam energy deposition, stopping and nuclear reaction products. These runs describe the unirradiated equilibrium material rather than an impact or heating mechanism.
+
+## References
+
+- X. W. Zhou et al., *An embedded-atom method interatomic potential for Pd–H alloys*, J. Mater. Res. 23, 704 (2008), [DOI:10.1557/JMR.2008.0090](https://doi.org/10.1557/JMR.2008.0090).
+- A. Ngoipala et al., *Advanced Materials*, [DOI:10.1002/adma.202410951](https://doi.org/10.1002/adma.202410951).
+- J. M. Rowe et al., *Lattice Dynamics of a Single Crystal of PdD₀.₆₃*, Phys. Rev. Lett. 33, 1297 (1974), [DOI:10.1103/PhysRevLett.33.1297](https://doi.org/10.1103/PhysRevLett.33.1297), digitised from [Mishra et al., Fig. S4(f)](https://arxiv.org/abs/2608.14949).
+- [Risø-M-2806](https://backend.orbit.dtu.dk/ws/portalfiles/portal/55831261/ris_m_2806.pdf).
+- J. E. Schirber and B. Morosin, *Phys. Rev. B* 12, 117 (1975), [DOI:10.1103/PhysRevB.12.117](https://doi.org/10.1103/PhysRevB.12.117).

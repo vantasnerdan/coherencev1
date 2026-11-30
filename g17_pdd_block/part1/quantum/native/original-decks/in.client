@@ -1,0 +1,17 @@
+units metal
+atom_style atomic
+boundary p p p
+atom_modify map array sort 0 0.0
+read_data ../gpu-returns/x063-ace-d3/thermal.data
+pair_style pace product chunksize 1024
+pair_coeff * * ../../potentials/pdH_D3.yaml Pd H
+mass 1 106.42
+mass 2 2.01410177812
+group isotope_witness id 1 2
+write_dump isotope_witness custom actual-client-masses.bin id type mass modify sort id
+neighbor 1.0 bin
+neigh_modify delay 0 every 1 check no
+thermo 1000
+thermo_style custom step atoms pe
+fix quantum all ipi g17-pimd-x063-ace-d3-P8-e3e79599dac9 32345 unix
+run 100000000

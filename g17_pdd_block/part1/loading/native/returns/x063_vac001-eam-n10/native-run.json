@@ -1,0 +1,99 @@
+{
+  "native_exit": 0,
+  "internal_wall_s": 25.38053423600013,
+  "ranks": 1,
+  "threads_per_rank": 1,
+  "scope": "Bounded genuine periodic finite-T record; equilibrium requires the actual diagnostics",
+  "completed": true,
+  "native_isotopes": {
+    "thermal.data": {
+      "source": "thermal.data",
+      "masses_amu": {
+        "1": 106.42,
+        "2": 2.01410177812
+      },
+      "populated_types": [
+        1,
+        2
+      ],
+      "D_present": true
+    },
+    "final.data": {
+      "source": "final.data",
+      "masses_amu": {
+        "1": 106.42,
+        "2": 2.01410177812
+      },
+      "populated_types": [
+        1,
+        2
+      ],
+      "D_present": true
+    }
+  },
+  "a_last_half_A": 4.182705183428119,
+  "T_last_half_K": 299.953125,
+  "p_last_half_GPa": -0.00010486175000000006,
+  "a_block_means_A": [
+    4.1558643564020805,
+    4.178722700624089,
+    4.186293184573875,
+    4.1842988975913835,
+    4.184127543830842,
+    4.18397902588479,
+    4.184218934249668,
+    4.18357530844081,
+    4.182967681074934,
+    4.183312469362918,
+    4.182215045110471,
+    4.182828606728847,
+    4.182880046263314,
+    4.181652773144703,
+    4.182723818578223,
+    4.183061027161542
+  ],
+  "stream": {
+    "native_normal_exit": true,
+    "source": "live native MD",
+    "retained_frames": 1024,
+    "segments": 1,
+    "first_step": 8,
+    "last_step": 8192,
+    "excluded_shared_native_steps": [
+      0
+    ],
+    "frame_dt_ps": 0.004,
+    "velocity_float32_component_absolute_roundoff_bound_A_ps": 4.132375729937656e-06,
+    "max_native_component_speed_A_ps": 69.32976021432172,
+    "segment_history": [
+      {
+        "first_step": 8,
+        "frames": 1024,
+        "path": "evidence/bulk/x063_vac001/n10-seed261128/eam/segments/velocity-0000.npy",
+        "retained": true
+      }
+    ],
+    "model_sha256": "bd816b2f8510b1642671afd0dd15bc4590df2fb6ed3cce585b3f9ca7ae06e7b5",
+    "physical_record_ps": 4.096,
+    "equilibrium_claim": "Requires the actual native thermal/production diagnostics; stream success alone is not equilibration"
+  },
+  "spatial": {
+    "D_atoms": 2495,
+    "coordinate_frames": 82,
+    "site_referenced_MSD_A2": 5.094160279866685,
+    "site_referenced_rms_A": 2.2570246520290125,
+    "centered_coordinate_rms_A": 0.8715668793767266,
+    "negative_variance_roundoff_A2": 0.0,
+    "nearest_denominator": "one nearest distance per D atom per coordinate frame; directed by distinct tracked atom ID",
+    "nearest_histogram_exposure": 204590,
+    "finite_nearest_observations": 204590,
+    "pbc": [
+      true,
+      true,
+      true
+    ],
+    "pair_denominator": "unordered D-D pairs within 0\u20136 Angstrom; first bin includes zero, other bins (lo,hi]; no density-derived g(r)",
+    "coordinate_interpretation": "native classical coordinate samples",
+    "zero_count_interpretation": "An observed zero is not a zero-probability or unobserved-tail bound"
+  }
+}
