@@ -1,4 +1,3 @@
-
 # Quantum deuterium in palladium
 
 ## Standfirst
@@ -57,9 +56,11 @@ That measurement provides experimental context rather than a matched bulk benchm
 
 ACE-D3 tracks first-principles PBE deuterium forces more closely than Zhou EAM on classical thermal configurations, though those configurations do not measure force errors on quantum ring-polymer beads. Across two frozen 300 K classical Pd₃₂D₂₀ snapshots, the deuterium Cartesian force root-mean-square (RMS) error against the finer 4×4×4 (k4) PBE mesh is 0.0226 eV/Å in ACE-D3 compared with 0.1068 eV/Å in Zhou EAM. At x = 1 the same deuterium force error is 0.0319 eV/Å in ACE-D3 compared with 0.1652 eV/Å in Zhou EAM. Refining PBE from the 3×3×3 (k3) mesh to the 4×4×4 (k4) mesh shifts those same-frame deuterium forces by 0.0074 eV/Å in Pd₃₂D₂₀ and 0.0095 eV/Å at x = 1, leaving the model ranking unchanged. Classical snapshots do not sample bead displacements around a ring centroid or establish force accuracy at the close D–D configurations seen in the quantum record.
 
-Local force curvature shapes quantum nuclear spread differently from how a static barrier shapes dilute hopping. The eight-bead ring radius of 0.1353 Å probes restoring forces inside occupied cages, so shifts in local well curvature can change imaginary-time spreading even when a force law matches PBE on ordinary thermal forces. Energies on identical constrained dilute Pd₂₇D geometries already differ by tens of meV across the tetrahedral region. Testing force transfer directly onto the eight-bead record requires first-principles force checks on sampled centroid and bead configurations separating inner-cage displacements from close D–D pairs. Neither classical thermal force parity nor the dilute hopping path implies a quantum enhancement of transport or collision rates.
+Close agreement on classical thermal forces does not guarantee accurate site energies or restoring forces for quantum sampling. In the separate single-deuteron Pd₂₇D cell, PBE on a 2×2×2 (k2) mesh places the tetrahedral (T) minimum about 73 meV above the octahedral (O) minima. That ordering holds when the frozen k2 geometries are re-evaluated on the finer 3×3×3 (k3) mesh. ACE-D3 places the tetrahedral minimum about 10 meV below the octahedral minimum both on its own relaxed path and on those same PBE k2 coordinates. That mismatch identifies a site-energy bias between dilute wells rather than an error bar on the eight-bead (P8) ring radius of 0.1353 Å in loaded PdD₀.₆₃. The ring radius probes local restoring forces inside occupied cages while dilute hopping barriers probe passage between sites. A direct test of ACE-D3 for the eight-bead run requires first-principles force checks on sampled centroid and bead configurations separating inner-cage motion from close D–D pairs. Neither benchmark measures a quantum transport or collision rate.
 
 [FIG parity] Forces against first principles. Each Cartesian force component from ACE-D3 and Zhou EAM plotted against PBE on the same two 300 K classical snapshots at each loading using the finer 4×4×4 PBE mesh. Choose a loading.
+
+[FIG hop-common] Energy along the hop on shared geometries. Energy of one deuteron at the same five relaxed PBE geometries along the octahedral to tetrahedral to octahedral path (two wells, the tetrahedral site and the two passes) scored with first-principles PBE, ACE-D3 and Zhou EAM. Each is referenced to its own first octahedral site.
 
 ## 06 Limits | What the run leaves out
 

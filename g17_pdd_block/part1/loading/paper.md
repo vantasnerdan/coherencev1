@@ -1,4 +1,3 @@
-
 # Palladium deuteride across loading
 
 ## Standfirst
@@ -113,13 +112,13 @@ ACE-D3 gives smaller thermal force errors than Zhou EAM for every species and lo
 
 All frozen configurations come from classical ACE-D3 NVT trajectories, testing both force laws on the same atomic coordinates rather than separate equilibrium ensembles.
 
-The two-frame energy difference at x = 0.625 is more sensitive to the electronic k-point mesh than the force ranking. The within-composition energy change from snapshot 1 to snapshot 2 (s2 − s1) is −0.067 eV in ACE-D3 and −0.127 eV in Zhou EAM. The PBE electronic free-energy change moves from −0.094 eV at k3 to −0.129 eV at k4. The PBE extrapolated-energy change moves from −0.094 eV to −0.133 eV. Under either energy convention, ACE-D3 lies closer to PBE at k3 and Zhou EAM lies closer at k4. At x = 0 and x = 1, ACE-D3 stays closer on both meshes for these two-frame differences. The result at x = 0.625 remains sensitive to the electronic mesh. Comparing absolute energy zeros cannot replace these within-method energy differences.
+The force ranking does not carry over to every energy difference. At x = 0.625 the within-composition energy change from snapshot 1 to snapshot 2 (s2 − s1) is −0.067 eV in ACE-D3 and −0.127 eV in Zhou EAM. The PBE electronic free-energy change moves from −0.094 eV at k3 to −0.129 eV at k4 and −0.118 eV on the finer 5×5×5 (k5) mesh. Its extrapolated-energy change at k5 is −0.120 eV. Under both energy conventions, Zhou EAM lies closer to PBE on this pair at k4 and k5. At k5 the absolute differences from PBE are 8.8 meV (free) and 7.2 meV (extrapolated) in Zhou EAM compared with 51.3 meV and 52.9 meV in ACE-D3. ACE-D3 lies closer at k3 on this pair and at both k3 and k4 on the x = 0 and x = 1 pairs. The k5 check covers only x = 0.625. These values compare snapshot differences within each method rather than ranking absolute energy zeros or energies across all Pd–D configurations.
 
-Periodic ACE-D3 shows sustained deuterium tracer motion at x = 0.63 that goes beyond a single dilute hop. The 40.096 ps PdD₀.₆₃ trajectory near 302 K yields 5.24 × 10⁻⁷ cm²/s over the 5 to 10 ps lag window, with 4.94 × 10⁻⁷ cm²/s in the first 20 ps half and 5.51 × 10⁻⁷ cm²/s in the final 20 ps half. Relaxed climbing-image paths in dilute Pd₂₇D give similar hopping barriers of 0.147 eV in ACE-D3 and 0.137 eV in Zhou EAM, yet the tetrahedral intermediate lies below the octahedral ends in ACE-D3 and above them in Zhou EAM. Static dilute barriers and site preferences alone do not determine the net tracer rate at x = 0.63, where site occupancy, correlated returns and the expanded host volume shape how hops accumulate into displacement.
+Measured tracer motion and a static dilute hop probe different observables. The 40.096 ps periodic ACE-D3 PdD₀.₆₃ trajectory near 302 K yields 5.24 × 10⁻⁷ cm²/s over the 5 to 10 ps lag window, with 4.94 × 10⁻⁷ cm²/s in the first 20 ps half and 5.51 × 10⁻⁷ cm²/s in the final 20 ps half. In the separate single-deuteron Pd₂₇D cell, relaxed barriers are 0.206 eV in PBE on a 2×2×2 (k2) mesh, 0.147 eV in ACE-D3 and 0.137 eV in Zhou EAM. Re-evaluating the frozen PBE k2 landmarks on the 3×3×3 (k3) mesh gives 0.198 eV. ACE-D3 places the dilute tetrahedral well about 10 meV below the octahedral site while PBE places it 73 meV above the octahedral site, and scoring identical PBE wells preserves that disagreement. The static dilute path diagnoses a site-energy bias rather than setting its size or kinetic effect in the loaded tracer run, where site occupancy and correlated returns shape net displacement.
 
 [FIG parity] Forces against first principles. Each Cartesian force component from ACE-D3 and Zhou EAM plotted against PBE on the same two 300 K snapshots at each loading using the finer 4×4×4 PBE mesh. Choose a loading.
 
-[FIG hop-neb] Each potential's own relaxed hop. Energy along the separately relaxed climbing-image path that ACE-D3 and Zhou EAM each find for one deuteron in Pd₂₇D.
+[FIG hop-neb] Each force law's own relaxed hop. Energy along the separately relaxed climbing-image path that PBE, ACE-D3 and Zhou EAM each find for one deuteron in Pd₂₇D. Unconnected markers show PBE on the finer 3×3×3 mesh at the same PBE geometries.
 
 ## 08 Limits | What the runs leave out
 
