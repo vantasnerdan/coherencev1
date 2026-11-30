@@ -1,0 +1,1 @@
+mpiexec --cpu-set 0\,1\,2\,3 --bind-to core -n 4 <env>/bin/python -u -m gpaw python -- hop_neb.py run --input hop-input.json --input-sha256 f54fa1fff029562646e8636ed63a8271e8c3331107c30a31e883bb2aeb30d49c --source g14 --model pbe --paw <paw> --steps 16 --fmax 0.015 --output pbe-k2 

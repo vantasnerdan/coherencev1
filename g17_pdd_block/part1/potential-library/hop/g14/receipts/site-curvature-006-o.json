@@ -1,0 +1,207 @@
+{
+  "schema": "g14-cubic-site-curvature-v1",
+  "site": "O",
+  "calculator": {
+    "expected_electrons": 271,
+    "cutoff_eV": 500,
+    "kmesh": [
+      2,
+      2,
+      2
+    ],
+    "gamma": true,
+    "xc": "PBE",
+    "convergence": {
+      "energy": 1e-06,
+      "density": 1e-05,
+      "forces": 0.0001,
+      "eigenstates": 4e-08,
+      "bands": "occupied"
+    },
+    "setups": {
+      "Pd": "10",
+      "H": "paw"
+    },
+    "charge": 0,
+    "spinpol": false,
+    "eigensolver": "davidson",
+    "symmetry": {
+      "point_group": false,
+      "time_reversal": false
+    },
+    "smear_eV": 0.1,
+    "maxiter": 175,
+    "nbands": 159
+  },
+  "source_reference": {
+    "path": "native/r3-m2-tetra-0000/image.json",
+    "bytes": 16307,
+    "sha256": "1bb93218730bc46e66f7b60794c47a1cfd766dd393c517ea20bc823dee5b5e01"
+  },
+  "probe_sources": [
+    {
+      "path": "native/control-006-o-100-m04/probe.json",
+      "sha256": "b3967d4e299a61bb6934373f01a7aaf697fc50072fa1b43b958a087041287abc",
+      "bytes": 16620
+    },
+    {
+      "path": "native/control-006-o-100-p04/probe.json",
+      "sha256": "78bd532bdcf5d97838e509fa7b71d76bfff2ef840bf3673ca9a6202bacc28d99",
+      "bytes": 16613
+    },
+    {
+      "path": "native/control-006-o-100-m02/probe.json",
+      "sha256": "5e926f9b6e847d73aee373463124e6319d788755d352114578bce498bbfaa3e6",
+      "bytes": 16615
+    },
+    {
+      "path": "native/control-006-o-100-p02/probe.json",
+      "sha256": "da573cb17e58ada1e349d1d2ba57adeea62441a17c879aed614c0acb1e6c6c5c",
+      "bytes": 16606
+    }
+  ],
+  "symmetry": {
+    "cycle_xyz": {
+      "max_Pd_image_error_A": 1.7911720468826703e-13,
+      "max_k_fractional_error": 5.0667693926327615e-18
+    },
+    "twofold_x": {
+      "max_Pd_image_error_A": 8.409154425675162e-08,
+      "max_k_fractional_error": 5.0667693926327615e-18
+    }
+  },
+  "signed_D_force_pairs_eV_A": [
+    [
+      [
+        0.019431184936773493,
+        4.747297716030271e-07,
+        4.7472955427156007e-07
+      ],
+      [
+        -0.019431184840584065,
+        -4.747300399774149e-07,
+        -4.7472970318009053e-07
+      ]
+    ],
+    [
+      [
+        0.009460740676858988,
+        2.5261130628611345e-07,
+        2.526113943404504e-07
+      ],
+      [
+        -0.009460740675593084,
+        -2.5261105589949806e-07,
+        -2.526112484225397e-07
+      ]
+    ]
+  ],
+  "measured_force_slopes_eV_A2": [
+    [
+      0.4857796222169695,
+      1.1868247644755524e-05,
+      1.1868240718145631e-05
+    ],
+    [
+      0.4730370338113018,
+      1.2630559054640286e-05,
+      1.2630566069074753e-05
+    ]
+  ],
+  "largest_off_axis_force_slope_eV_A2": 1.786231287538146e-05,
+  "nested_even_energy_curvature_eV_A2": 0.4726850220511854,
+  "curvature": {
+    "steps_A": [
+      0.04,
+      0.02
+    ],
+    "per_step": [
+      {
+        "max_antisymmetry_eV_A2": 0.0,
+        "longitudinal_eV_A2": 0.4857796222169695,
+        "transverse_eV_A2": [
+          0.4857796222169695,
+          0.4857796222169695
+        ],
+        "projected_3d_eigenvalues_eV_A2": [
+          0.4857796222169695,
+          0.4857796222169695,
+          0.4857796222169695
+        ],
+        "longitudinal_transverse_mixing_eV_A2": 0.0,
+        "symmetry_inferred_hessian_eV_A2": [
+          [
+            0.4857796222169695,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4857796222169695,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.4857796222169695
+          ]
+        ]
+      },
+      {
+        "max_antisymmetry_eV_A2": 0.0,
+        "longitudinal_eV_A2": 0.4730370338113018,
+        "transverse_eV_A2": [
+          0.4730370338113018,
+          0.4730370338113018
+        ],
+        "projected_3d_eigenvalues_eV_A2": [
+          0.4730370338113018,
+          0.4730370338113018,
+          0.4730370338113018
+        ],
+        "longitudinal_transverse_mixing_eV_A2": 0.0,
+        "symmetry_inferred_hessian_eV_A2": [
+          [
+            0.4730370338113018,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4730370338113018,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.4730370338113018
+          ]
+        ]
+      }
+    ],
+    "transverse_shift_eV_A2": [
+      0.01274258840566772,
+      0.01274258840566772
+    ],
+    "transverse_settled": [
+      true,
+      true
+    ],
+    "transverse_mode_ZPE_eV": {
+      "H": [
+        0.022147332220681725,
+        0.022147332220681725
+      ],
+      "D": [
+        0.015666546946342803,
+        0.015666546946342803
+      ],
+      "T": [
+        0.012802499692794471,
+        0.012802499692794471
+      ]
+    }
+  },
+  "isotropic_curvature_resolved": true,
+  "classification": "local_minimum"
+}

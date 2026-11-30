@@ -1,0 +1,5 @@
+/usr/bin/timeout -k 30s 65m /usr/bin/time -f wall=%e\ sec\ peakrss=%M\ KiB /usr/bin/taskset -c 4\,5\,6\,7\,8\,9 mpiexec --bind-to none -n 6 <env>/bin/python -u -m gpaw python -- <run>/pkt/thermal_native.py gpaw --mesh 3 --cores 4\,5\,6\,7\,8\,9 --paw <paw> --frame thermal-input/x1/s2.json --frame-id x1-s2 --frame-sha256 26a0255caa04ef2c93f81fd0ee7b936e58f5a53552073dbb5bffc71f6ac742e8 --output thermal-dft/k3/x1-s2 
+G17_POINT_START x1-s2 k3
+G17_POINT_DONE x1-s2 k3 f3ecf771e9c9019c1034e45f41dfa1cb9971aed6a3cad5e225e9a0ff19787ffd
+wall=1031.56 sec peakrss=840664 KiB
+G17_POINT_EXIT x1-s2 k3 rc=0
