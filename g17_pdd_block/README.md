@@ -16,11 +16,13 @@ Part 1 is written up as three papers. Each has its own directory under `part1/`.
 
 **Potentials.** ACE-D3 (Ngoipala et al., Advanced Materials, doi 10.1002/adma.202410951) is the main potential. Zhou et al. 2008 (doi 10.1557/JMR.2008.0090) is the fast comparator used for the five-million-atom column. Both run with the deuterium mass.
 
+**Deuterium diffusion with ACE-D3** (`part1/loading/x063-transport/`). A 36 ps continuation of the x = 0.63 block, 40.1 ps in all, gives a classical tracer diffusivity of 5.24 × 10⁻⁷ cm²/s near 302 K (4.94 and 5.51 × 10⁻⁷ in the two 20 ps halves). That is about a ninth of the Zhou column's 4.79 × 10⁻⁶ and close to the Gorsky value of 5.73 × 10⁻⁷ for dilute deuterium in palladium at 299 K. Neither comparison is matched: loading, geometry and observable differ. The lead reran the readout from the original positions and the continuation return. The lag curve reproduces byte for byte and the fit files to within 1e-12. The continuation return (`g17-x063-ace-diffusion-continuation-return.tar.gz`, SHA-256 fcb9f426…2f83) stays outside the repository.
+
 **Still running for Part 1.** Two pieces feed the papers' sections on the potential:
 - forces from ACE-D3, Zhou and GPAW on matched 300 K snapshots at three loadings;
 - the deuterium hop barrier from octahedral to tetrahedral site in all three.
 
-A 36 ps continuation of the ACE-D3 block at x = 0.63 measures deuterium diffusion with the main potential. Each lands here as its own commit.
+Each lands here as its own commit.
 
 ## How the lead checked Part 1
 

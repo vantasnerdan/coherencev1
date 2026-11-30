@@ -1,0 +1,228 @@
+{
+  "original_asset": "812399715",
+  "original_positions_sha256": "3bdf567c11c6ca12553066e9a8f1b818217edad6bb50a64ac32c04359f1c5378",
+  "continuation_asset": "812622581",
+  "continuation_archive_sha256": "fcb9f42616f212638f093ac73210da103ecc5557e8bb5e76aeccfe17a95f2f83",
+  "continuation_member_sha256": {
+    "in.x063-ace-diffusion": "948d6fbf8f6102c60ba827901048c2e911695f336310f6139438ce63316fdbf8",
+    "endpoint-step.txt": "7613d0715ac2233777d071a316d3a2145037c472c83cecfc4675d7e3d0b96f99",
+    "endpoint-position.bin": "6422d189fe7ab9afdb1ce16399051fb022a017a9851ccfc918f34761e1fc3de6",
+    "continuation-positions.bin": "0168ee941cf31a89b2c5a922e933bb7337743771188d001e1fbe1ca0918a0204",
+    "lammps.log": "fb914020536dff1e09c9f4e602ba5b1059764d92e83f3c14861575e426b9d030",
+    "entry-position.bin": "129f7f35cf182c89393197fff16c9f4621f1b76ce8000f554d5b5f114314dd1c"
+  },
+  "trajectory": {
+    "row_counts": {
+      "original": 82,
+      "continuation": 720,
+      "total": 802
+    },
+    "native_grid_steps": [
+      0,
+      80100,
+      100
+    ],
+    "coordinate_interval_ps": 0.05,
+    "last_coordinate_sample_ps": 40.05,
+    "attained_step": 80192,
+    "attained_time_ps": 40.096,
+    "restart_step": 8192,
+    "excluded_off_grid_steps": [
+      8192,
+      80192
+    ],
+    "cell_A": [
+      40.511038808301194,
+      40.511038808301194,
+      40.511038808301194
+    ],
+    "Pd_count": 4000,
+    "D_count": 2520,
+    "max_abs_cartesian_increments_A": {
+      "original_wrapped_A": 1.3632157701473595,
+      "continuation_unwrapped_A": 1.5146421157497443,
+      "last_original_to_restart_A": 1.0265700345426394,
+      "restart_to_first_continuation_A": 0.2048779296992791,
+      "last_sample_to_endpoint_A": 1.086942197233654
+    },
+    "Pd_COM_drift_xyz_A": [
+      -0.00010578940741723386,
+      0.00044410840596498247,
+      -8.303927619834894e-05
+    ]
+  },
+  "thermo_continuation": {
+    "rows": 722,
+    "first_step": 8192,
+    "last_step": 80192,
+    "sampled_total_T_mean_K": 301.77304238227146,
+    "sampled_total_T_minmax_K": [
+      296.42452,
+      308.67071
+    ],
+    "sampled_total_E_span_eV_in_printed_precision": 0.005000000001018634
+  },
+  "same_segment_endpoint_window_ps": {
+    "all": [
+      0.0,
+      40.050000000000004
+    ],
+    "early": [
+      0.0,
+      20.0
+    ],
+    "late": [
+      20.0,
+      40.0
+    ]
+  },
+  "estimator": "D displacement after removing the instantaneous equal-mass Pd COM; both endpoints within each specified time segment",
+  "slope_scope": "free-intercept fits at all stored lags within the named window; slope/6 is descriptive until lag and origin stability are established",
+  "correlation": "Atoms and overlapping time origins are not independent observations; early/late contrasts are descriptive.",
+  "fits": [
+    {
+      "segment": "all",
+      "fit_lag_ps": [
+        2,
+        5
+      ],
+      "origin_count_at_hi": 702,
+      "MSD_slope_xyz_A2_per_ps": [
+        0.010833353002422134,
+        0.01084770874084916,
+        0.010759268189994203
+      ],
+      "MSD_slope_3d_A2_per_ps": 0.0324403299332655,
+      "intercept_3d_A2": 0.2151764314932352,
+      "trace_slope_over_six_cm2_per_s": 5.406721655544251e-07
+    },
+    {
+      "segment": "all",
+      "fit_lag_ps": [
+        5,
+        10
+      ],
+      "origin_count_at_hi": 602,
+      "MSD_slope_xyz_A2_per_ps": [
+        0.010521084101311104,
+        0.010507794882859443,
+        0.010387496288327474
+      ],
+      "MSD_slope_3d_A2_per_ps": 0.03141637527249803,
+      "intercept_3d_A2": 0.22013563746783546,
+      "trace_slope_over_six_cm2_per_s": 5.236062545416338e-07
+    },
+    {
+      "segment": "all",
+      "fit_lag_ps": [
+        10,
+        15
+      ],
+      "origin_count_at_hi": 502,
+      "MSD_slope_xyz_A2_per_ps": [
+        0.01001512528273064,
+        0.010287543183432685,
+        0.01026308695382495
+      ],
+      "MSD_slope_3d_A2_per_ps": 0.03056575541998827,
+      "intercept_3d_A2": 0.22973585961547954,
+      "trace_slope_over_six_cm2_per_s": 5.094292569998045e-07
+    },
+    {
+      "segment": "early",
+      "fit_lag_ps": [
+        2,
+        5
+      ],
+      "origin_count_at_hi": 301,
+      "MSD_slope_xyz_A2_per_ps": [
+        0.011165098520523102,
+        0.00999738062516976,
+        0.011384223942349869
+      ],
+      "MSD_slope_3d_A2_per_ps": 0.032546703088042736,
+      "intercept_3d_A2": 0.21571591340817772,
+      "trace_slope_over_six_cm2_per_s": 5.42445051467379e-07
+    },
+    {
+      "segment": "early",
+      "fit_lag_ps": [
+        5,
+        10
+      ],
+      "origin_count_at_hi": 201,
+      "MSD_slope_xyz_A2_per_ps": [
+        0.01078501130665884,
+        0.008302345654871007,
+        0.010557702985583325
+      ],
+      "MSD_slope_3d_A2_per_ps": 0.029645059947113167,
+      "intercept_3d_A2": 0.23070000944295882,
+      "trace_slope_over_six_cm2_per_s": 4.940843324518861e-07
+    },
+    {
+      "segment": "early",
+      "fit_lag_ps": [
+        10,
+        15
+      ],
+      "origin_count_at_hi": 101,
+      "MSD_slope_xyz_A2_per_ps": [
+        0.010791162331432132,
+        0.009336039957923273,
+        0.01103974257542724
+      ],
+      "MSD_slope_3d_A2_per_ps": 0.03116694486478264,
+      "intercept_3d_A2": 0.21419594450062088,
+      "trace_slope_over_six_cm2_per_s": 5.194490810797107e-07
+    },
+    {
+      "segment": "late",
+      "fit_lag_ps": [
+        2,
+        5
+      ],
+      "origin_count_at_hi": 301,
+      "MSD_slope_xyz_A2_per_ps": [
+        0.011087827641705574,
+        0.011413438259663695,
+        0.010741311575023433
+      ],
+      "MSD_slope_3d_A2_per_ps": 0.03324257747639269,
+      "intercept_3d_A2": 0.21412683572066205,
+      "trace_slope_over_six_cm2_per_s": 5.540429579398782e-07
+    },
+    {
+      "segment": "late",
+      "fit_lag_ps": [
+        5,
+        10
+      ],
+      "origin_count_at_hi": 201,
+      "MSD_slope_xyz_A2_per_ps": [
+        0.011236150696602373,
+        0.011321871499911693,
+        0.010511558121111948
+      ],
+      "MSD_slope_3d_A2_per_ps": 0.03306958031762601,
+      "intercept_3d_A2": 0.21520762508337052,
+      "trace_slope_over_six_cm2_per_s": 5.511596719604336e-07
+    },
+    {
+      "segment": "late",
+      "fit_lag_ps": [
+        10,
+        15
+      ],
+      "origin_count_at_hi": 101,
+      "MSD_slope_xyz_A2_per_ps": [
+        0.009946754893256146,
+        0.010405433376469242,
+        0.010642006942879105
+      ],
+      "MSD_slope_3d_A2_per_ps": 0.030994195212604488,
+      "intercept_3d_A2": 0.2369857935438765,
+      "trace_slope_over_six_cm2_per_s": 5.165699202100749e-07
+    }
+  ]
+}

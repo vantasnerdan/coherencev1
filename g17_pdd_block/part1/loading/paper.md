@@ -89,7 +89,17 @@ Energy zeros differ across codes and species, so only the balanced same-method s
 
 [FIG vacancy] Deuterium lowers the cost of removing a palladium atom. Balanced frozen deletion contrast on identical coordinates from first-principles PBE at two meshes, ACE-D3 and Zhou EAM.
 
-## 06 Limits | What the runs leave out
+## 06 Transport | Deuterium diffusion with the ACE potential
+
+Deuterium displacement continues to grow well beyond local cage motion. Mean-square displacement relative to the moving palladium host across the 40.096 ps classical ACE-D3 trajectory rises from 0.377 Å² at a 5 ps lag to 0.535 Å² at 10 ps and 0.689 Å² at 15 ps. A free-intercept fit over 5 to 10 ps gives a three-dimensional slope of 0.03142 Å²/ps, corresponding to a tracer diffusivity of 5.24 × 10⁻⁷ cm²/s (5.24 × 10⁻¹¹ m²/s). Fits with both endpoints inside the first 20 ps give 4.94 × 10⁻⁷ cm²/s and fits inside the final 20 ps give 5.51 × 10⁻⁷ cm²/s. Pooled fits over 2 to 5 ps and 10 to 15 ps give 5.41 × 10⁻⁷ cm²/s and 5.09 × 10⁻⁷ cm²/s. That sustained positive slope across lags and time halves supports a finite-window tracer estimate. Because samples share atoms and overlapping time origins, the remaining spread describes run variation rather than an independent confidence interval or long-time convergence.
+
+The run continued the same 4,000 palladium and 2,520 deuterium periodic ACE-D3 trajectory in NVE without reseeding out to step 80,192 at 0.5 fs per step. The fixed cubic cell kept its 40.511 Å edge and the continuation averaged a global kinetic temperature of 301.8 K. Joining the 82 original frames and 720 continuation frames produced a uniform 0.05 ps coordinate record spanning 0 to 40.05 ps. Each deuterium displacement was unwrapped and measured relative to the instantaneous palladium centre of mass. Squared displacements were averaged across deuterium atoms and time origins, fitted with a free intercept to separate the cage-motion offset and summed over all three Cartesian axes before dividing by six. This classical tracer calculation does not measure a quantum or chemical diffusion coefficient.
+
+This ACE-D3 tracer estimate of 5.24 × 10⁻⁷ cm²/s in periodic PdD₀.₆₃ near 302 K sits close to the Gorsky concentration-relaxation value of 5.73 × 10⁻⁷ cm²/s at 299 K in dilute polycrystalline palladium (0.2 to 0.6 at.% D). It sits below the 4.79 × 10⁻⁶ cm²/s Zhou tracer estimate in the depth-graded column (mean D/Pd = 0.00807). Neither comparison is matched. The Gorsky experiment measures a different transport observable in dilute polycrystalline metal, while the Zhou column changes loading, geometry and boundaries alongside the force law.
+
+[FIG transport] Deuterium mean-square displacement against time lag. Displacement relative to the moving palladium frame across the full 40 ps record and its two 20 ps halves. The dashed line shows the 5 to 10 ps fit and the shaded band marks its window. Time origins overlap across the trajectory rather than forming independent samples.
+
+## 07 Limits | What the runs leave out
 
 1. **Quantum nuclear motion.** All trajectories here are classical. Deuterium zero-point spread and quantum anharmonic sampling can shift both the optical band and the short-distance tail.
 2. **Relaxed defects and long-time transport.** A frozen deletion and a 4.096 ps periodic trajectory omit equilibrium vacancy concentrations, relaxed trapping free energies and long-lag diffusion. Those processes govern whether local rearrangements persist and redistribute deuterium.
