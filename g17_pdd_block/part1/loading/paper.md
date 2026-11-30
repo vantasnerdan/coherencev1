@@ -101,11 +101,23 @@ This ACE-D3 tracer estimate of 5.24 × 10⁻⁷ cm²/s in periodic PdD₀.₆₃
 
 ## 07 The potential | Comparing the force laws on the same atoms
 
-ACE-D3 gives smaller thermal force errors than Zhou EAM on every matched snapshot. Against k3 PBE on the first frame at each loading, palladium Cartesian force root-mean-square (RMS) errors in ACE-D3 are 0.024 eV/Å at x = 0, 0.044 eV/Å at x = 0.625 and 0.048 eV/Å at x = 1. Zhou EAM gives 0.208, 0.245 and 0.238 eV/Å on the same palladium components. Deuterium force RMS errors at x = 0.625 and x = 1 are 0.021 and 0.032 eV/Å in ACE-D3 compared with 0.070 and 0.152 eV/Å in Zhou EAM. On the Pd₃₂D₂₀ snapshot evaluated with the finer k4 mesh, ACE-D3 gives 0.0486 eV/Å on palladium and 0.0219 eV/Å on deuterium, while Zhou EAM gives 0.2507 eV/Å on palladium and 0.0702 eV/Å on deuterium. Refining PBE from k3 to k4 shifts those same palladium and deuterium force components by 0.0155 and 0.00738 eV/Å. All frozen 300 K snapshots come from classical ACE-D3 NVT trajectories, comparing both force laws on identical atomic coordinates rather than separate equilibrium ensembles. Because absolute energy zeros differ across methods, relative energies track changes between snapshots (s1 to s2) at one composition within a single method, mesh and electronic-energy convention.
+ACE-D3 gives smaller thermal force errors than Zhou EAM for every species and loading on both PBE electronic k-point meshes. Pooling equal-weight Cartesian force residuals across two frozen 300 K snapshots at each loading gives the root-mean-square (RMS) errors below against the finer 4×4×4 (k4) mesh. The same-frame shift from the 3×3×3 (k3) mesh to the k4 mesh measures observed mesh sensitivity rather than an error bound.
+
+| D/Pd | Species | ACE-D3 RMS (eV/Å) | Zhou RMS (eV/Å) | PBE k3→k4 RMS change (eV/Å) |
+|---:|:---|---:|---:|---:|
+| 0 | Pd | 0.0292 | 0.2259 | 0.0142 |
+| 0.625 | Pd | 0.0510 | 0.2672 | 0.0146 |
+| 0.625 | D | 0.0226 | 0.1068 | 0.0074 |
+| 1 | Pd | 0.0431 | 0.2139 | 0.0119 |
+| 1 | D | 0.0319 | 0.1652 | 0.0095 |
+
+All frozen configurations come from classical ACE-D3 NVT trajectories, testing both force laws on the same atomic coordinates rather than separate equilibrium ensembles.
+
+The two-frame energy difference at x = 0.625 is more sensitive to the electronic k-point mesh than the force ranking. The within-composition energy change from snapshot 1 to snapshot 2 (s2 − s1) is −0.067 eV in ACE-D3 and −0.127 eV in Zhou EAM. The PBE electronic free-energy change moves from −0.094 eV at k3 to −0.129 eV at k4. The PBE extrapolated-energy change moves from −0.094 eV to −0.133 eV. Under either energy convention, ACE-D3 lies closer to PBE at k3 and Zhou EAM lies closer at k4. At x = 0 and x = 1, ACE-D3 stays closer on both meshes for these two-frame differences. The result at x = 0.625 remains sensitive to the electronic mesh. Comparing absolute energy zeros cannot replace these within-method energy differences.
 
 Periodic ACE-D3 shows sustained deuterium tracer motion at x = 0.63 that goes beyond a single dilute hop. The 40.096 ps PdD₀.₆₃ trajectory near 302 K yields 5.24 × 10⁻⁷ cm²/s over the 5 to 10 ps lag window, with 4.94 × 10⁻⁷ cm²/s in the first 20 ps half and 5.51 × 10⁻⁷ cm²/s in the final 20 ps half. Relaxed climbing-image paths in dilute Pd₂₇D give similar hopping barriers of 0.147 eV in ACE-D3 and 0.137 eV in Zhou EAM, yet the tetrahedral intermediate lies below the octahedral ends in ACE-D3 and above them in Zhou EAM. Static dilute barriers and site preferences alone do not determine the net tracer rate at x = 0.63, where site occupancy, correlated returns and the expanded host volume shape how hops accumulate into displacement.
 
-[FIG parity] Forces against first principles. Each Cartesian force component from ACE-D3 and Zhou EAM plotted against PBE on the same 300 K snapshots. Choose a loading.
+[FIG parity] Forces against first principles. Each Cartesian force component from ACE-D3 and Zhou EAM plotted against PBE on the same two 300 K snapshots at each loading using the finer 4×4×4 PBE mesh. Choose a loading.
 
 [FIG hop-neb] Each potential's own relaxed hop. Energy along the separately relaxed climbing-image path that ACE-D3 and Zhou EAM each find for one deuteron in Pd₂₇D.
 

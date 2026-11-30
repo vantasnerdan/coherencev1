@@ -59,13 +59,13 @@ Both fitted force laws yield similar relaxed hopping barriers while disagreeing 
 
 First-principles PBE predicts higher path shoulders than either fitted potential on identical constrained geometries. Energies relative to the initial octahedral site at the two sampled shoulders of the constrained G14 O→T→O route are 0.206 eV in PBE, 0.166 eV in Zhou and 0.144 eV in ACE-D3. Energies at the tetrahedral image are +0.073 eV in PBE, +0.141 eV in Zhou and −0.010 eV in ACE-D3. All three sets come from the same seven constrained snapshots rather than separately optimised saddle paths.
 
-The force-parity figure compares Cartesian atomic forces from both fitted models against PBE on the same 300 K snapshots at fixed loadings. Those comparisons test instantaneous forces on thermal displacements rather than mode relaxation or damping across the column. Together, the dilute-hop and periodic force checks identify candidate sources of fast transport in Zhou EAM without isolating a single unique cause for the 8.4-fold ratio.
+ACE-D3 gives smaller instantaneous thermal force errors than Zhou EAM at all three loadings on both electronic k-point meshes. Across two frozen 300 K snapshots at each loading, palladium Cartesian force root-mean-square (RMS) errors against the finer 4×4×4 (k4) PBE mesh at x = 0, 0.625 and 1 are 0.029, 0.051 and 0.043 eV/Å in ACE-D3 compared with 0.226, 0.267 and 0.214 eV/Å in Zhou EAM. Those checks compare forces on identical thermal configurations rather than measuring mode damping or deuterium diffusion across the column. Together, the dilute-hop and periodic force checks do not isolate a single cause for the 8.4-fold ratio.
 
 [FIG hop-common] Energy along the hop on shared geometries. Energy of one deuteron across the same seven constrained octahedral to tetrahedral to octahedral geometries in first-principles PBE, ACE-D3 and Zhou EAM, each referenced to its own first octahedral site.
 
 [FIG hop-neb] Each potential's own relaxed hop. Energy along the separately relaxed climbing-image path that ACE-D3 and Zhou EAM each find for one deuteron in Pd₂₇D.
 
-[FIG parity] Forces against first principles. Each Cartesian force component from ACE-D3 and Zhou EAM plotted against PBE on the same 300 K snapshots. Choose a loading.
+[FIG parity] Forces against first principles. Each Cartesian force component from ACE-D3 and Zhou EAM plotted against PBE on the same two 300 K snapshots at each loading using the finer 4×4×4 PBE mesh. Choose a loading.
 
 ## 06 Limits | What the run leaves out
 

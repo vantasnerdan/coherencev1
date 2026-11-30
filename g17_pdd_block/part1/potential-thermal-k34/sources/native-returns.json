@@ -1,0 +1,19 @@
+{
+  "format": "g17-potential-papers-source-bindings-v1",
+  "calculation_owner": "giuliano",
+  "native_comparison_release_id": 460942972,
+  "assets": [
+    {"asset_id": 812466310, "kind": "thermal method and sealed 300 K-target input geometry", "filename": "g17-potential-thermal-nvt-input-20261130.tar.gz", "sha256": "85e21be2bd1f96db7291ed864bb96303a11ab63a2be8e904ebfd4e8460fca0e3"},
+    {"asset_id": 812449310, "kind": "dilute NEB method, seed and G14 initial references", "filename": "g17-potential-dilute-neb-input-20261130.tar.gz", "sha256": "419bdc2fdefd5143594ae3a85c5403ce8112d8f81e59074130e91f5086b2193b"},
+    {"asset_id": 812735771, "kind": "initial thermal point outputs, exact ACE relaxed NEB and common constrained profile", "filename": "g17-potential-native-interface-20261130.tar.gz", "sha256": "b34864e00bbe0bda3118486de2fd25c9b56f8dca611faa20dc1b5da8d13ceaf7"},
+    {"asset_id": 812742408, "kind": "earlier force-law point subset and exact Zhou relaxed NEB", "sha256": "11ee92e0747561c3d3c5fbd97a1c0412c495fde42a7c10cf93dc3ba615f3a6c0"},
+    {"asset_id": 812959075, "kind": "complete six-frame native thermal sources and matched comparison tables; k3 and k4", "sha256": "b23f48cd5c8b90658fa69317dcb9aab37ea6b52a1778c6cb215e02a3f5ba6d88", "members": ["thermal/input/index.json","thermal/comparison/forces.csv","thermal/comparison/energies.csv","thermal/comparison/summary.json"]}
+  ],
+  "paper_results_release_id": 461549361,
+  "paper_results": {
+    "graded_column_trace": {"asset_id": 811746649, "sha256": "96861018f9ab0abfcd0ca1973d20edc7702a94de10e191e72050fbab45665ebc", "member": "lagged-displacement-summary.json", "value_selector": "slopes[subset=all,depth_bin_A=all depths].all_origins.D_3d_cm2_s"},
+    "dilute_experiment": {"reference": "Völkl, Wollenweber, Klatt and Alefeld, Z. Naturforsch. A 26, 922–923 (1971)", "url": "http://znaturforsch.com/aa/v26a/26a0922.pdf", "computed_reference": "5.730957154e-7 cm²/s at 299 K from 1.7e-3 exp[-0.206 eV/(kB T)]; dilute polycrystalline Gorsky concentration relaxation"},
+    "periodic_x063_classical_trace": {"asset_id": 812636741, "sha256": "fdbfaf360cce004c5010dd2993ad6b08678178b78bf93d0d64448e8aa3bef99e", "member": "x063-transport/readout.json"},
+    "periodic_x063_ring_spread": {"asset_id": 812448151, "sha256": "ad095764f811eec658b3514ae6e970b45c0c8770c2d0a6107d3e4c3053cdccb5", "member": "quantum/plot-data/02-spread-and-pressure.json"}
+  }
+}
