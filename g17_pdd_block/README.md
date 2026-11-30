@@ -18,9 +18,12 @@ Part 1 is written up as three papers. Each has its own directory under `part1/`.
 
 **Deuterium diffusion with ACE-D3** (`part1/loading/x063-transport/`). A 36 ps continuation of the x = 0.63 block, 40.1 ps in all, gives a classical tracer diffusivity of 5.24 × 10⁻⁷ cm²/s near 302 K (4.94 and 5.51 × 10⁻⁷ in the two 20 ps halves). That is about a ninth of the Zhou column's 4.79 × 10⁻⁶ and close to the Gorsky value of 5.73 × 10⁻⁷ for dilute deuterium in palladium at 299 K. Neither comparison is matched: loading, geometry and observable differ. The lead reran the readout from the original positions and the continuation return. The lag curve reproduces byte for byte and the fit files to within 1e-12. The continuation return (`g17-x063-ace-diffusion-continuation-return.tar.gz`, SHA-256 fcb9f426…2f83) stays outside the repository.
 
-**Still running for Part 1.** Two pieces feed the papers' sections on the potential:
-- forces from ACE-D3, Zhou and GPAW on matched 300 K snapshots at three loadings;
-- the deuterium hop barrier from octahedral to tetrahedral site in all three.
+**The potential** (`part1/potential/`). Each paper now has a section on what the force law gets right and where it misses, built from giuliano's first-principles calculations.
+- On the same 300 K snapshots, ACE-D3's palladium force errors against PBE are 0.024 to 0.048 eV/Å and Zhou's 0.208 to 0.245 eV/Å. For deuterium, ACE-D3 gives 0.021 to 0.032 eV/Å and Zhou 0.070 to 0.152 eV/Å.
+- The two potentials' relaxed dilute hop barriers are close: 0.147 eV for ACE-D3 and 0.137 eV for Zhou. That difference accounts for only about a 1.5-fold rate change at 299 K, so it does not explain the Zhou column's 8.4-fold diffusion.
+- On identical constrained geometries, PBE puts the path shoulders at 0.206 eV, Zhou at 0.166 eV and ACE-D3 at 0.144 eV.
+- The lead reran both readers on giuliano's archives (`g17-potential-native-interface-20261130.tar.gz` and `g17-potential-zhou-and-completed-thermal-20261130.tar.gz`). Every science field reproduces exactly, and only provenance paths differ.
+- Still running: the separately optimised PBE hop path, and the second snapshot and finer mesh at each loading. They will be added when they finish.
 
 Each lands here as its own commit.
 
